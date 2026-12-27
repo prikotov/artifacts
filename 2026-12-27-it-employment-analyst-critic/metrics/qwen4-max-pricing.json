@@ -1,0 +1,11 @@
+{
+ "model": "qwen4-max",
+ "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+ "fetched_at": "2026-12-27T14:50+07:00",
+ "deployment": "International (Singapore)",
+ "input_per_m": 1.5,
+ "output_per_m": 4.5,
+ "cache_hit_per_m": 0.15,
+ "cache_rule": "cache hits billed at 10% of standard input; explicit cache creation 125% (cacheWrite=0 в прогонах)",
+ "note": "в дашборде владельца per-token тариф qwen4-max не опубликован (подписка Token Plan, все модели $0); взят официальный списочный прайс вендора"
+}
