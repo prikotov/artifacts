@@ -1,0 +1,24 @@
+{
+    "query": "AI-Disrupt PDLC Меньшов скачать руководство",
+    "engine": null,
+    "method": null,
+    "status": 403,
+    "note": "",
+    "results": [],
+    "attempts": [
+        {
+            "engine": "ddg",
+            "method": "ddg",
+            "status": 202,
+            "note": ""
+        },
+        {
+            "engine": "ddg",
+            "method": "ddg-proxy",
+            "status": 403,
+            "note": ""
+        }
+    ],
+    "config": "/home/dp/MyProjects/fin-advisor/.web-research-fallback.config.json",
+    "error": null
+}

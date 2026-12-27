@@ -1,0 +1,99 @@
+{
+    "query": "whitepaper AI-Disrupt PDLC Меньшов pdf скачать",
+    "engine": "bing",
+    "method": "bing",
+    "status": 200,
+    "note": "",
+    "results": [
+        {
+            "title": "Как удалить эти драйвера? Диспетчер устройств уже обшарил...",
+            "url": "https://otvet.mail.ru/question/226505226",
+            "snippet": "Разобрался сам уже. Если кому-то будет полезно. Оставлю здесь инструкции. 1. Нажимаем на драйвер и смотрим его …Подробнее"
+        },
+        {
+            "title": "Пропал bluetooth на ноутбуке windows 11 - Ответы Mail",
+            "url": "https://otvet.mail.ru/question/237779859",
+            "snippet": "У меня пропала иконка bluetooth на windows 11, когда зашёл в настройка было написано &quot;устройство Bluetooth отключено&quot;, в …Подробнее"
+        },
+        {
+            "title": "Диспетчер устройств, отключение процессора - tendo_bit | Ответы …",
+            "url": "https://otvet.mail.ru/question/230988260",
+            "snippet": "Отключить процессор в диспетчере устройств не реально. Можно только удалить устройство.... Пробуйте загрузку с …Подробнее"
+        },
+        {
+            "title": "Wdfilter.sys как отключить? - idite_nakyi | Ответы Mail",
+            "url": "https://otvet.mail.ru/question/242093114",
+            "snippet": "1. **Отключение через Диспетчер устройств**: - Нажмите `Win + X` и выберите &quot;Диспетчер устройств&quot;. - Найдите устройство, …Подробнее"
+        },
+        {
+            "title": "Как сменить встроенную видеокарту на обычную? - dddttt",
+            "url": "https://otvet.mail.ru/question/240944051",
+            "snippet": "Через &#171;Диспетчер устройств&#187;. Откройте его из меню Win + X, раскройте пункт &#171;Видеоадаптеры&#187;, кликните правой кнопкой …Подробнее"
+        },
+        {
+            "title": "Как узнать какая у тебя материнка не лазая в корпус ПК?",
+            "url": "https://otvet.mail.ru/question/238682810",
+            "snippet": "Самый простой способ узнать модель материнской платы без разборки компьютера — это зайти в диспетчер устройств (в …Подробнее"
+        },
+        {
+            "title": "Как удалить несовместимый драйвер - user_305218563 | Ответы Mail",
+            "url": "https://otvet.mail.ru/question/237468395",
+            "snippet": "2. **Используйте Диспетчер устройств**: - Нажмите Win + X на клавиатуре и выберите &quot;Диспетчер устройств&quot;. - Найдите …Подробнее"
+        },
+        {
+            "title": "Как запустить &quot;диспетчер устройств&quot; на Windows 10?",
+            "url": "https://otvet.mail.ru/question/204638312",
+            "snippet": "Пользователь danila_shkregal_3 написал пост &#171;Как запустить &quot;диспетчер устройств&quot; на Windows 10?&#187; и получил на него 10 …Подробнее"
+        },
+        {
+            "title": "ПОМОГИТЕ КАК ОТКРЫТЬ ДИСПЕТЧЕР УСТРОЙСТВ С …",
+            "url": "https://otvet.mail.ru/question/191344952",
+            "snippet": "Пользователь dmitrii_sannches написал пост &#171;ПОМОГИТЕ КАК ОТКРЫТЬ ДИСПЕТЧЕР УСТРОЙСТВ С ПРАВАМИ …Подробнее"
+        },
+        {
+            "title": "Не удаляется Bluetooth устройство на ПК - viktor_nartnev | Ответы …",
+            "url": "https://otvet.mail.ru/question/212565252",
+            "snippet": "Заходим в диспетчер устройств; 2. Вид - Показать скрытые устройства; 3. Удаляем все устройства Bluetooth без исключений; …Подробнее"
+        }
+    ],
+    "attempts": [
+        {
+            "engine": "tavily",
+            "method": "tavily",
+            "status": 0,
+            "note": "no tavily_api_key in config"
+        },
+        {
+            "engine": "brave",
+            "method": "brave",
+            "status": 0,
+            "note": "no brave_api_key in config"
+        },
+        {
+            "engine": "jina",
+            "method": "jina",
+            "status": 0,
+            "note": "no jina_api_key in config"
+        },
+        {
+            "engine": "ddg",
+            "method": "ddg",
+            "status": 202,
+            "note": ""
+        },
+        {
+            "engine": "ddg",
+            "method": "ddg-proxy",
+            "status": 403,
+            "note": ""
+        },
+        {
+            "engine": "bing",
+            "method": "bing",
+            "status": 200,
+            "note": ""
+        }
+    ],
+    "config": "/home/dp/MyProjects/fin-advisor/.web-research-fallback.config.json",
+    "error": null
+}

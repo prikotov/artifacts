@@ -1,0 +1,14 @@
+{
+    "ok": true,
+    "source": "interfax-core",
+    "operation": "search",
+    "url": "https://www.interfax.ru/search/?df=25.11.2026&dt=27.12.2026&phrase=Cloud.ru",
+    "fetched_at": "2026-12-27 05:16:57 UTC",
+    "query": "Cloud.ru",
+    "from": "2026-11-25",
+    "till": "2026-12-27",
+    "total": null,
+    "count": 0,
+    "items": [],
+    "noise_hint": "Сводки рынка («Рынок акций РФ…», «Индекс Мосбиржи…») — до 80% результатов по тикеру второго эшелона."
+}

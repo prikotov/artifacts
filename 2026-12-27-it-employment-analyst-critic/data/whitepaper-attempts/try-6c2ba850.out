@@ -1,0 +1,23 @@
+User-Agent: *
+Allow: *.css*
+Allow: *.js*
+Allow: *.jpeg*
+Allow: *.jpg*
+Allow: *.png*
+Allow: /*.svg
+Allow: /*.webp
+Allow: /*.gif
+Disallow: *.pdf*
+
+User-Agent: Yandex
+Allow: *.css*
+Allow: *.js*
+Allow: *.jpeg*
+Allow: *.jpg*
+Allow: *.png*
+Allow: /*.svg
+Allow: /*.webp
+Allow: /*.gif
+Disallow: *.pdf*
+
+Sitemap: https://agentic-ops.ru/sitemap.xml

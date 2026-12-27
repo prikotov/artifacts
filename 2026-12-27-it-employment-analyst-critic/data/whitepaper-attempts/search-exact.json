@@ -1,0 +1,82 @@
+{
+    "query": "\"AI-Disrupt PDLC\"",
+    "engine": "ddg",
+    "method": "ddg",
+    "status": 200,
+    "note": "",
+    "results": [
+        {
+            "title": "AI-Disrupt PDLC - Concept of Software Development Lifecycle ...",
+            "url": "https://ai-pdlc.com/en/pdlc",
+            "snippet": "AI-Disrupt PDLC Approach AI-Disrupt PDLC is a methodology for embedding artificial intelligence is natively embedded in the product development lifecycle of large enterprises. It describes how processes, the IT landscape, and roles within an organization need to be changed, why the key asset is no l"
+        },
+        {
+            "title": "Инженерия намерения — AI-Disrupt PDLC",
+            "url": "https://ai-pdlc.com/",
+            "snippet": "AI‑Disrupt PDLC, AI‑Disrupt PSLC и Vibe PPM перестраивают разработку, сопровождение и управление вокруг одного принципа: человек задаёт намерение, агенты исполняют."
+        },
+        {
+            "title": "Intent Engineering — AI-Disrupt PDLC",
+            "url": "https://agentic-ops.ru/en",
+            "snippet": "AI‑Disrupt PDLC Product development lifecycle AI is built into the product lifecycle from the first step. Humans own the intent and the specification; AI agents handle code, tests, and artifacts. Quality and security are checked within every step, so there is no separate final check."
+        },
+        {
+            "title": "Whitepaper Сбера «AI-Disrupt PDLC»: разбор для тех, кто пишет код",
+            "url": "https://habr.com/ru/companies/oleg-bunin/articles/1038588/",
+            "snippet": "На ЦИПР-2026 в Нижнем Новгороде, 19 мая, Сбер выкатил whitepaper с амбициозным названием — «AI-Disrupt PDLC. Стратегия AI-трансформации бизнеса: от кода к намерению». Автор — Кирилл Меньшов, СВП и..."
+        },
+        {
+            "title": "AI-Disrupt PDLC - Концепция трансформации жизненного цикла разработки ...",
+            "url": "https://agentic-ops.ru/ru/pdlc",
+            "snippet": "Узнайте о подходе AI-Disrupt PDLC от «СберТех»: переход к AI-native разработке, где человек управляет намерениями, а ИИ берет на себя реализацию."
+        },
+        {
+            "title": "«AI-Disrupt PDLC — рамка для трансформации, а не готовый шаблон»",
+            "url": "https://www.kommersant.ru/doc/8798157",
+            "snippet": "Поэтому AI-Disrupt PDLC здесь полезен прежде всего как рамка для системной трансформации, а не как шаблон ..."
+        },
+        {
+            "title": "Сбер выпустил первое в России руководство по внедрению искусственного ...",
+            "url": "https://www.sberbank.ru/ru/sberpress/cipr2026/article?newsID=0c3c6e0f-8698-44cf-80cd-f4bd027e30f7&amp;blockID=ad13f3bd-4c26-4f7a-9ab1-3197e7a16f00&amp;regionID=77&amp;lang=ru&amp;type=NEWS",
+            "snippet": "На конференции ЦИПР-2026 старший вице-президент, руководитель блока «Технологии» Сбербанка Кирилл Меньшов представил руководство «AI-нативная трансформация процесса создания программного обеспечения» (AI-Disrupt PDLC ..."
+        },
+        {
+            "title": "Сбербанк представил обновленное руководство AI-Disrupt PDLC",
+            "url": "https://ria.ru/20260707/sber-2103264660.html",
+            "snippet": "&quot;Сбер&quot; выпустил обновленную редакцию AI-Disrupt PDLC — стратегии ИИ-трансформации разработки и бизнеса, сообщает ..."
+        },
+        {
+            "title": "AI-Disrupt PDLC как основа технологического суверенитета страны: Сбер ...",
+            "url": "https://www.sberbank.ru/ru/sberpress/tekhnologii/article?newsID=71566ca4-3516-40b1-b857-d550b77a0452&amp;blockID=69b149cd-6db4-45aa-ade1-b6920d771b11&amp;regionID=77&amp;lang=ru&amp;type=NEWS",
+            "snippet": "Центральным элементом AI-Disrupt PDLC является способ обеспечить точное понимание между человеком и агентом, который воплощается через Specification-Driven Development — методологию перехода к написанию кода ..."
+        }
+    ],
+    "attempts": [
+        {
+            "engine": "tavily",
+            "method": "tavily",
+            "status": 0,
+            "note": "no tavily_api_key in config"
+        },
+        {
+            "engine": "brave",
+            "method": "brave",
+            "status": 0,
+            "note": "no brave_api_key in config"
+        },
+        {
+            "engine": "jina",
+            "method": "jina",
+            "status": 0,
+            "note": "no jina_api_key in config"
+        },
+        {
+            "engine": "ddg",
+            "method": "ddg",
+            "status": 200,
+            "note": ""
+        }
+    ],
+    "config": "/home/dp/MyProjects/fin-advisor/.web-research-fallback.config.json",
+    "error": null
+}

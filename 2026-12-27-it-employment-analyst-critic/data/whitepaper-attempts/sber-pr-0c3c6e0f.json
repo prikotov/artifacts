@@ -1,0 +1,19 @@
+{
+ "url": "https://www.sberbank.ru/ru/sberpress/cipr2026/article?newsID=0c3c6e0f-8698-44cf-80cd-f4bd027e30f7&blockID=ad13f3bd-4c26-4f7a-9ab1-3197e7a16f00&regionID=77&lang=ru&type=NEWS",
+ "title": "sberbank.ru",
+ "text": "Возникла проблема при открытии сайта Сбербанка в этом браузере.\n\nВозможно у Вас не установлены сертификаты Национального УЦ Минцифры России.\n\nОзнакомиться с инструкциями по установке можно на https://www.gosuslugi.ru/crt\n\nЛибо попробуйте войти на сайт в другом браузере по ссылке https://www.sberbank.com/ru/certificates\n\nЕсли ошибка повторится позвоните нам по номеру 900 или + 7495 500-55-50, если Вы за границей, и сообщите ваш Support ID\n\nSupport ID: <8935934649129611392>\n[Назад]\n\n",
+ "links": [
+  {
+   "href": "https://www.gosuslugi.ru/crt",
+   "text": "https://www.gosuslugi.ru/crt"
+  },
+  {
+   "href": "https://www.sberbank.com/ru/certificates",
+   "text": "https://www.sberbank.com/ru/certificates"
+  },
+  {
+   "href": "javascript:history.back();",
+   "text": "[Назад]\n\n"
+  }
+ ]
+}

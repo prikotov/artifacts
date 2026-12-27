@@ -1,0 +1,182 @@
+[
+ {
+  "ts": 1798350900700,
+  "durationMs": 3796636,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 1052171,
+   "output": 412847,
+   "cacheRead": 33413626,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 151890,
+   "turns": 258
+  },
+  "step": null,
+  "task": "Прочитай бриф data/research-it-rf/brief.md целиком и выполни его полностью: фина"
+ },
+ {
+  "ts": 1798350900700,
+  "durationMs": 3796636,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 718667,
+   "output": 304027,
+   "cacheRead": 26335007,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 54296,
+   "turns": 177
+  },
+  "step": null,
+  "task": "Прочитай бриф data/research-sber/brief.md целиком и выполни его полностью: финал"
+ },
+ {
+  "ts": 1798351657902,
+  "durationMs": 737671,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 166785,
+   "output": 52538,
+   "cacheRead": 10531328,
+   "cacheWrite": 0,
+   "cost": 0.3672265900000001,
+   "contextTokens": 163955,
+   "turns": 117
+  },
+  "step": null,
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-it-employment-russi"
+ },
+ {
+  "ts": 1798351657902,
+  "durationMs": 737671,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 113865,
+   "output": 32713,
+   "cacheRead": 4029248,
+   "cacheWrite": 0,
+   "cost": 0.15431369,
+   "contextTokens": 112274,
+   "turns": 58
+  },
+  "step": null,
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-sber-it-employment."
+ },
+ {
+  "ts": 1798352325457,
+  "durationMs": 478762,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 158076,
+   "output": 68562,
+   "cacheRead": 4390337,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 176363,
+   "turns": 39
+  },
+  "step": null,
+  "task": "Финальная доработка отчёта reports/2026-12-27-it-employment-russia.html по прове"
+ },
+ {
+  "ts": 1798352325457,
+  "durationMs": 478762,
+  "result_keys": [
+   "agent",
+   "agentSource",
+   "task",
+   "status",
+   "exitCode",
+   "messages",
+   "stderr",
+   "usage",
+   "model",
+   "stopReason"
+  ],
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "status": "completed",
+  "usage": {
+   "input": 92986,
+   "output": 28477,
+   "cacheRead": 978967,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 111066,
+   "turns": 14
+  },
+  "step": null,
+  "task": "Финальная доработка отчёта reports/2026-12-27-sber-it-employment.html по провере"
+ }
+]

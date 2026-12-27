@@ -1,0 +1,54 @@
+{
+    "ok": true,
+    "source": "news-rss",
+    "operation": "search",
+    "fetched_at": "2026-12-27 05:12:27 UTC",
+    "query": "AI-Disrupt",
+    "filters": {
+        "sources": [
+            "interfax",
+            "tass",
+            "ria",
+            "prime",
+            "rbc",
+            "kommersant"
+        ],
+        "from": "2026-12-01",
+        "till": null
+    },
+    "refreshed": null,
+    "cache": {
+        "latest_fetched_at": "2026-12-27 05:12:25 UTC",
+        "stale": false,
+        "stale_after_min": 60,
+        "sources": {
+            "interfax": {
+                "items": 3093,
+                "last_fetched_at": "2026-12-27 05:12:22 UTC"
+            },
+            "tass": {
+                "items": 16259,
+                "last_fetched_at": "2026-12-27 05:12:22 UTC"
+            },
+            "ria": {
+                "items": 11198,
+                "last_fetched_at": "2026-12-27 05:12:23 UTC"
+            },
+            "prime": {
+                "items": 3296,
+                "last_fetched_at": "2026-12-27 05:12:23 UTC"
+            },
+            "rbc": {
+                "items": 3250,
+                "last_fetched_at": "2026-12-27 05:12:24 UTC"
+            },
+            "kommersant": {
+                "items": 4655,
+                "last_fetched_at": "2026-12-27 05:12:25 UTC"
+            }
+        }
+    },
+    "total": 0,
+    "count": 0,
+    "results": []
+}

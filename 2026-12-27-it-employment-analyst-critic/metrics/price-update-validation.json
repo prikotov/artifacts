@@ -1,0 +1,20 @@
+{
+ "2026-12-27-it-employment-russia.html": {
+  "page_errors": [],
+  "canvas": 17,
+  "api_price_cells": 4,
+  "overflow_px": 0
+ },
+ "2026-12-27-sber-it-employment.html": {
+  "page_errors": [],
+  "canvas": 13,
+  "api_price_cells": 4,
+  "overflow_px": 0
+ },
+ "2026-12-27-research-retrospective.html": {
+  "page_errors": [],
+  "canvas": 7,
+  "api_price_cells": 7,
+  "overflow_px": 0
+ }
+}

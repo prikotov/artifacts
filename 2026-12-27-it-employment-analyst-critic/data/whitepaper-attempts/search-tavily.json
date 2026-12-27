@@ -1,0 +1,18 @@
+{
+    "query": "AI-Disrupt PDLC руководство Иннопром июль 2026 ссылка",
+    "engine": null,
+    "method": null,
+    "status": 0,
+    "note": "no tavily_api_key in config",
+    "results": [],
+    "attempts": [
+        {
+            "engine": "tavily",
+            "method": "tavily",
+            "status": 0,
+            "note": "no tavily_api_key in config"
+        }
+    ],
+    "config": "/home/dp/MyProjects/fin-advisor/.web-research-fallback.config.json",
+    "error": null
+}

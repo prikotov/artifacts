@@ -1,0 +1,54 @@
+{
+    "ok": true,
+    "source": "news-rss",
+    "operation": "search",
+    "fetched_at": "2026-12-27 05:59:43 UTC",
+    "query": "сокращение сотрудников",
+    "filters": {
+        "sources": [
+            "interfax",
+            "tass",
+            "ria",
+            "prime",
+            "rbc",
+            "kommersant"
+        ],
+        "from": "2026-12-19",
+        "till": null
+    },
+    "refreshed": null,
+    "cache": {
+        "latest_fetched_at": "2026-12-27 05:59:37 UTC",
+        "stale": false,
+        "stale_after_min": 60,
+        "sources": {
+            "interfax": {
+                "items": 3101,
+                "last_fetched_at": "2026-12-27 05:59:34 UTC"
+            },
+            "tass": {
+                "items": 16274,
+                "last_fetched_at": "2026-12-27 05:59:35 UTC"
+            },
+            "ria": {
+                "items": 11215,
+                "last_fetched_at": "2026-12-27 05:59:36 UTC"
+            },
+            "prime": {
+                "items": 3296,
+                "last_fetched_at": "2026-12-27 05:59:36 UTC"
+            },
+            "rbc": {
+                "items": 3255,
+                "last_fetched_at": "2026-12-27 05:59:37 UTC"
+            },
+            "kommersant": {
+                "items": 4658,
+                "last_fetched_at": "2026-12-27 05:59:37 UTC"
+            }
+        }
+    },
+    "total": 0,
+    "count": 0,
+    "results": []
+}

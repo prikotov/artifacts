@@ -1,0 +1,9436 @@
+[
+ {
+  "id": 141095270,
+  "name": "Руководитель проекта ЦОД (Центр специальных программ)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T12:07:14.001+03:00",
+  "published_ts": 1798189634,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141095270"
+ },
+ {
+  "id": 141081493,
+  "name": "Junior системный аналитик (кибербезопасность)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T16:00:40.154+03:00",
+  "published_ts": 1798117240,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141081493"
+ },
+ {
+  "id": 141070853,
+  "name": "Стажер DS (Classic ML)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Начало карьеры",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T11:56:10.338+03:00",
+  "published_ts": 1798102570,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141070853"
+ },
+ {
+  "id": 141093310,
+  "name": "Руководитель команды BI и отчётности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T10:55:50.392+03:00",
+  "published_ts": 1798185350,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141093310"
+ },
+ {
+  "id": 141080929,
+  "name": "Разработчик-исследователь САУ",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 350000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 350000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-24T15:34:30.246+03:00",
+  "published_ts": 1798115670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141080929"
+ },
+ {
+  "id": 141106123,
+  "name": "Старший системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T20:04:30.175+03:00",
+  "published_ts": 1798218270,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141106123"
+ },
+ {
+  "id": 141067900,
+  "name": "Аналитик данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T10:36:53.021+03:00",
+  "published_ts": 1798097813,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141067900"
+ },
+ {
+  "id": 141097342,
+  "name": "Python-разработчик (AI HUB Finance)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T12:28:40.268+03:00",
+  "published_ts": 1798190920,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141097342"
+ },
+ {
+  "id": 141062962,
+  "name": "Стажер Data Science",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Новосибирск",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T06:38:10.349+03:00",
+  "published_ts": 1798083490,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/141062962"
+ },
+ {
+  "id": 141106014,
+  "name": "Разработчик MsSQL ETL/DWH",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T19:21:50.525+03:00",
+  "published_ts": 1798215710,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141106014"
+ },
+ {
+  "id": 141078818,
+  "name": "Антифрод-аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "cбербанк россии",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 198300,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 198300,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-24T14:15:14.136+03:00",
+  "published_ts": 1798110914,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141078818"
+ },
+ {
+  "id": 141068953,
+  "name": "С/С++ разработчик (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T11:00:20.168+03:00",
+  "published_ts": 1798099220,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141068953"
+ },
+ {
+  "id": 140391096,
+  "name": "Стажер DS",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Начало карьеры",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T14:15:14.744+03:00",
+  "published_ts": 1796987714,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140391096"
+ },
+ {
+  "id": 140896154,
+  "name": "Владелец продукт",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T15:01:56.737+03:00",
+  "published_ts": 1797854516,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140896154"
+ },
+ {
+  "id": 140977439,
+  "name": "Координатор проекта",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Самара",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T14:01:00.225+03:00",
+  "published_ts": 1797937260,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140977439"
+ },
+ {
+  "id": 140872500,
+  "name": "Разработчик C# AI HUB SCS",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:08:00.216+03:00",
+  "published_ts": 1797840480,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140872500"
+ },
+ {
+  "id": 141106131,
+  "name": "Senior Java Big Data разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T20:09:50.631+03:00",
+  "published_ts": 1798218590,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141106131"
+ },
+ {
+  "id": 141083728,
+  "name": "Системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T17:34:10.296+03:00",
+  "published_ts": 1798122850,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141083728"
+ },
+ {
+  "id": 140255013,
+  "name": "Инженер-конструктор в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T12:27:07.656+03:00",
+  "published_ts": 1796722027,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140255013"
+ },
+ {
+  "id": 140892763,
+  "name": "Бизнес-аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "150"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between1And3",
+  "compensation": {
+   "to": 120000,
+   "currencyCode": "RUR",
+   "gross": false,
+   "perModeTo": 120000,
+   "mode": "MONTH",
+   "frequency": "TWICE_PER_MONTH"
+  },
+  "published_at": "2026-12-21T14:27:09.684+03:00",
+  "published_ts": 1797852429,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140892763"
+ },
+ {
+  "id": 141045373,
+  "name": "AI-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T12:21:20.304+03:00",
+  "published_ts": 1798017680,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141045373"
+ },
+ {
+  "id": 140896156,
+  "name": "AI engineer (AI агенты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T15:01:57.802+03:00",
+  "published_ts": 1797854517,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140896156"
+ },
+ {
+  "id": 141042253,
+  "name": "IT инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T10:54:30.193+03:00",
+  "published_ts": 1798012470,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141042253"
+ },
+ {
+  "id": 141053195,
+  "name": "Middle Python developer (SberSoft)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T15:12:40.308+03:00",
+  "published_ts": 1798027960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141053195"
+ },
+ {
+  "id": 140251114,
+  "name": "Менеджер команды методологии",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T11:12:22.557+03:00",
+  "published_ts": 1796717542,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140251114"
+ },
+ {
+  "id": 141075164,
+  "name": "Руководитель Центра аналитики Технологических блоков",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T13:46:50.348+03:00",
+  "published_ts": 1798109210,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141075164"
+ },
+ {
+  "id": 141056157,
+  "name": "Инженер сопровождения",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T17:03:40.860+03:00",
+  "published_ts": 1798034620,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141056157"
+ },
+ {
+  "id": 140905336,
+  "name": "Middle Java-разработчик (Баланс будущего)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T17:11:40.167+03:00",
+  "published_ts": 1797862300,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140905336"
+ },
+ {
+  "id": 140154292,
+  "name": "Инцидент-менеджер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T13:54:48.531+03:00",
+  "published_ts": 1796381688,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140154292"
+ },
+ {
+  "id": 140896750,
+  "name": "Senior System Analyst",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T15:19:00.167+03:00",
+  "published_ts": 1797855540,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140896750"
+ },
+ {
+  "id": 141047920,
+  "name": "SRE (офис, Новосибирск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Новосибирск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T13:40:50.162+03:00",
+  "published_ts": 1798022450,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141047920"
+ },
+ {
+  "id": 141082986,
+  "name": "Аналитик данных (EPM)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T16:57:00.327+03:00",
+  "published_ts": 1798120620,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141082986"
+ },
+ {
+  "id": 141067396,
+  "name": "SRE-инженер (платформа кибербезопасности)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Самара",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T10:20:30.422+03:00",
+  "published_ts": 1798096830,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141067396"
+ },
+ {
+  "id": 141082903,
+  "name": "Director of Quantitative Research",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T16:54:30.230+03:00",
+  "published_ts": 1798120470,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141082903"
+ },
+ {
+  "id": 140147166,
+  "name": "Оператор робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T11:19:13.180+03:00",
+  "published_ts": 1796372353,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140147166"
+ },
+ {
+  "id": 141056515,
+  "name": "Разработчик C/C++ (InterOS)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T17:17:50.254+03:00",
+  "published_ts": 1798035470,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141056515"
+ },
+ {
+  "id": 140687096,
+  "name": "Junior Data Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Тольятти",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T11:23:08.181+03:00",
+  "published_ts": 1797582188,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140687096"
+ },
+ {
+  "id": 140881418,
+  "name": "Java-разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:55:50.207+03:00",
+  "published_ts": 1797843350,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140881418"
+ },
+ {
+  "id": 141083917,
+  "name": "Python разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T17:38:25.069+03:00",
+  "published_ts": 1798123105,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141083917"
+ },
+ {
+  "id": 140146058,
+  "name": "Системный администратор",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "113"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T10:58:35.049+03:00",
+  "published_ts": 1796371115,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140146058"
+ },
+ {
+  "id": 140879302,
+  "name": "Python-разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Казань",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:49:30.276+03:00",
+  "published_ts": 1797842970,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140879302"
+ },
+ {
+  "id": 140120972,
+  "name": "QA-инженер игровых веб-продуктов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T14:33:20.221+03:00",
+  "published_ts": 1796297600,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140120972"
+ },
+ {
+  "id": 141053962,
+  "name": "Системный аналитик (Команда Операционная отчетность)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T15:40:00.207+03:00",
+  "published_ts": 1798029600,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141053962"
+ },
+ {
+  "id": 140021806,
+  "name": "Риск-инспектор (Республика Алтай, Манжерок)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Горно-Алтайск",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 250000,
+   "to": 350000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "perModeTo": 350000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-01T12:51:03.607+03:00",
+  "published_ts": 1796118663,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140021806"
+ },
+ {
+  "id": 141094652,
+  "name": "Ведущий инженер по сопровождению (офис, Владивосток)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Владивосток",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T11:42:10.230+03:00",
+  "published_ts": 1798188130,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141094652"
+ },
+ {
+  "id": 140880753,
+  "name": "Системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:53:50.317+03:00",
+  "published_ts": 1797843230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140880753"
+ },
+ {
+  "id": 141047597,
+  "name": "QA / Test Automation Engineer (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T13:30:20.296+03:00",
+  "published_ts": 1798021820,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141047597"
+ },
+ {
+  "id": 139621072,
+  "name": "Data Analyst в управление комплаенс",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 170000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 170000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-15T16:11:00.531+03:00",
+  "published_ts": 1797340260,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139621072"
+ },
+ {
+  "id": 140058422,
+  "name": "Системный аналитик (Центр снабжения)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T07:29:45.586+03:00",
+  "published_ts": 1796185785,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140058422"
+ },
+ {
+  "id": 139108448,
+  "name": "Аналитик-исследователь (данные, источники, ИИ-инструменты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T12:23:12.998+03:00",
+  "published_ts": 1796203392,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139108448"
+ },
+ {
+  "id": 140557766,
+  "name": "Инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Самара",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T15:32:00.221+03:00",
+  "published_ts": 1797424320,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140557766"
+ },
+ {
+  "id": 140896746,
+  "name": "Старший кредитный аналитик малого бизнеса",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Работа с клиентами",
+  "roles": [
+   "10"
+  ],
+  "area": "Балашиха (Московская область)",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 214000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 214000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-21T15:18:54.655+03:00",
+  "published_ts": 1797855534,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140896746"
+ },
+ {
+  "id": 140979895,
+  "name": "Эксперт по кибербезопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T14:47:40.386+03:00",
+  "published_ts": 1797940060,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140979895"
+ },
+ {
+  "id": 140873640,
+  "name": "Администратор баз данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "113"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "to": 270000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeTo": 270000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-21T11:21:30.211+03:00",
+  "published_ts": 1797841290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140873640"
+ },
+ {
+  "id": 141041301,
+  "name": "Python-разработчик Middle+(AI-Agents)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T10:33:28.113+03:00",
+  "published_ts": 1798011208,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141041301"
+ },
+ {
+  "id": 140704443,
+  "name": "Арт-Директор (проектное управление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "12"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T14:45:10.163+03:00",
+  "published_ts": 1797594310,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140704443"
+ },
+ {
+  "id": 140964608,
+  "name": "Бизнес-аналитик (Кредитные продукты / Индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T11:24:00.179+03:00",
+  "published_ts": 1797927840,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140964608"
+ },
+ {
+  "id": 140960142,
+  "name": "Руководитель дежурной смены (офис, Владивосток)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Владивосток",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T10:33:10.503+03:00",
+  "published_ts": 1797924790,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140960142"
+ },
+ {
+  "id": 140991100,
+  "name": "Руководитель проектов в Управление финансирования недвижимости",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T17:37:03.024+03:00",
+  "published_ts": 1797950223,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140991100"
+ },
+ {
+  "id": 140369839,
+  "name": "Middle/Senior Инженер-схемотехник в Центр робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T09:58:10.381+03:00",
+  "published_ts": 1796972290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140369839"
+ },
+ {
+  "id": 141045366,
+  "name": "Менеджер по развитию продуктов урегулирования задолженности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T12:21:06.744+03:00",
+  "published_ts": 1798017666,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141045366"
+ },
+ {
+  "id": 140901811,
+  "name": "Data engineer/Data analytic (внедрение кредитных моделей и данные)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T16:31:39.599+03:00",
+  "published_ts": 1797859899,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140901811"
+ },
+ {
+  "id": 141083071,
+  "name": "Senior DevOps Engineer (ЦРИИИД)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T17:03:00.302+03:00",
+  "published_ts": 1798120980,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141083071"
+ },
+ {
+  "id": 139904798,
+  "name": "Full-stack разработчик (кибербезопасность)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T11:56:09.327+03:00",
+  "published_ts": 1798102569,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139904798"
+ },
+ {
+  "id": 140867849,
+  "name": "Инженер сопровождения",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T10:41:00.305+03:00",
+  "published_ts": 1797838860,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140867849"
+ },
+ {
+  "id": 141038323,
+  "name": "Product Lead по цифровизации снабжения (Строительство)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T09:48:17.914+03:00",
+  "published_ts": 1798008497,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141038323"
+ },
+ {
+  "id": 139939191,
+  "name": "Старший исследователь (Лаборатория нейронаук и поведения человека)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-27T17:39:20.357+03:00",
+  "published_ts": 1795790360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139939191"
+ },
+ {
+  "id": 141045683,
+  "name": "Middle Инженер по автоматизированному тестированию",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T12:32:46.516+03:00",
+  "published_ts": 1798018366,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141045683"
+ },
+ {
+  "id": 141094919,
+  "name": "Методолог производственного процесса",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T11:54:20.908+03:00",
+  "published_ts": 1798188860,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141094919"
+ },
+ {
+  "id": 141083069,
+  "name": "Senior Data scientist (комплаенс)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T17:02:50.136+03:00",
+  "published_ts": 1798120970,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141083069"
+ },
+ {
+  "id": 140884353,
+  "name": "Senior python-разработчик (внутренний аудит)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T12:41:30.238+03:00",
+  "published_ts": 1797846090,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140884353"
+ },
+ {
+  "id": 139978835,
+  "name": "Delivery Project Manager в Disrupt",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T13:03:00.869+03:00",
+  "published_ts": 1796032980,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139978835"
+ },
+ {
+  "id": 141099765,
+  "name": "Team Lead backend-разработки (Python)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T13:24:10.726+03:00",
+  "published_ts": 1798194250,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141099765"
+ },
+ {
+  "id": 140532212,
+  "name": "Инженер по сопровождению (инвестиционные продукты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "113"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T07:55:51.263+03:00",
+  "published_ts": 1797396951,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140532212"
+ },
+ {
+  "id": 140120759,
+  "name": "AI Agent Engineer (AI product builder)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T14:28:00.503+03:00",
+  "published_ts": 1796297280,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140120759"
+ },
+ {
+  "id": 140036441,
+  "name": "Лид дежурной группы сопровождения",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T10:00:00.073+03:00",
+  "published_ts": 1798182000,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140036441"
+ },
+ {
+  "id": 140872627,
+  "name": "Data Scientist (Research)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:11:00.261+03:00",
+  "published_ts": 1797840660,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140872627"
+ },
+ {
+  "id": 141040069,
+  "name": "Backend-разработчик на Scala (Екатеринбург)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T09:58:17.515+03:00",
+  "published_ts": 1798009097,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141040069"
+ },
+ {
+  "id": 140488251,
+  "name": "Data engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T13:47:30.168+03:00",
+  "published_ts": 1797331650,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140488251"
+ },
+ {
+  "id": 141080926,
+  "name": "Инженер по ИБ",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T15:34:20.394+03:00",
+  "published_ts": 1798115660,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141080926"
+ },
+ {
+  "id": 140460796,
+  "name": "QA инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T17:12:04.693+03:00",
+  "published_ts": 1797257524,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140460796"
+ },
+ {
+  "id": 141071870,
+  "name": "Devops (команда Поиск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T12:31:36.924+03:00",
+  "published_ts": 1798104696,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/141071870"
+ },
+ {
+  "id": 140352544,
+  "name": "Системный программист (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T15:37:10.659+03:00",
+  "published_ts": 1796906230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140352544"
+ },
+ {
+  "id": 141050739,
+  "name": "Middle DevOps Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T14:43:00.328+03:00",
+  "published_ts": 1798026180,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141050739"
+ },
+ {
+  "id": 140491770,
+  "name": "AI Product manager (Global Trading Platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T14:51:30.526+03:00",
+  "published_ts": 1797335490,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140491770"
+ },
+ {
+  "id": 140982186,
+  "name": "Middle+ Data Analyst (Перспективный AI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T15:07:30.158+03:00",
+  "published_ts": 1797941250,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140982186"
+ },
+ {
+  "id": 140827244,
+  "name": "Ведущий инженер по сопровождению (DWH)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-20T20:48:30.200+03:00",
+  "published_ts": 1797788910,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140827244"
+ },
+ {
+  "id": 140154740,
+  "name": "Системный инженер эксплуатации и сопровождения мультимедийных комплексов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T14:04:50.331+03:00",
+  "published_ts": 1796382290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140154740"
+ },
+ {
+  "id": 141071175,
+  "name": "DevOps (команда кибербезопасности)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T12:06:09.844+03:00",
+  "published_ts": 1798103169,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141071175"
+ },
+ {
+  "id": 140033762,
+  "name": "Руководитель направления по Надежности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T14:26:00.547+03:00",
+  "published_ts": 1796124360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140033762"
+ },
+ {
+  "id": 140884363,
+  "name": "Инженер сервисной службы (направление Software Центр робототехники)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T12:41:50.230+03:00",
+  "published_ts": 1797846110,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140884363"
+ },
+ {
+  "id": 140707290,
+  "name": "Incident & Fleet Manager (Центр Робототехники)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T15:26:50.313+03:00",
+  "published_ts": 1797596810,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140707290"
+ },
+ {
+  "id": 140916792,
+  "name": "Senior Data Scientist",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T19:39:50.298+03:00",
+  "published_ts": 1797871190,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140916792"
+ },
+ {
+  "id": 140697389,
+  "name": "LLM-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T13:53:10.368+03:00",
+  "published_ts": 1797591190,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140697389"
+ },
+ {
+  "id": 140964257,
+  "name": "AI Engineer (AI Marketing)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T11:15:00.331+03:00",
+  "published_ts": 1797927300,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140964257"
+ },
+ {
+  "id": 141047669,
+  "name": "Senior Python Developer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T13:32:40.144+03:00",
+  "published_ts": 1798021960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141047669"
+ },
+ {
+  "id": 140401057,
+  "name": "Chief Information Security Officer/CISO",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T15:53:10.964+03:00",
+  "published_ts": 1796993590,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140401057"
+ },
+ {
+  "id": 140483692,
+  "name": "Middle QA инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T12:19:40.321+03:00",
+  "published_ts": 1797326380,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140483692"
+ },
+ {
+  "id": 139281803,
+  "name": "Руководитель направления (команда RWA)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T12:20:20.133+03:00",
+  "published_ts": 1796289620,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139281803"
+ },
+ {
+  "id": 140985723,
+  "name": "Главный инженер отдела реагирования на киберугрозы",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T15:53:40.423+03:00",
+  "published_ts": 1797944020,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140985723"
+ },
+ {
+  "id": 140680815,
+  "name": "Ведущий инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T09:51:10.287+03:00",
+  "published_ts": 1797576670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140680815"
+ },
+ {
+  "id": 140019436,
+  "name": "Риск-инспектор (Республика Алтай, Манжерок)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 250000,
+   "to": 350000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "perModeTo": 350000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-01T12:36:00.388+03:00",
+  "published_ts": 1796117760,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140019436"
+ },
+ {
+  "id": 140119005,
+  "name": "Инженер по сопровождению (команда АС ЦАРС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Самара",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T13:47:12.500+03:00",
+  "published_ts": 1796294832,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140119005"
+ },
+ {
+  "id": 139986929,
+  "name": "Сервисный инженер (Solution, Центр робототехники)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T15:39:00.414+03:00",
+  "published_ts": 1796042340,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139986929"
+ },
+ {
+  "id": 140556973,
+  "name": "Руководитель направления по методологии процессов (SberAI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T15:09:00.274+03:00",
+  "published_ts": 1797422940,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140556973"
+ },
+ {
+  "id": 140432365,
+  "name": "Руководитель направления (Горный инженер)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T08:32:40.467+03:00",
+  "published_ts": 1797226360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140432365"
+ },
+ {
+  "id": 140604663,
+  "name": "Data analyst (команда операционных рисков)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T11:40:00.422+03:00",
+  "published_ts": 1797496800,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140604663"
+ },
+ {
+  "id": 140483302,
+  "name": "Инженер дежурной смены",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "113"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T12:09:50.191+03:00",
+  "published_ts": 1797325790,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140483302"
+ },
+ {
+  "id": 140902790,
+  "name": "DevOps (Управление развития технологий международного финансирования)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T16:45:20.647+03:00",
+  "published_ts": 1797860720,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140902790"
+ },
+ {
+  "id": 140993949,
+  "name": "Старший инженер по сопровождению/SRE",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T18:05:10.279+03:00",
+  "published_ts": 1797951910,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140993949"
+ },
+ {
+  "id": 140824538,
+  "name": "Руководитель команды UX-исследований",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-20T19:36:50.667+03:00",
+  "published_ts": 1797784610,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140824538"
+ },
+ {
+  "id": 140509253,
+  "name": "Старший инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T18:46:10.759+03:00",
+  "published_ts": 1797349570,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140509253"
+ },
+ {
+  "id": 140891079,
+  "name": "Инженер по автоматизированному реагированию на угрозы в EDR",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T13:51:47.441+03:00",
+  "published_ts": 1797850307,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140891079"
+ },
+ {
+  "id": 141068890,
+  "name": "Эксперт по превентивной кибербезопасности (DDP)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T10:59:28.433+03:00",
+  "published_ts": 1798099168,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141068890"
+ },
+ {
+  "id": 140093112,
+  "name": "Ведущий инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Владивосток",
+  "experience": "noExperience",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T19:35:50.262+03:00",
+  "published_ts": 1796229350,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140093112"
+ },
+ {
+  "id": 141057126,
+  "name": "Эксперт - бизнес аналитик отчетности цифрового (цифровой учет прав на цифровую валюту)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T17:46:40.389+03:00",
+  "published_ts": 1798037200,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141057126"
+ },
+ {
+  "id": 140212614,
+  "name": "Data Engineer/Data Analyst",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T14:04:20.353+03:00",
+  "published_ts": 1796641460,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140212614"
+ },
+ {
+  "id": 139893496,
+  "name": "Менеджер (Аналитик данных со знанием SQL)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Ставрополь",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-26T11:07:53.276+03:00",
+  "published_ts": 1798272473,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139893496"
+ },
+ {
+  "id": 140546941,
+  "name": "IOS разработчик Senior (Пульс)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T12:18:33.913+03:00",
+  "published_ts": 1797412713,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140546941"
+ },
+ {
+  "id": 140971328,
+  "name": "Инженер по сопровождению АС",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T12:49:20.209+03:00",
+  "published_ts": 1797932960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140971328"
+ },
+ {
+  "id": 141079945,
+  "name": "Инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T14:59:30.353+03:00",
+  "published_ts": 1798113570,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141079945"
+ },
+ {
+  "id": 139607728,
+  "name": "Lead Data engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "to": 500000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeTo": 500000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-15T12:14:10.109+03:00",
+  "published_ts": 1797326050,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139607728"
+ },
+ {
+  "id": 140711208,
+  "name": "Python LLM-разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T16:29:30.462+03:00",
+  "published_ts": 1797600570,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140711208"
+ },
+ {
+  "id": 141052958,
+  "name": "Backend-разработчик на Scala (офис, Нижний Новгород)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T15:06:21.257+03:00",
+  "published_ts": 1798027581,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141052958"
+ },
+ {
+  "id": 140409256,
+  "name": "Руководитель направления в \"Транзакционный банкинг B2C\"",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "164"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T17:38:00.264+03:00",
+  "published_ts": 1796999880,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140409256"
+ },
+ {
+  "id": 140550836,
+  "name": "Лидер направления (управление продуктами и аналитическая отчетность)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T13:28:10.571+03:00",
+  "published_ts": 1797416890,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140550836"
+ },
+ {
+  "id": 140973313,
+  "name": "Главный инженер по сопровождению (ЦАРС), Владивосток",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Владивосток",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T13:07:50.303+03:00",
+  "published_ts": 1797934070,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140973313"
+ },
+ {
+  "id": 140490715,
+  "name": "Middle AI инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T14:34:20.441+03:00",
+  "published_ts": 1797334460,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140490715"
+ },
+ {
+  "id": 139708305,
+  "name": "Руководитель направления",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "107"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T10:24:30.116+03:00",
+  "published_ts": 1797578670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139708305"
+ },
+ {
+  "id": 140958656,
+  "name": "Начальник отдела недвижимости и развития инфрастуктуры",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Ульяновск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T09:59:30.218+03:00",
+  "published_ts": 1797922770,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140958656"
+ },
+ {
+  "id": 140905078,
+  "name": "CV Engineer (GigaChat Pretrain)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T17:01:00.282+03:00",
+  "published_ts": 1797861660,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140905078"
+ },
+ {
+  "id": 140353844,
+  "name": "Инженер Linux (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T16:05:00.227+03:00",
+  "published_ts": 1796907900,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140353844"
+ },
+ {
+  "id": 140876032,
+  "name": "Инженер по сопровождению прикладных банковских сервисов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:35:20.270+03:00",
+  "published_ts": 1797842120,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140876032"
+ },
+ {
+  "id": 140347307,
+  "name": "Руководитель направления контроля рыночных рисков",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T13:34:40.162+03:00",
+  "published_ts": 1796898880,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140347307"
+ },
+ {
+  "id": 140990845,
+  "name": "Data analyst (Центр оценки комплексного продуктового предложения)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T17:26:50.315+03:00",
+  "published_ts": 1797949610,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140990845"
+ },
+ {
+  "id": 139066755,
+  "name": "Robotics Software Engineer (Центр аэрологистики)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T10:29:10.162+03:00",
+  "published_ts": 1796023750,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139066755"
+ },
+ {
+  "id": 139995953,
+  "name": "Data инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T20:50:30.833+03:00",
+  "published_ts": 1796061030,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139995953"
+ },
+ {
+  "id": 141092496,
+  "name": "Главный инженер по сопровождению EDR",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T10:27:10.280+03:00",
+  "published_ts": 1798183630,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141092496"
+ },
+ {
+  "id": 140710870,
+  "name": "Лидер направления (команда мониторинга корпоративных клиентов)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T16:21:10.330+03:00",
+  "published_ts": 1797600070,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140710870"
+ },
+ {
+  "id": 140888761,
+  "name": "Аналитик SOAR",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T13:36:46.931+03:00",
+  "published_ts": 1797849406,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140888761"
+ },
+ {
+  "id": 139688612,
+  "name": "Linux-инженер (СберОС), Новосибирск",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Новосибирск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T07:46:30.113+03:00",
+  "published_ts": 1797482790,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139688612"
+ },
+ {
+  "id": 140601478,
+  "name": "Data analyst в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T10:47:50.716+03:00",
+  "published_ts": 1797493670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140601478"
+ },
+ {
+  "id": 140355152,
+  "name": "Менеджер по непрерывности ИТ-процессов и аварийному восстановлению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "107"
+  ],
+  "area": "Екатеринбург",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T16:40:20.333+03:00",
+  "published_ts": 1796910020,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140355152"
+ },
+ {
+  "id": 139158614,
+  "name": "Разработчик электроники (Центр Квантовых технологий)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T12:40:50.435+03:00",
+  "published_ts": 1796118050,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139158614"
+ },
+ {
+  "id": 140682033,
+  "name": "QA Automation Engineer (Java)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Казань",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T10:08:00.317+03:00",
+  "published_ts": 1797577680,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140682033"
+ },
+ {
+  "id": 141079280,
+  "name": "Инженер WAF по автоматизации защиты приложений и разработке ИИ-агентов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T14:34:48.366+03:00",
+  "published_ts": 1798112088,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141079280"
+ },
+ {
+  "id": 141041300,
+  "name": "Инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T10:33:27.934+03:00",
+  "published_ts": 1798011207,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141041300"
+ },
+ {
+  "id": 140312948,
+  "name": "AQA в ДИТ Строительство (Казань)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Казань",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T15:41:30.238+03:00",
+  "published_ts": 1796820090,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140312948"
+ },
+ {
+  "id": 140113411,
+  "name": "Senior Golang Разработчик (GigaChat)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T11:56:05.447+03:00",
+  "published_ts": 1796288165,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140113411"
+ },
+ {
+  "id": 139984780,
+  "name": "Manual QA Engineer AEF",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T14:57:22.759+03:00",
+  "published_ts": 1796039842,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139984780"
+ },
+ {
+  "id": 140981004,
+  "name": "Lead Data Scientist (команда Мониторинга)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T14:50:10.449+03:00",
+  "published_ts": 1797940210,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140981004"
+ },
+ {
+  "id": 140550817,
+  "name": "Аналитик DWH",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T13:27:20.291+03:00",
+  "published_ts": 1797416840,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140550817"
+ },
+ {
+  "id": 140604110,
+  "name": "Системный аналитик (Международные расчеты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T11:26:00.359+03:00",
+  "published_ts": 1797495960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140604110"
+ },
+ {
+  "id": 140336442,
+  "name": "Ведущий инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T09:43:20.414+03:00",
+  "published_ts": 1796885000,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140336442"
+ },
+ {
+  "id": 139269688,
+  "name": "Ведущий инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "113"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T11:49:30.160+03:00",
+  "published_ts": 1796633370,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139269688"
+ },
+ {
+  "id": 140212725,
+  "name": "Инженер по сопровождению (Барнаул)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Барнаул",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T14:05:30.262+03:00",
+  "published_ts": 1796641530,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140212725"
+ },
+ {
+  "id": 140234526,
+  "name": "Руководитель проекта (Платежные системы и партнерства)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T17:53:09.815+03:00",
+  "published_ts": 1796655189,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140234526"
+ },
+ {
+  "id": 140717380,
+  "name": "Инженер ИИ-помощника GigaChat Prod (IC)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T18:36:00.249+03:00",
+  "published_ts": 1797608160,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140717380"
+ },
+ {
+  "id": 140077262,
+  "name": "Middle+ Product Owner в центр робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T12:55:40.230+03:00",
+  "published_ts": 1796205340,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140077262"
+ },
+ {
+  "id": 140888531,
+  "name": "Методолог производственного процесса Classic ML и AI-агентов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T13:31:46.730+03:00",
+  "published_ts": 1797849106,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140888531"
+ },
+ {
+  "id": 140964699,
+  "name": "Product Security Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T11:26:40.283+03:00",
+  "published_ts": 1797928000,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140964699"
+ },
+ {
+  "id": 140634732,
+  "name": "Системный аналитик (Agentic AI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T18:28:50.170+03:00",
+  "published_ts": 1797521330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140634732"
+ },
+ {
+  "id": 140697651,
+  "name": "Архитектор технологий",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T13:56:00.499+03:00",
+  "published_ts": 1797591360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140697651"
+ },
+ {
+  "id": 141052550,
+  "name": "Backend-разработчик на Scala (офис, Казань)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Казань",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T14:55:40.297+03:00",
+  "published_ts": 1798026940,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141052550"
+ },
+ {
+  "id": 140916287,
+  "name": "Главный инженер сопровождения DDP (Distributed Deception Platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T19:00:00.807+03:00",
+  "published_ts": 1797868800,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140916287"
+ },
+ {
+  "id": 140607285,
+  "name": "Senior AI Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T12:11:00.380+03:00",
+  "published_ts": 1797498660,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140607285"
+ },
+ {
+  "id": 140966770,
+  "name": "Embedded Security Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T11:49:20.784+03:00",
+  "published_ts": 1797929360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140966770"
+ },
+ {
+  "id": 140450943,
+  "name": "DevOps-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T13:43:30.425+03:00",
+  "published_ts": 1797245010,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140450943"
+ },
+ {
+  "id": 140610895,
+  "name": "Старший кредитный аналитик малого бизнеса",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Работа с клиентами",
+  "roles": [
+   "10"
+  ],
+  "area": "Краснодар",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T13:13:00.342+03:00",
+  "published_ts": 1797502380,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140610895"
+ },
+ {
+  "id": 140982349,
+  "name": "Руководитель направления развития защиты конечных устройств",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T15:12:40.786+03:00",
+  "published_ts": 1797941560,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140982349"
+ },
+ {
+  "id": 140911453,
+  "name": "Руководитель направления киберкомплаенс и регуляторного соответствия (индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T18:37:21.287+03:00",
+  "published_ts": 1797867441,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140911453"
+ },
+ {
+  "id": 139725293,
+  "name": "Продуктовый аналитик (911)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "164"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T12:39:31.487+03:00",
+  "published_ts": 1797586771,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139725293"
+ },
+ {
+  "id": 140663460,
+  "name": "Инженер сопровождения инфраструктуры",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T03:11:50.381+03:00",
+  "published_ts": 1797552710,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140663460"
+ },
+ {
+  "id": 140233938,
+  "name": "Руководитель направления по работе с партнерами (International Payments / B2C)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T17:30:40.239+03:00",
+  "published_ts": 1796653840,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140233938"
+ },
+ {
+  "id": 140390364,
+  "name": "Ведущий инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T14:10:12.388+03:00",
+  "published_ts": 1796987412,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140390364"
+ },
+ {
+  "id": 138448963,
+  "name": "Senior разработчик C#",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T17:33:00.571+03:00",
+  "published_ts": 1796308380,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138448963"
+ },
+ {
+  "id": 140895926,
+  "name": "Руководитель направления сетевой безопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "112"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T14:57:08.788+03:00",
+  "published_ts": 1797854228,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140895926"
+ },
+ {
+  "id": 140341281,
+  "name": "Главный специалист обучения нейросетей",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "124"
+  ],
+  "area": "Орск",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 70000,
+   "currencyCode": "RUR",
+   "gross": false,
+   "perModeFrom": 70000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-10T11:15:00.283+03:00",
+  "published_ts": 1796890500,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140341281"
+ },
+ {
+  "id": 140024890,
+  "name": "QA-инженер AEF",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T13:11:04.046+03:00",
+  "published_ts": 1796119864,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140024890"
+ },
+ {
+  "id": 140702054,
+  "name": "Старший инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T14:33:00.408+03:00",
+  "published_ts": 1797593580,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140702054"
+ },
+ {
+  "id": 140339435,
+  "name": "Инженер по автоматизированному тестированию (Python), Хабаровск",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T10:38:50.559+03:00",
+  "published_ts": 1796888330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140339435"
+ },
+ {
+  "id": 140265981,
+  "name": "Менеджер по компенсациям и льготам (C&B Manager)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T16:13:00.429+03:00",
+  "published_ts": 1796735580,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140265981"
+ },
+ {
+  "id": 140428710,
+  "name": "Ведущий инженер (энергетик)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "112"
+  ],
+  "area": "Иркутск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T04:43:16.099+03:00",
+  "published_ts": 1797212596,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140428710"
+ },
+ {
+  "id": 140571126,
+  "name": "Методолог-юрист (криптовалюты, ВЭД)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "155"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T18:36:40.491+03:00",
+  "published_ts": 1797435400,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140571126"
+ },
+ {
+  "id": 140480266,
+  "name": "Ведущий разработчик дистрибутива СберОС (Хабаровск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Хабаровск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T11:17:10.201+03:00",
+  "published_ts": 1797322630,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140480266"
+ },
+ {
+  "id": 140699743,
+  "name": "DevOps (AI платформы на базе LLM)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Екатеринбург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T14:11:00.420+03:00",
+  "published_ts": 1797592260,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140699743"
+ },
+ {
+  "id": 140905536,
+  "name": "Руководитель направления по защите инфраструктуры Linux",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T17:21:20.311+03:00",
+  "published_ts": 1797862880,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140905536"
+ },
+ {
+  "id": 140311521,
+  "name": "Главный специалист по обучению нейросетей",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Стерлитамак",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 60000,
+   "currencyCode": "RUR",
+   "gross": false,
+   "perModeFrom": 60000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-09T15:09:50.316+03:00",
+  "published_ts": 1796818190,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140311521"
+ },
+ {
+  "id": 140682646,
+  "name": "Системный аналитик (HR платформа Пульс)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T10:25:00.166+03:00",
+  "published_ts": 1797578700,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140682646"
+ },
+ {
+  "id": 140482029,
+  "name": "Главный специалист обучения нейросетей",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "126"
+  ],
+  "area": "Салават",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 60000,
+   "currencyCode": "RUR",
+   "gross": false,
+   "perModeFrom": 60000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-15T11:52:40.171+03:00",
+  "published_ts": 1797324760,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140482029"
+ },
+ {
+  "id": 140255187,
+  "name": "Инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T12:32:08.311+03:00",
+  "published_ts": 1796722328,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140255187"
+ },
+ {
+  "id": 139588588,
+  "name": "Дежурный инженер по телекоммуникационным/сетевым системам банка",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T14:34:20.111+03:00",
+  "published_ts": 1797248060,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/139588588"
+ },
+ {
+  "id": 140357468,
+  "name": "Техник-лаборант",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T17:35:10.376+03:00",
+  "published_ts": 1796913310,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140357468"
+ },
+ {
+  "id": 139328581,
+  "name": "Лидер Центра развития CX компетенций (B2C)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Agile",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T15:33:55.383+03:00",
+  "published_ts": 1796646835,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139328581"
+ },
+ {
+  "id": 139964993,
+  "name": "Middle Python разработчик (Mythos)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T09:22:40.595+03:00",
+  "published_ts": 1796019760,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139964993"
+ },
+ {
+  "id": 140566746,
+  "name": "Архитектор кластера единой модели данных (DME)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T17:33:40.305+03:00",
+  "published_ts": 1797431620,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140566746"
+ },
+ {
+  "id": 140717338,
+  "name": "ML-инженер обучения и alignment моделей ассистента (Senior, IC)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T18:31:31.082+03:00",
+  "published_ts": 1797607891,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140717338"
+ },
+ {
+  "id": 139995589,
+  "name": "Product Owner в команду Ранжирование",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T20:07:50.465+03:00",
+  "published_ts": 1796058470,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139995589"
+ },
+ {
+  "id": 139664996,
+  "name": "Корпоративный архитектор",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T09:21:20.109+03:00",
+  "published_ts": 1797574880,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139664996"
+ },
+ {
+  "id": 140146384,
+  "name": "Ведущий системный аналитик (Развитие внешнеэкономического партнерства)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T11:03:35.423+03:00",
+  "published_ts": 1796371415,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140146384"
+ },
+ {
+  "id": 140319530,
+  "name": "Инженер по автоматизированному тестированию",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Новосибирск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T17:47:10.280+03:00",
+  "published_ts": 1796827630,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140319530"
+ },
+ {
+  "id": 140244166,
+  "name": "Системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T08:53:50.901+03:00",
+  "published_ts": 1796709230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140244166"
+ },
+ {
+  "id": 140371328,
+  "name": "Techlead в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T10:33:00.413+03:00",
+  "published_ts": 1796974380,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140371328"
+ },
+ {
+  "id": 140153846,
+  "name": "Системный аналитик (Senior)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T13:43:50.432+03:00",
+  "published_ts": 1796381030,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140153846"
+ },
+ {
+  "id": 140624839,
+  "name": "Senior python инженер (AIFA)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T16:12:00.288+03:00",
+  "published_ts": 1797513120,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140624839"
+ },
+ {
+  "id": 140374928,
+  "name": "Senior ML Engineer (Prod ML) в Kandinsky",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T11:51:00.448+03:00",
+  "published_ts": 1796979060,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "REMOTE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140374928"
+ },
+ {
+  "id": 139937335,
+  "name": "Аналитик по развитию (Strategy & Operations / Российско-Индийский деловой совет)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-27T17:13:50.599+03:00",
+  "published_ts": 1795788830,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139937335"
+ },
+ {
+  "id": 140017942,
+  "name": "Бизнес-аналитик в продукт «AI-агент по управлению оценкой бюджета строительных проектов»",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T12:25:36.852+03:00",
+  "published_ts": 1796117136,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140017942"
+ },
+ {
+  "id": 140072325,
+  "name": "Ведущий инженер по сопровождению",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T11:32:00.260+03:00",
+  "published_ts": 1796200320,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140072325"
+ },
+ {
+  "id": 140388629,
+  "name": "Data Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T13:59:34.539+03:00",
+  "published_ts": 1796986774,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140388629"
+ },
+ {
+  "id": 140275124,
+  "name": "Ведущий инженер-тополог высокоскоростных плат (Центр квантовых технологий)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T18:14:50.387+03:00",
+  "published_ts": 1796742890,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140275124"
+ },
+ {
+  "id": 140677086,
+  "name": "DevSecOps в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T08:51:00.201+03:00",
+  "published_ts": 1797573060,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140677086"
+ },
+ {
+  "id": 140693756,
+  "name": "Главный инженер по сопровождению автоматизированных систем (Управление внутреннего аудита)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T12:54:50.560+03:00",
+  "published_ts": 1797587690,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140693756"
+ },
+ {
+  "id": 139902622,
+  "name": "Главный инженер по сопровождению (Иммерсивных решений)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 250000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-24T10:18:40.181+03:00",
+  "published_ts": 1798096720,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139902622"
+ },
+ {
+  "id": 140218617,
+  "name": "Инженер по сопровождению (Хабаровск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T14:42:20.181+03:00",
+  "published_ts": 1796643740,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140218617"
+ },
+ {
+  "id": 138015282,
+  "name": "Главный специалист по разметке данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Начало карьеры",
+  "roles": [
+   "73"
+  ],
+  "area": "Орел",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 83000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 83000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-24T10:38:08.793+03:00",
+  "published_ts": 1798097888,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138015282"
+ },
+ {
+  "id": 140600308,
+  "name": "Data scientist",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T10:31:20.301+03:00",
+  "published_ts": 1797492680,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140600308"
+ },
+ {
+  "id": 140556077,
+  "name": "Senior Системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T14:52:40.179+03:00",
+  "published_ts": 1797421960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140556077"
+ },
+ {
+  "id": 139992861,
+  "name": "Системный аналитик-инженер (Mythos)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T17:31:20.682+03:00",
+  "published_ts": 1796049080,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139992861"
+ },
+ {
+  "id": 140069355,
+  "name": "Бизнес-аналитик (ALM / Индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T11:01:30.280+03:00",
+  "published_ts": 1796198490,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140069355"
+ },
+ {
+  "id": 140351505,
+  "name": "Владелец продукта (торговый функционал и карточки продукта в «СберИнвестиции»)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T15:11:36.736+03:00",
+  "published_ts": 1796904696,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140351505"
+ },
+ {
+  "id": 139699003,
+  "name": "Главный специалист по разметке данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Начало карьеры",
+  "roles": [
+   "73"
+  ],
+  "area": "Тамбов",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 83000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 83000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-25T16:28:50.978+03:00",
+  "published_ts": 1798205330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139699003"
+ },
+ {
+  "id": 140125345,
+  "name": "Риск-менеджер (Республика Алтай, с.Манжерок)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 250000,
+   "to": 350000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "perModeTo": 350000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-03T16:09:00.298+03:00",
+  "published_ts": 1796303340,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140125345"
+ },
+ {
+  "id": 140607345,
+  "name": "Архитектор кибербезопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T12:12:30.373+03:00",
+  "published_ts": 1797498750,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140607345"
+ },
+ {
+  "id": 140604030,
+  "name": "ML Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T11:24:00.302+03:00",
+  "published_ts": 1797495840,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140604030"
+ },
+ {
+  "id": 140711843,
+  "name": "Apache NiFi Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T16:43:21.253+03:00",
+  "published_ts": 1797601401,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140711843"
+ },
+ {
+  "id": 139988911,
+  "name": "Ведущий аналитик данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Agile",
+  "roles": [
+   "164"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T16:22:00.383+03:00",
+  "published_ts": 1796044920,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139988911"
+ },
+ {
+  "id": 140603762,
+  "name": "Ведущий Java разработчик (Международные расчеты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T11:17:40.232+03:00",
+  "published_ts": 1797495460,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140603762"
+ },
+ {
+  "id": 139929021,
+  "name": "Бизнес-аналитик проекта «Криптографический сервис Цифрового депозитария»/Специалист по работе с СКЗИ",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T15:47:10.168+03:00",
+  "published_ts": 1797857230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139929021"
+ },
+ {
+  "id": 140268700,
+  "name": "Stream Team Lead/STL в change-команду",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T17:05:30.385+03:00",
+  "published_ts": 1796738730,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140268700"
+ },
+ {
+  "id": 140146691,
+  "name": "Инженер третьей линии технической поддержки (Sber AntiFraud Platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T11:08:34.965+03:00",
+  "published_ts": 1796371714,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140146691"
+ },
+ {
+  "id": 140336982,
+  "name": "DevOps-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Новосибирск",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T09:54:50.647+03:00",
+  "published_ts": 1796885690,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140336982"
+ },
+ {
+  "id": 140125485,
+  "name": "Риск-менеджер (Республика Алтай, с. Манжерок)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Горно-Алтайск",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 250000,
+   "to": 350000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "perModeTo": 350000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-03T16:11:10.504+03:00",
+  "published_ts": 1796303470,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140125485"
+ },
+ {
+  "id": 140230317,
+  "name": "Senior SRE (Центр Робототехники)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T16:12:51.148+03:00",
+  "published_ts": 1796649171,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140230317"
+ },
+ {
+  "id": 140547993,
+  "name": "Эксперт по безопасности GenAI-моделей (LLM/MLM) и приложений",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T12:41:50.285+03:00",
+  "published_ts": 1797414110,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140547993"
+ },
+ {
+  "id": 140210744,
+  "name": "Middle data scientist (антифрод)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T13:25:59.560+03:00",
+  "published_ts": 1796639159,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140210744"
+ },
+ {
+  "id": 139159162,
+  "name": "Data Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T12:30:40.267+03:00",
+  "published_ts": 1796031040,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139159162"
+ },
+ {
+  "id": 139480491,
+  "name": "Ведущий инженер-разработчик микросхем mixed-signal ASIC (Центр квантовых технологий)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T11:21:00.178+03:00",
+  "published_ts": 1796718060,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139480491"
+ },
+ {
+  "id": 139859413,
+  "name": "Senior Java-разработчик (Всего средств)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Казань",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-23T10:13:27.604+03:00",
+  "published_ts": 1798010007,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139859413"
+ },
+ {
+  "id": 140012011,
+  "name": "Ведущий специалист технической поддержки систем безопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "121"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 88750,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 88750,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-24T19:08:33.690+03:00",
+  "published_ts": 1798128513,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140012011"
+ },
+ {
+  "id": 140454541,
+  "name": "Главный инженер по сопровождению (офис, Хабаровск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Хабаровск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T15:01:10.463+03:00",
+  "published_ts": 1797249670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140454541"
+ },
+ {
+  "id": 140092475,
+  "name": "Аналитик по развитию AI-агентов для финансовой оценки",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T18:36:30.578+03:00",
+  "published_ts": 1796225790,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140092475"
+ },
+ {
+  "id": 140318767,
+  "name": "QA / Test Automation Engineer (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T17:14:11.328+03:00",
+  "published_ts": 1796825651,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140318767"
+ },
+ {
+  "id": 140686262,
+  "name": "Senior ML-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T11:02:40.413+03:00",
+  "published_ts": 1797580960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140686262"
+ },
+ {
+  "id": 140461074,
+  "name": "Системный аналитик (HR-платформа Пульс)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T17:22:05.016+03:00",
+  "published_ts": 1797258125,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140461074"
+ },
+ {
+  "id": 140507369,
+  "name": "Solution architect (911)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T17:43:50.606+03:00",
+  "published_ts": 1797345830,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140507369"
+ },
+ {
+  "id": 139990888,
+  "name": "Инженер внедрения (ITIL)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "121"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T15:56:00.186+03:00",
+  "published_ts": 1798116960,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139990888"
+ },
+ {
+  "id": 140489209,
+  "name": "AppSecOps в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T13:58:10.213+03:00",
+  "published_ts": 1797332290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140489209"
+ },
+ {
+  "id": 140570867,
+  "name": "Ведущий Python backend developer (AI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T18:10:00.383+03:00",
+  "published_ts": 1797433800,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140570867"
+ },
+ {
+  "id": 140261041,
+  "name": "Team lead golang (GigaChat)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T14:31:34.497+03:00",
+  "published_ts": 1796729494,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140261041"
+ },
+ {
+  "id": 140717253,
+  "name": "ML-инженер платформы данных (Senior, IC)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T18:22:12.179+03:00",
+  "published_ts": 1797607332,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140717253"
+ },
+ {
+  "id": 140111911,
+  "name": "Ведущий инженер по сопровождению (Antifraud)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T11:25:40.204+03:00",
+  "published_ts": 1796286340,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140111911"
+ },
+ {
+  "id": 140023402,
+  "name": "NLP Engineer (Gigachat)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T13:01:03.799+03:00",
+  "published_ts": 1796119263,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140023402"
+ },
+ {
+  "id": 140452140,
+  "name": "Инженер по сопровождению (система \"Кросс-продуктовый профиль клиента\")",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T14:06:50.823+03:00",
+  "published_ts": 1797246410,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140452140"
+ },
+ {
+  "id": 139920841,
+  "name": "Разработчик СВЧ электроники (Центр квантовых технологий)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T16:16:20.118+03:00",
+  "published_ts": 1797858980,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139920841"
+ },
+ {
+  "id": 140165317,
+  "name": "Бизнес-аналитик (Accounts + Tariffs / Индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "150"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T18:49:46.499+03:00",
+  "published_ts": 1796399386,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140165317"
+ },
+ {
+  "id": 140203116,
+  "name": "Системный аналитик (Бизнес помощник)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T11:12:50.155+03:00",
+  "published_ts": 1796631170,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140203116"
+ },
+ {
+  "id": 140234455,
+  "name": "Специалист по кибербезопасности и защите данных (индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T17:50:00.520+03:00",
+  "published_ts": 1796655000,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140234455"
+ },
+ {
+  "id": 140357378,
+  "name": "Инженер Linux (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T17:31:40.395+03:00",
+  "published_ts": 1796913100,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140357378"
+ },
+ {
+  "id": 140320593,
+  "name": "Корпоративный Архитектор по направлению Стратегия и Развитие",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "36"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T18:47:10.259+03:00",
+  "published_ts": 1796831230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140320593"
+ },
+ {
+  "id": 139855755,
+  "name": "SRE engineer (911)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-21T11:34:50.123+03:00",
+  "published_ts": 1797842090,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139855755"
+ },
+ {
+  "id": 139217649,
+  "name": "Руководитель направления по регулированию цифровых валют",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T11:59:10.145+03:00",
+  "published_ts": 1796029150,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139217649"
+ },
+ {
+  "id": 141082996,
+  "name": "Методолог кибербезопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T16:57:50.414+03:00",
+  "published_ts": 1798120670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/141082996"
+ },
+ {
+  "id": 140565402,
+  "name": "Ml Lead (GenAI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T17:24:10.277+03:00",
+  "published_ts": 1797431050,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140565402"
+ },
+ {
+  "id": 140574184,
+  "name": "Tech Lead ML (Поток)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T20:07:00.204+03:00",
+  "published_ts": 1797440820,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140574184"
+ },
+ {
+  "id": 138639599,
+  "name": "Начальник центра комплексной поддержки",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "107"
+  ],
+  "area": "Тамбов",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T16:19:00.508+03:00",
+  "published_ts": 1796822340,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138639599"
+ },
+ {
+  "id": 140345042,
+  "name": "Senior Research Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T12:38:50.331+03:00",
+  "published_ts": 1796895530,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140345042"
+ },
+ {
+  "id": 140111856,
+  "name": "Senior Python developer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T11:24:51.509+03:00",
+  "published_ts": 1796286291,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140111856"
+ },
+ {
+  "id": 140451130,
+  "name": "TechLead Java (Ипотека в СБОЛ)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T13:47:20.185+03:00",
+  "published_ts": 1797245240,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140451130"
+ },
+ {
+  "id": 140452793,
+  "name": "Владелец продукта Отраслевые кредитные стратегии и Портфельное управление",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "73"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T14:22:10.416+03:00",
+  "published_ts": 1797247330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140452793"
+ },
+ {
+  "id": 140684014,
+  "name": "DevOps-инженер (система управления киберугрозами)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-18T10:45:50.202+03:00",
+  "published_ts": 1797579950,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140684014"
+ },
+ {
+  "id": 140087245,
+  "name": "Senior/Middle+ Data Science",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T16:06:50.613+03:00",
+  "published_ts": 1796216810,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140087245"
+ },
+ {
+  "id": 140257893,
+  "name": "Главный специалист по разметке данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "10"
+  ],
+  "area": "Саранск",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 83000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 83000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-08T13:27:10.274+03:00",
+  "published_ts": 1796725630,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140257893"
+ },
+ {
+  "id": 140407197,
+  "name": "Senior системный аналитик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T16:42:00.305+03:00",
+  "published_ts": 1796996520,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140407197"
+ },
+ {
+  "id": 140546817,
+  "name": "Lead iOS разработки (Пульс)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T12:15:20.458+03:00",
+  "published_ts": 1797412520,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140546817"
+ },
+ {
+  "id": 140313432,
+  "name": "ML-инженер (Creator)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T15:55:10.341+03:00",
+  "published_ts": 1796820910,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140313432"
+ },
+ {
+  "id": 140049943,
+  "name": "Senior AI инженер (Smart Support)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T17:41:50.187+03:00",
+  "published_ts": 1796136110,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140049943"
+ },
+ {
+  "id": 140487207,
+  "name": "Middle IT-аналитик (команда Центра снабжения)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T13:25:09.842+03:00",
+  "published_ts": 1797330309,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140487207"
+ },
+ {
+  "id": 139752182,
+  "name": "DevOps инженер (SberUnity и Школьный и студенческий акселератор)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 250000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 250000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-22T14:15:10.094+03:00",
+  "published_ts": 1797938110,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139752182"
+ },
+ {
+  "id": 140486990,
+  "name": "Senior System Analyst (Investment banking platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T13:18:50.198+03:00",
+  "published_ts": 1797329930,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140486990"
+ },
+ {
+  "id": 140010721,
+  "name": "Старший разработчик фотонных интегральных схем (Центр квантовых технологий)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T10:48:10.317+03:00",
+  "published_ts": 1796111290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140010721"
+ },
+ {
+  "id": 140446619,
+  "name": "Системный аналитик (команда \"Расходные драйверные модели\")",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T12:14:30.295+03:00",
+  "published_ts": 1797239670,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140446619"
+ },
+ {
+  "id": 140165668,
+  "name": "Senior AI / Prompt Engineer (ядро команды Agentic Platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T19:22:00.281+03:00",
+  "published_ts": 1796401320,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140165668"
+ },
+ {
+  "id": 140407790,
+  "name": "Системный аналитик (middle/middle+)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:42.703+03:00",
+  "published_ts": 1798205742,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140407790"
+ },
+ {
+  "id": 140111797,
+  "name": "Senior-python разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T11:23:30.243+03:00",
+  "published_ts": 1796286210,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140111797"
+ },
+ {
+  "id": 140019406,
+  "name": "Senior Python-разработчик AEF Lite",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T12:35:49.802+03:00",
+  "published_ts": 1796117749,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140019406"
+ },
+ {
+  "id": 140314552,
+  "name": "Data Scientist\\AI Engineer (Senior)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T16:21:00.587+03:00",
+  "published_ts": 1796822460,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140314552"
+ },
+ {
+  "id": 140072428,
+  "name": "DevOps-инженер (Antifraud)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Казань",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T11:34:10.229+03:00",
+  "published_ts": 1796200450,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140072428"
+ },
+ {
+  "id": 137354341,
+  "name": "CUDA Engineer (GigaChat)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-04T12:24:50.179+03:00",
+  "published_ts": 1796376290,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/137354341"
+ },
+ {
+  "id": 140558646,
+  "name": "DevOps-инженер (Диск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T15:47:10.365+03:00",
+  "published_ts": 1797425230,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140558646"
+ },
+ {
+  "id": 139608228,
+  "name": "Руководитель подразделения обработки данных систем видеоконтроля",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "121"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 120000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 120000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-26T15:10:12.557+03:00",
+  "published_ts": 1798287012,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139608228"
+ },
+ {
+  "id": 140260379,
+  "name": "Tech Lead Python (GigaChat)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T14:16:43.848+03:00",
+  "published_ts": 1796728603,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140260379"
+ },
+ {
+  "id": 140405296,
+  "name": "Архитектор сервиса",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T16:29:50.156+03:00",
+  "published_ts": 1796995790,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140405296"
+ },
+ {
+  "id": 140530422,
+  "name": "DevOps-инженер (AI HUB Кибербезопасности)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Рязань",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T07:06:32.094+03:00",
+  "published_ts": 1797393992,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140530422"
+ },
+ {
+  "id": 139991155,
+  "name": "Middle Data scientist",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-24T10:59:27.503+03:00",
+  "published_ts": 1798099167,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139991155"
+ },
+ {
+  "id": 138910776,
+  "name": "Руководитель проектов по технологическому развитию клиентов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Экспертам и руководителям",
+  "roles": [
+   "107"
+  ],
+  "area": "Симферополь",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-26T11:05:20.760+03:00",
+  "published_ts": 1798272320,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138910776"
+ },
+ {
+  "id": 140117869,
+  "name": "ML Engineer (Поток)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T13:20:50.427+03:00",
+  "published_ts": 1796293250,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140117869"
+ },
+ {
+  "id": 140275185,
+  "name": "Senior ML Engineer в Kandinsky",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T18:16:40.300+03:00",
+  "published_ts": 1796743000,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140275185"
+ },
+ {
+  "id": 140018731,
+  "name": "AQA Python (InterOS)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T12:30:49.803+03:00",
+  "published_ts": 1796117449,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140018731"
+ },
+ {
+  "id": 140294553,
+  "name": "AI security Lead в Центр Робототехники",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T11:27:50.336+03:00",
+  "published_ts": 1796804870,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140294553"
+ },
+ {
+  "id": 140619940,
+  "name": "Middle/Senior Devops-инженер (внутренний аудит)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T15:13:50.332+03:00",
+  "published_ts": 1797509630,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140619940"
+ },
+ {
+  "id": 140258818,
+  "name": "Senior Data Scientist",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T13:45:10.204+03:00",
+  "published_ts": 1796726710,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140258818"
+ },
+ {
+  "id": 140334753,
+  "name": "Senior Python разработчик",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T08:58:50.514+03:00",
+  "published_ts": 1796882330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140334753"
+ },
+ {
+  "id": 140982020,
+  "name": "Руководитель направления развития защиты виртуализации и контейнеризации",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-22T15:04:11.985+03:00",
+  "published_ts": 1797941051,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140982020"
+ },
+ {
+  "id": 140193015,
+  "name": "Главный специалист разметки данных GigaChat",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Начало карьеры",
+  "roles": [
+   "10"
+  ],
+  "area": "Димитровград",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 75800,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 75800,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-07T08:04:40.398+03:00",
+  "published_ts": 1796619880,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140193015"
+ },
+ {
+  "id": 140458555,
+  "name": "Корпоративный архитектор",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T16:26:50.178+03:00",
+  "published_ts": 1797254810,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140458555"
+ },
+ {
+  "id": 140235721,
+  "name": "ML разработчик - инженер в области ИИ",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T19:06:14.696+03:00",
+  "published_ts": 1796659574,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140235721"
+ },
+ {
+  "id": 139307263,
+  "name": "Руководитель направления аналитики (Центр сопровождения гос. продуктов и платежных сервисов)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T16:45:18.883+03:00",
+  "published_ts": 1796651118,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139307263"
+ },
+ {
+  "id": 140131509,
+  "name": "Корпоративный архитектор",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T20:48:33.073+03:00",
+  "published_ts": 1796320113,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140131509"
+ },
+ {
+  "id": 140480161,
+  "name": "Ведущий разработчик дистрибутива СберОС (Новосибирск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Новосибирск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T11:14:40.324+03:00",
+  "published_ts": 1797322480,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140480161"
+ },
+ {
+  "id": 139588376,
+  "name": "Руководитель подразделения технической поддержки систем безопасности банка",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "121"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between1And3",
+  "compensation": {
+   "from": 151000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 151000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-26T15:11:27.317+03:00",
+  "published_ts": 1798287087,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139588376"
+ },
+ {
+  "id": 140501508,
+  "name": "Middle DevOps Engineer (CD-платформа)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T16:05:20.387+03:00",
+  "published_ts": 1797339920,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140501508"
+ },
+ {
+  "id": 140352899,
+  "name": "Data Scientist (LLM & ML) в команду «История операций» СберБанк Онлайн",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T15:45:40.225+03:00",
+  "published_ts": 1796906740,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140352899"
+ },
+ {
+  "id": 140037005,
+  "name": "Reinforcement Learning Engineer/RL еngineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T14:45:00.189+03:00",
+  "published_ts": 1796125500,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140037005"
+ },
+ {
+  "id": 139656806,
+  "name": "Корпоративный архитектор ДКА",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T13:09:10.158+03:00",
+  "published_ts": 1797415750,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139656806"
+ },
+ {
+  "id": 139655852,
+  "name": "SRE/DevOps инженер (AI Infrastructure)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T15:17:20.151+03:00",
+  "published_ts": 1797337040,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139655852"
+ },
+ {
+  "id": 139980715,
+  "name": "ML Research Engineer (LLM, агенты, прогнозирование)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T13:40:40.244+03:00",
+  "published_ts": 1796035240,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139980715"
+ },
+ {
+  "id": 140444658,
+  "name": "Data Engineering Team Lead (Руководитель направления потоковой и пакетной загрузки данных)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "107"
+  ],
+  "area": "Санкт-Петербург",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T11:54:20.236+03:00",
+  "published_ts": 1797238460,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140444658"
+ },
+ {
+  "id": 140257008,
+  "name": "Руководитель CI-платформы (Новосибирск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Новосибирск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T13:06:10.402+03:00",
+  "published_ts": 1796724370,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140257008"
+ },
+ {
+  "id": 140266635,
+  "name": "Tech Lead Java (Международные расчеты)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T16:25:30.222+03:00",
+  "published_ts": 1796736330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140266635"
+ },
+ {
+  "id": 140449598,
+  "name": "Middle AQA инженер (Java)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T13:14:20.241+03:00",
+  "published_ts": 1797243260,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140449598"
+ },
+ {
+  "id": 140157962,
+  "name": "Архитектор-разработчик Ai-систем",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "125"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:42.849+03:00",
+  "published_ts": 1798205742,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140157962"
+ },
+ {
+  "id": 140274043,
+  "name": "Senior ML Engineer (Prod ML) в Kandinsky",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T18:05:38.992+03:00",
+  "published_ts": 1796742338,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140274043"
+ },
+ {
+  "id": 140462137,
+  "name": "Senior инженер по сопровождению (индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T18:01:35.989+03:00",
+  "published_ts": 1797260495,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140462137"
+ },
+ {
+  "id": 140257877,
+  "name": "Эксперт кибербезопасности и безопасности бизнес-процессов",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T13:26:41.135+03:00",
+  "published_ts": 1796725601,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140257877"
+ },
+ {
+  "id": 140319061,
+  "name": "Мейнтейнер / Инженер Linux (СберОС)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "114"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-09T17:27:00.484+03:00",
+  "published_ts": 1796826420,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140319061"
+ },
+ {
+  "id": 140113403,
+  "name": "Senior Data Science (Блок Сеть продаж)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Data Science",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T11:56:00.684+03:00",
+  "published_ts": 1796288160,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140113403"
+ },
+ {
+  "id": 140041768,
+  "name": "Портфельный аналитик (Транзакционные и кредитные продукты / Индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T15:13:23.372+03:00",
+  "published_ts": 1796127203,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140041768"
+ },
+ {
+  "id": 140596492,
+  "name": "Backend-разработчик на Scala (Новосибирск)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Новосибирск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-17T09:28:20.582+03:00",
+  "published_ts": 1797488900,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140596492"
+ },
+ {
+  "id": 140486749,
+  "name": "Lead python-разработчик (Медиа AI)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T13:11:09.597+03:00",
+  "published_ts": 1797329469,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140486749"
+ },
+ {
+  "id": 140147417,
+  "name": "Middle+ Machine Learning Engineer (ML Infrastructure & Highload)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:41.999+03:00",
+  "published_ts": 1798205741,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140147417"
+ },
+ {
+  "id": 140233917,
+  "name": "Лидер группы бизнес-поддержки систем безопасности",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "121"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "between3And6",
+  "compensation": {
+   "from": 95000,
+   "currencyCode": "RUR",
+   "gross": true,
+   "perModeFrom": 95000,
+   "mode": "MONTH"
+  },
+  "published_at": "2026-12-16T19:00:42.794+03:00",
+  "published_ts": 1797436842,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140233917"
+ },
+ {
+  "id": 139163927,
+  "name": "ML Engineer (Kandinsky)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T14:13:20.179+03:00",
+  "published_ts": 1796123600,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139163927"
+ },
+ {
+  "id": 140079830,
+  "name": "Senior SRE / DevOps-инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-02T13:45:30.270+03:00",
+  "published_ts": 1796208330,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140079830"
+ },
+ {
+  "id": 140537830,
+  "name": "Главный эксперт отдела развития технологий криптозащиты (индийское направление)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "116"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-16T09:55:30.614+03:00",
+  "published_ts": 1797404130,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140537830"
+ },
+ {
+  "id": 140546471,
+  "name": "Middle Big Data разработчик (Java)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:41.842+03:00",
+  "published_ts": 1798205741,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140546471"
+ },
+ {
+  "id": 140122349,
+  "name": "Ведущий аналитик (Резервы)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:43.732+03:00",
+  "published_ts": 1798205743,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140122349"
+ },
+ {
+  "id": 138984188,
+  "name": "Методолог-архитектор по автоматизации P&L",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-27T11:27:24.573+03:00",
+  "published_ts": 1795768044,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138984188"
+ },
+ {
+  "id": 140089766,
+  "name": "Начальник отдела по разметке данных",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "107"
+  ],
+  "area": "Саранск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-26T17:05:17.160+03:00",
+  "published_ts": 1798293917,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140089766"
+ },
+ {
+  "id": 139873741,
+  "name": "Middle Data Scientist (SafeHub)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between1And3",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:43.227+03:00",
+  "published_ts": 1798205743,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139873741"
+ },
+ {
+  "id": 140337654,
+  "name": "TechLead GO (AI PDLC)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. Кибербезопасность",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-10T10:06:00.457+03:00",
+  "published_ts": 1796886360,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140337654"
+ },
+ {
+  "id": 140193854,
+  "name": "Senior DevOps инженер (Глобальные рынки)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T08:34:00.878+03:00",
+  "published_ts": 1796621640,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140193854"
+ },
+ {
+  "id": 140367786,
+  "name": "Data Engineer (команда операционных рисков)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "156"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:43.571+03:00",
+  "published_ts": 1798205743,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140367786"
+ },
+ {
+  "id": 139977511,
+  "name": "Middle DevOps инженер (ДКА)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-11-30T12:38:50.288+03:00",
+  "published_ts": 1796031530,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139977511"
+ },
+ {
+  "id": 140198953,
+  "name": "DevOps-инженер (ERM)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:42.412+03:00",
+  "published_ts": 1798205742,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140198953"
+ },
+ {
+  "id": 140501363,
+  "name": "Middle DevOps Engineer (CD-платформа)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T16:04:30.204+03:00",
+  "published_ts": 1797339870,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140501363"
+ },
+ {
+  "id": 140501283,
+  "name": "Middle DevOps Engineer (Enabling Team)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T16:04:00.370+03:00",
+  "published_ts": 1797339840,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140501283"
+ },
+ {
+  "id": 139607451,
+  "name": "AutoQA (команда операционных рисков)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "112"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:41.514+03:00",
+  "published_ts": 1798205741,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139607451"
+ },
+ {
+  "id": 140501200,
+  "name": "Middle DevOps Engineer (Платформа)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T16:03:30.310+03:00",
+  "published_ts": 1797339810,
+  "internship": false,
+  "work_formats": [
+   {}
+  ],
+  "url": "https://hh.ru/vacancy/140501200"
+ },
+ {
+  "id": 140449709,
+  "name": "Middle AQA Java инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "124"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T13:17:20.187+03:00",
+  "published_ts": 1797243440,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140449709"
+ },
+ {
+  "id": 140378426,
+  "name": "Senior ML Engineer",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-11T12:49:00.187+03:00",
+  "published_ts": 1796982540,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140378426"
+ },
+ {
+  "id": 140132430,
+  "name": "Архитектор (трайб Риски корпоративно-инвестиционного бизнеса)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "36"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-03T23:35:30.230+03:00",
+  "published_ts": 1796330130,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140132430"
+ },
+ {
+  "id": 140276538,
+  "name": "Middle DevOps-инженер (Market Connectivity Platform)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-08T20:19:10.486+03:00",
+  "published_ts": 1796750350,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE",
+     "HYBRID"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140276538"
+ },
+ {
+  "id": 139547870,
+  "name": "Tech Lead Data Science в платформу ГенИИ",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "96"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T15:16:30.271+03:00",
+  "published_ts": 1797250590,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139547870"
+ },
+ {
+  "id": 140234022,
+  "name": "Senior DevOps инженер автоматизации",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Нижний Новгород",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-07T17:34:00.333+03:00",
+  "published_ts": 1796654040,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140234022"
+ },
+ {
+  "id": 140394163,
+  "name": "Fullstack аналитик Senior (AlmaTrit)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "148"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:42.566+03:00",
+  "published_ts": 1798205742,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140394163"
+ },
+ {
+  "id": 139119109,
+  "name": "Middle DevOps инженер",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "160"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-01T12:25:36.473+03:00",
+  "published_ts": 1796117136,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/139119109"
+ },
+ {
+  "id": 140496899,
+  "name": "Архитектор функциональных областей ГАК \"Продажи в КПК КИБ\"",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "36"
+  ],
+  "area": "Москва",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-15T15:37:20.739+03:00",
+  "published_ts": 1797338240,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140496899"
+ },
+ {
+  "id": 140147643,
+  "name": "Senior Data Scientist (Внутренняя безопасность)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "165"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:41.680+03:00",
+  "published_ts": 1798205741,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140147643"
+ },
+ {
+  "id": 138614855,
+  "name": "Начальник управления кредитных рисков клиентов юридических лиц",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер для экспертов",
+  "roles": [
+   "157"
+  ],
+  "area": "Новосибирск",
+  "experience": "between3And6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-14T10:31:49.496+03:00",
+  "published_ts": 1797233509,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/138614855"
+ },
+ {
+  "id": 140233473,
+  "name": "Senior python developer/TeamLead (команда операционных рисков)",
+  "employer_id": 3529,
+  "employer_name": "СБЕР",
+  "visible_name": "Сбер. IT",
+  "roles": [
+   "104"
+  ],
+  "area": "Москва",
+  "experience": "moreThan6",
+  "compensation": {
+   "noCompensation": {}
+  },
+  "published_at": "2026-12-25T16:35:43.888+03:00",
+  "published_ts": 1798205743,
+  "internship": false,
+  "work_formats": [
+   {
+    "workFormatsElement": [
+     "ON_SITE"
+    ]
+   }
+  ],
+  "url": "https://hh.ru/vacancy/140233473"
+ }
+]

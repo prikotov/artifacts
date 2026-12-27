@@ -1,0 +1,158 @@
+[
+ {
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Прочитай бриф data/research-it-rf/brief.md целиком и выполни его полно",
+  "usage": {
+   "input": 1052171,
+   "output": 412847,
+   "cacheRead": 33413626,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 151890,
+   "turns": 258
+  },
+  "reasoning": 164873,
+  "wall_s": 3780,
+  "skills": [
+   "cbr-core",
+   "interfax-core",
+   "knowledge-extraction",
+   "kommersant-core",
+   "moex-iss-core",
+   "news-rss-core",
+   "prime-core",
+   "rbc-core",
+   "web-research-fallback",
+   "youtube-core"
+  ],
+  "tools": {
+   "read": 38,
+   "bash": 292,
+   "write": 2,
+   "edit": 6
+  }
+ },
+ {
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Прочитай бриф data/research-sber/brief.md целиком и выполни его полнос",
+  "usage": {
+   "input": 718667,
+   "output": 304027,
+   "cacheRead": 26335007,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 54296,
+   "turns": 177
+  },
+  "reasoning": 96402,
+  "wall_s": 3483,
+  "skills": [
+   "interfax-core",
+   "knowledge-extraction",
+   "kommersant-core",
+   "moex-iss-core",
+   "news-rss-core",
+   "tass-core",
+   "web-research-fallback"
+  ],
+  "tools": {
+   "read": 32,
+   "bash": 196,
+   "write": 5,
+   "edit": 14
+  }
+ },
+ {
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-it-employ",
+  "usage": {
+   "input": 166785,
+   "output": 52538,
+   "cacheRead": 10531328,
+   "cacheWrite": 0,
+   "cost": 0.3672265900000001,
+   "contextTokens": 163955,
+   "turns": 117
+  },
+  "reasoning": 32305,
+  "wall_s": 729,
+  "skills": [],
+  "tools": {
+   "bash": 110,
+   "read": 12,
+   "write": 1
+  }
+ },
+ {
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-sber-it-e",
+  "usage": {
+   "input": 113865,
+   "output": 32713,
+   "cacheRead": 4029248,
+   "cacheWrite": 0,
+   "cost": 0.15431369,
+   "contextTokens": 112274,
+   "turns": 58
+  },
+  "reasoning": 18545,
+  "wall_s": 401,
+  "skills": [
+   "news-rss-core"
+  ],
+  "tools": {
+   "bash": 56,
+   "read": 2,
+   "write": 1
+  }
+ },
+ {
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Финальная доработка отчёта reports/2026-12-27-it-employment-russia.htm",
+  "usage": {
+   "input": 158076,
+   "output": 68562,
+   "cacheRead": 4390337,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 176363,
+   "turns": 39
+  },
+  "reasoning": 25615,
+  "wall_s": 466,
+  "skills": [],
+  "tools": {
+   "bash": 31,
+   "read": 11,
+   "edit": 13,
+   "write": 3
+  }
+ },
+ {
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Финальная доработка отчёта reports/2026-12-27-sber-it-employment.html ",
+  "usage": {
+   "input": 92986,
+   "output": 28477,
+   "cacheRead": 978967,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 111066,
+   "turns": 14
+  },
+  "reasoning": 12813,
+  "wall_s": 169,
+  "skills": [],
+  "tools": {
+   "bash": 21,
+   "read": 3,
+   "edit": 1
+  }
+ }
+]

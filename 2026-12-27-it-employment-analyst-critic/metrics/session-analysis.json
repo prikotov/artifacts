@@ -1,0 +1,4749 @@
+[
+ {
+  "id": "analyst-rf-draft",
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Прочитай бриф data/research-it-rf/brief.md целиком и выполни его полностью: финальный HTML",
+  "usage": {
+   "input": 1052171,
+   "output": 412847,
+   "cacheRead": 33413626,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 151890,
+   "turns": 258
+  },
+  "reasoning": 164873,
+  "wall_s": 3780,
+  "turns": 258,
+  "n_msgs": 597,
+  "n_toolcalls": 338,
+  "tools": {
+   "read": 38,
+   "bash": 292,
+   "write": 2,
+   "edit": 6
+  },
+  "skills": {
+   "web-research-fallback": 6,
+   "news-rss-core": 9,
+   "interfax-core": 14,
+   "prime-core": 2,
+   "kommersant-core": 4,
+   "rbc-core": 1,
+   "cbr-core": 1,
+   "moex-iss-core": 3,
+   "youtube-core": 2,
+   "knowledge-extraction": 1
+  },
+  "bash_categories": {
+   "read": 38,
+   "inspect": 16,
+   "python": 226,
+   "skill:web-research-fallback": 3,
+   "skill:news-rss-core": 6,
+   "skill:interfax-core": 9,
+   "skill:prime-core": 1,
+   "skill:kommersant-core": 3,
+   "skill:rbc-core": 1,
+   "skill:cbr-core": 1,
+   "curl": 17,
+   "skill:moex-iss-core": 2,
+   "skill:youtube-core": 2,
+   "other": 3,
+   "write": 2,
+   "fileops": 1,
+   "node": 1,
+   "edit": 6
+  },
+  "hosts_top": {
+   "rosstat.gov.ru": 54,
+   "habr.com": 42,
+   "issek.hse.ru": 41,
+   "www.interfax.ru": 38,
+   "web.archive.org": 16,
+   "www.cbr.ru": 14,
+   "publication.pravo.gov.ru": 5,
+   "www.youtube.com": 3,
+   "www.tadviser.ru": 3,
+   "youtu.be": 3,
+   "agentic-ops.ru": 3,
+   "ria.ru": 3
+  },
+  "http_fail_signals": {
+   "403": 13,
+   "401": 24,
+   "timeout/000": 14,
+   "429": 13,
+   "5xx": 18,
+   "py-traceback": 26
+  },
+  "n_tool_errors": 30,
+  "errors_sample": [
+   {
+    "t": 54,
+    "tool": "bash",
+    "text": "/bin/bash: строка 1: data/research-it-rf/raw/interfax-it-specialists-dec.json: Нет такого файла или каталога\nTraceback (most recent call last):\n  File \"<stdin>\", line 3, in <module>\nFileNotFoundError:"
+   },
+   {
+    "t": 180,
+    "tool": "bash",
+    "text": "Syntax Error: Expected the optional content group list, but wasn't able to find it, or it isn't an Array\n318b5dcf61e6fdd1565fc50a6e89bdf5006935a090e70df88f064547f86964f5  ice2026.pdf\n318b5dcf61e6fdd15"
+   },
+   {
+    "t": 277,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'data/research-it-rf/raw/sectorict_q2_2026.pdf.txt'\n\n\nCommand exited wi"
+   },
+   {
+    "t": 315,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 1, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: 'data/research-it-rf/raw/sectorict_live.html'\n\n\nCommand exited with cod"
+   },
+   {
+    "t": 486,
+    "tool": "bash",
+    "text": "Command timed out after 60 seconds"
+   },
+   {
+    "t": 626,
+    "tool": "bash",
+    "text": "page 52\n                                          ЗАНЯТОСТЬ\n\n\n\n  2.22. ЧИСЛЕННОСТЬ ЗАНЯТЫХ ПО ВИДАМ ЭКОНОМИЧЕСКОЙ ДЕЯТЕЛЬНОСТИ\n                                         (тысяч человек)\n\n               "
+   },
+   {
+    "t": 636,
+    "tool": "bash",
+    "text": "r18 HTTP:200 sz:1576603\nr20 HTTP:404 sz:681941\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f>"
+   },
+   {
+    "t": 652,
+    "tool": "bash",
+    "text": "r22 HTTP:404 sz:681941\nSyntax Warning: May not be a PDF file (continuing anyway)\nSyntax Error (2): Illegal character <21> in hex string\nSyntax Error (4): Illegal character <4f> in hex string\nSyntax Er"
+   }
+  ],
+  "tool_dur_avg_ms": {
+   "read": 22,
+   "bash": 1850,
+   "write": 2,
+   "edit": 9
+  },
+  "ctx_series": [
+   {
+    "t": 1,
+    "ctx": 16949,
+    "out": 224,
+    "reason": 47
+   },
+   {
+    "t": 5,
+    "ctx": 22336,
+    "out": 643,
+    "reason": 76
+   },
+   {
+    "t": 10,
+    "ctx": 43843,
+    "out": 763,
+    "reason": 184
+   },
+   {
+    "t": 17,
+    "ctx": 44741,
+    "out": 352,
+    "reason": 59
+   },
+   {
+    "t": 21,
+    "ctx": 81837,
+    "out": 783,
+    "reason": 91
+   },
+   {
+    "t": 29,
+    "ctx": 120130,
+    "out": 630,
+    "reason": 137
+   },
+   {
+    "t": 36,
+    "ctx": 123345,
+    "out": 263,
+    "reason": 8
+   },
+   {
+    "t": 39,
+    "ctx": 181458,
+    "out": 1261,
+    "reason": 372
+   },
+   {
+    "t": 54,
+    "ctx": 186472,
+    "out": 1032,
+    "reason": 133
+   },
+   {
+    "t": 93,
+    "ctx": 193726,
+    "out": 1976,
+    "reason": 1090
+   },
+   {
+    "t": 115,
+    "ctx": 200107,
+    "out": 1575,
+    "reason": 303
+   },
+   {
+    "t": 155,
+    "ctx": 207530,
+    "out": 1727,
+    "reason": 557
+   },
+   {
+    "t": 180,
+    "ctx": 212116,
+    "out": 1921,
+    "reason": 1388
+   },
+   {
+    "t": 195,
+    "ctx": 222202,
+    "out": 1205,
+    "reason": 484
+   },
+   {
+    "t": 207,
+    "ctx": 231524,
+    "out": 1022,
+    "reason": 304
+   },
+   {
+    "t": 216,
+    "ctx": 247577,
+    "out": 3088,
+    "reason": 1839
+   },
+   {
+    "t": 258,
+    "ctx": 47478,
+    "out": 2619,
+    "reason": 1491
+   },
+   {
+    "t": 277,
+    "ctx": 52790,
+    "out": 1466,
+    "reason": 594
+   },
+   {
+    "t": 289,
+    "ctx": 64159,
+    "out": 1836,
+    "reason": 1339
+   },
+   {
+    "t": 304,
+    "ctx": 79744,
+    "out": 1462,
+    "reason": 951
+   },
+   {
+    "t": 315,
+    "ctx": 90654,
+    "out": 1680,
+    "reason": 1195
+   },
+   {
+    "t": 329,
+    "ctx": 92563,
+    "out": 577,
+    "reason": 137
+   },
+   {
+    "t": 345,
+    "ctx": 95968,
+    "out": 2663,
+    "reason": 2394
+   },
+   {
+    "t": 388,
+    "ctx": 99158,
+    "out": 466,
+    "reason": 296
+   },
+   {
+    "t": 393,
+    "ctx": 100421,
+    "out": 983,
+    "reason": 377
+   },
+   {
+    "t": 405,
+    "ctx": 101660,
+    "out": 702,
+    "reason": 215
+   },
+   {
+    "t": 418,
+    "ctx": 102822,
+    "out": 1032,
+    "reason": 623
+   },
+   {
+    "t": 486,
+    "ctx": 103351,
+    "out": 468,
+    "reason": 251
+   },
+   {
+    "t": 493,
+    "ctx": 103896,
+    "out": 478,
+    "reason": 222
+   },
+   {
+    "t": 500,
+    "ctx": 104434,
+    "out": 509,
+    "reason": 229
+   },
+   {
+    "t": 508,
+    "ctx": 105313,
+    "out": 523,
+    "reason": 174
+   },
+   {
+    "t": 515,
+    "ctx": 106476,
+    "out": 903,
+    "reason": 549
+   },
+   {
+    "t": 523,
+    "ctx": 107780,
+    "out": 961,
+    "reason": 608
+   },
+   {
+    "t": 532,
+    "ctx": 110038,
+    "out": 645,
+    "reason": 412
+   },
+   {
+    "t": 575,
+    "ctx": 110747,
+    "out": 381,
+    "reason": 272
+   },
+   {
+    "t": 579,
+    "ctx": 113365,
+    "out": 294,
+    "reason": 121
+   },
+   {
+    "t": 585,
+    "ctx": 113879,
+    "out": 320,
+    "reason": 63
+   },
+   {
+    "t": 592,
+    "ctx": 114516,
+    "out": 351,
+    "reason": 47
+   },
+   {
+    "t": 598,
+    "ctx": 116033,
+    "out": 474,
+    "reason": 236
+   },
+   {
+    "t": 609,
+    "ctx": 117612,
+    "out": 677,
+    "reason": 171
+   },
+   {
+    "t": 616,
+    "ctx": 118467,
+    "out": 678,
+    "reason": 317
+   },
+   {
+    "t": 622,
+    "ctx": 119654,
+    "out": 253,
+    "reason": 76
+   },
+   {
+    "t": 626,
+    "ctx": 121686,
+    "out": 797,
+    "reason": 278
+   },
+   {
+    "t": 636,
+    "ctx": 122780,
+    "out": 414,
+    "reason": 57
+   },
+   {
+    "t": 640,
+    "ctx": 123044,
+    "out": 234,
+    "reason": 96
+   },
+   {
+    "t": 644,
+    "ctx": 124357,
+    "out": 752,
+    "reason": 368
+   },
+   {
+    "t": 652,
+    "ctx": 125562,
+    "out": 534,
+    "reason": 185
+   },
+   {
+    "t": 660,
+    "ctx": 126229,
+    "out": 610,
+    "reason": 284
+   },
+   {
+    "t": 669,
+    "ctx": 126812,
+    "out": 360,
+    "reason": 118
+   },
+   {
+    "t": 674,
+    "ctx": 128053,
+    "out": 854,
+    "reason": 532
+   },
+   {
+    "t": 684,
+    "ctx": 129144,
+    "out": 476,
+    "reason": 145
+   },
+   {
+    "t": 692,
+    "ctx": 130670,
+    "out": 622,
+    "reason": 137
+   },
+   {
+    "t": 701,
+    "ctx": 131129,
+    "out": 418,
+    "reason": 71
+   },
+   {
+    "t": 708,
+    "ctx": 131572,
+    "out": 364,
+    "reason": 153
+   },
+   {
+    "t": 714,
+    "ctx": 135234,
+    "out": 288,
+    "reason": 80
+   },
+   {
+    "t": 718,
+    "ctx": 141340,
+    "out": 930,
+    "reason": 684
+   },
+   {
+    "t": 727,
+    "ctx": 141675,
+    "out": 193,
+    "reason": 66
+   },
+   {
+    "t": 730,
+    "ctx": 143439,
+    "out": 601,
+    "reason": 330
+   },
+   {
+    "t": 738,
+    "ctx": 143879,
+    "out": 386,
+    "reason": 70
+   },
+   {
+    "t": 743,
+    "ctx": 145167,
+    "out": 414,
+    "reason": 287
+   },
+   {
+    "t": 748,
+    "ctx": 148307,
+    "out": 948,
+    "reason": 798
+   },
+   {
+    "t": 758,
+    "ctx": 149876,
+    "out": 1315,
+    "reason": 1094
+   },
+   {
+    "t": 769,
+    "ctx": 152932,
+    "out": 623,
+    "reason": 353
+   },
+   {
+    "t": 775,
+    "ctx": 158440,
+    "out": 1531,
+    "reason": 1415
+   },
+   {
+    "t": 787,
+    "ctx": 161668,
+    "out": 1930,
+    "reason": 1588
+   },
+   {
+    "t": 802,
+    "ctx": 172353,
+    "out": 992,
+    "reason": 502
+   },
+   {
+    "t": 811,
+    "ctx": 173072,
+    "out": 348,
+    "reason": 103
+   },
+   {
+    "t": 816,
+    "ctx": 176066,
+    "out": 1179,
+    "reason": 679
+   },
+   {
+    "t": 880,
+    "ctx": 182522,
+    "out": 3325,
+    "reason": 2474
+   },
+   {
+    "t": 903,
+    "ctx": 188861,
+    "out": 1041,
+    "reason": 419
+   },
+   {
+    "t": 913,
+    "ctx": 190638,
+    "out": 752,
+    "reason": 636
+   },
+   {
+    "t": 920,
+    "ctx": 191442,
+    "out": 284,
+    "reason": 204
+   },
+   {
+    "t": 924,
+    "ctx": 192406,
+    "out": 255,
+    "reason": 105
+   },
+   {
+    "t": 929,
+    "ctx": 193303,
+    "out": 255,
+    "reason": 97
+   },
+   {
+    "t": 932,
+    "ctx": 194349,
+    "out": 404,
+    "reason": 161
+   },
+   {
+    "t": 938,
+    "ctx": 196397,
+    "out": 623,
+    "reason": 288
+   },
+   {
+    "t": 944,
+    "ctx": 201509,
+    "out": 1769,
+    "reason": 1183
+   },
+   {
+    "t": 959,
+    "ctx": 209300,
+    "out": 1741,
+    "reason": 1226
+   },
+   {
+    "t": 972,
+    "ctx": 213450,
+    "out": 888,
+    "reason": 616
+   },
+   {
+    "t": 980,
+    "ctx": 219679,
+    "out": 4047,
+    "reason": 3837
+   },
+   {
+    "t": 1008,
+    "ctx": 221324,
+    "out": 571,
+    "reason": 276
+   },
+   {
+    "t": 1013,
+    "ctx": 222312,
+    "out": 683,
+    "reason": 361
+   },
+   {
+    "t": 1020,
+    "ctx": 230203,
+    "out": 7561,
+    "reason": 7141
+   },
+   {
+    "t": 1069,
+    "ctx": 230527,
+    "out": 154,
+    "reason": 51
+   },
+   {
+    "t": 1072,
+    "ctx": 231659,
+    "out": 532,
+    "reason": 64
+   },
+   {
+    "t": 1081,
+    "ctx": 234358,
+    "out": 706,
+    "reason": 335
+   },
+   {
+    "t": 1093,
+    "ctx": 235658,
+    "out": 670,
+    "reason": 156
+   },
+   {
+    "t": 1100,
+    "ctx": 237413,
+    "out": 931,
+    "reason": 450
+   },
+   {
+    "t": 1109,
+    "ctx": 258567,
+    "out": 19304,
+    "reason": 410
+   },
+   {
+    "t": 1279,
+    "ctx": 52594,
+    "out": 138,
+    "reason": 66
+   },
+   {
+    "t": 1284,
+    "ctx": 55237,
+    "out": 2615,
+    "reason": 24
+   },
+   {
+    "t": 1300,
+    "ctx": 55577,
+    "out": 300,
+    "reason": 177
+   },
+   {
+    "t": 1304,
+    "ctx": 56303,
+    "out": 337,
+    "reason": 148
+   },
+   {
+    "t": 1309,
+    "ctx": 60602,
+    "out": 1210,
+    "reason": 956
+   },
+   {
+    "t": 1319,
+    "ctx": 65269,
+    "out": 2739,
+    "reason": 2481
+   },
+   {
+    "t": 1337,
+    "ctx": 66503,
+    "out": 628,
+    "reason": 441
+   },
+   {
+    "t": 1344,
+    "ctx": 75926,
+    "out": 4688,
+    "reason": 1346
+   },
+   {
+    "t": 1370,
+    "ctx": 76390,
+    "out": 433,
+    "reason": 253
+   },
+   {
+    "t": 1375,
+    "ctx": 76922,
+    "out": 240,
+    "reason": 94
+   },
+   {
+    "t": 1379,
+    "ctx": 80867,
+    "out": 1663,
+    "reason": 1204
+   },
+   {
+    "t": 1391,
+    "ctx": 81258,
+    "out": 361,
+    "reason": 128
+   },
+   {
+    "t": 1397,
+    "ctx": 82171,
+    "out": 517,
+    "reason": 217
+   },
+   {
+    "t": 1403,
+    "ctx": 83068,
+    "out": 323,
+    "reason": 92
+   },
+   {
+    "t": 1407,
+    "ctx": 84486,
+    "out": 678,
+    "reason": 462
+   },
+   {
+    "t": 1415,
+    "ctx": 86643,
+    "out": 612,
+    "reason": 426
+   },
+   {
+    "t": 1421,
+    "ctx": 87461,
+    "out": 556,
+    "reason": 271
+   },
+   {
+    "t": 1427,
+    "ctx": 94892,
+    "out": 7267,
+    "reason": 165
+   },
+   {
+    "t": 1469,
+    "ctx": 95637,
+    "out": 716,
+    "reason": 343
+   },
+   {
+    "t": 1477,
+    "ctx": 97132,
+    "out": 1117,
+    "reason": 571
+   },
+   {
+    "t": 1487,
+    "ctx": 99521,
+    "out": 1581,
+    "reason": 1077
+   },
+   {
+    "t": 1499,
+    "ctx": 102623,
+    "out": 1344,
+    "reason": 1087
+   },
+   {
+    "t": 1510,
+    "ctx": 103034,
+    "out": 340,
+    "reason": 41
+   },
+   {
+    "t": 1570,
+    "ctx": 106507,
+    "out": 1458,
+    "reason": 1068
+   },
+   {
+    "t": 1604,
+    "ctx": 107884,
+    "out": 960,
+    "reason": 460
+   },
+   {
+    "t": 1613,
+    "ctx": 112588,
+    "out": 4476,
+    "reason": 507
+   },
+   {
+    "t": 1637,
+    "ctx": 114397,
+    "out": 1780,
+    "reason": 78
+   },
+   {
+    "t": 1649,
+    "ctx": 120838,
+    "out": 6412,
+    "reason": 61
+   },
+   {
+    "t": 1684,
+    "ctx": 122822,
+    "out": 1955,
+    "reason": 1363
+   },
+   {
+    "t": 1698,
+    "ctx": 125478,
+    "out": 948,
+    "reason": 543
+   },
+   {
+    "t": 1707,
+    "ctx": 127466,
+    "out": 1099,
+    "reason": 866
+   },
+   {
+    "t": 1718,
+    "ctx": 133329,
+    "out": 5695,
+    "reason": 108
+   },
+   {
+    "t": 1751,
+    "ctx": 135211,
+    "out": 578,
+    "reason": 255
+   },
+   {
+    "t": 1757,
+    "ctx": 138724,
+    "out": 1348,
+    "reason": 969
+   },
+   {
+    "t": 1767,
+    "ctx": 141761,
+    "out": 1530,
+    "reason": 1097
+   },
+   {
+    "t": 1778,
+    "ctx": 142892,
+    "out": 574,
+    "reason": 391
+   },
+   {
+    "t": 1784,
+    "ctx": 143642,
+    "out": 721,
+    "reason": 392
+   },
+   {
+    "t": 1791,
+    "ctx": 144216,
+    "out": 384,
+    "reason": 166
+   },
+   {
+    "t": 1796,
+    "ctx": 158294,
+    "out": 9249,
+    "reason": 1275
+   },
+   {
+    "t": 1851,
+    "ctx": 158914,
+    "out": 495,
+    "reason": 52
+   },
+   {
+    "t": 1857,
+    "ctx": 159429,
+    "out": 406,
+    "reason": 77
+   },
+   {
+    "t": 1886,
+    "ctx": 163923,
+    "out": 2290,
+    "reason": 975
+   },
+   {
+    "t": 1914,
+    "ctx": 171544,
+    "out": 1225,
+    "reason": 614
+   },
+   {
+    "t": 1925,
+    "ctx": 176333,
+    "out": 1758,
+    "reason": 1420
+   },
+   {
+    "t": 1938,
+    "ctx": 178449,
+    "out": 774,
+    "reason": 506
+   },
+   {
+    "t": 1945,
+    "ctx": 183028,
+    "out": 1341,
+    "reason": 1119
+   },
+   {
+    "t": 1956,
+    "ctx": 195480,
+    "out": 11329,
+    "reason": 11009
+   },
+   {
+    "t": 2027,
+    "ctx": 198564,
+    "out": 782,
+    "reason": 587
+   },
+   {
+    "t": 2035,
+    "ctx": 206223,
+    "out": 7226,
+    "reason": 6839
+   },
+   {
+    "t": 2085,
+    "ctx": 214441,
+    "out": 1868,
+    "reason": 1526
+   },
+   {
+    "t": 2099,
+    "ctx": 220134,
+    "out": 2006,
+    "reason": 1770
+   },
+   {
+    "t": 2114,
+    "ctx": 228249,
+    "out": 6630,
+    "reason": 3011
+   },
+   {
+    "t": 2155,
+    "ctx": 232261,
+    "out": 3859,
+    "reason": 150
+   },
+   {
+    "t": 2178,
+    "ctx": 236306,
+    "out": 3724,
+    "reason": 146
+   },
+   {
+    "t": 2200,
+    "ctx": 237661,
+    "out": 1230,
+    "reason": 580
+   },
+   {
+    "t": 2212,
+    "ctx": 238468,
+    "out": 665,
+    "reason": 355
+   },
+   {
+    "t": 2218,
+    "ctx": 239162,
+    "out": 599,
+    "reason": 305
+   },
+   {
+    "t": 2227,
+    "ctx": 240665,
+    "out": 1325,
+    "reason": 828
+   },
+   {
+    "t": 2237,
+    "ctx": 244823,
+    "out": 2356,
+    "reason": 2122
+   },
+   {
+    "t": 2256,
+    "ctx": 249722,
+    "out": 4001,
+    "reason": 873
+   },
+   {
+    "t": 2334,
+    "ctx": 62120,
+    "out": 4793,
+    "reason": 561
+   },
+   {
+    "t": 2365,
+    "ctx": 62759,
+    "out": 609,
+    "reason": 258
+   },
+   {
+    "t": 2371,
+    "ctx": 64035,
+    "out": 693,
+    "reason": 391
+   },
+   {
+    "t": 2377,
+    "ctx": 69171,
+    "out": 1606,
+    "reason": 1151
+   },
+   {
+    "t": 2389,
+    "ctx": 73004,
+    "out": 1290,
+    "reason": 996
+   },
+   {
+    "t": 2400,
+    "ctx": 77981,
+    "out": 2258,
+    "reason": 2115
+   },
+   {
+    "t": 2416,
+    "ctx": 79232,
+    "out": 414,
+    "reason": 207
+   },
+   {
+    "t": 2421,
+    "ctx": 83359,
+    "out": 833,
+    "reason": 635
+   },
+   {
+    "t": 2428,
+    "ctx": 84942,
+    "out": 537,
+    "reason": 354
+   },
+   {
+    "t": 2434,
+    "ctx": 86118,
+    "out": 633,
+    "reason": 127
+   },
+   {
+    "t": 2441,
+    "ctx": 87424,
+    "out": 411,
+    "reason": 250
+   },
+   {
+    "t": 2446,
+    "ctx": 97652,
+    "out": 6909,
+    "reason": 2090
+   },
+   {
+    "t": 2487,
+    "ctx": 98969,
+    "out": 1288,
+    "reason": 1042
+   },
+   {
+    "t": 2497,
+    "ctx": 99228,
+    "out": 199,
+    "reason": 51
+   },
+   {
+    "t": 2500,
+    "ctx": 103137,
+    "out": 561,
+    "reason": 245
+   },
+   {
+    "t": 2506,
+    "ctx": 107830,
+    "out": 502,
+    "reason": 325
+   },
+   {
+    "t": 2512,
+    "ctx": 110005,
+    "out": 794,
+    "reason": 680
+   },
+   {
+    "t": 2519,
+    "ctx": 111141,
+    "out": 747,
+    "reason": 508
+   },
+   {
+    "t": 2526,
+    "ctx": 117376,
+    "out": 5021,
+    "reason": 284
+   },
+   {
+    "t": 2556,
+    "ctx": 117812,
+    "out": 407,
+    "reason": 312
+   },
+   {
+    "t": 2561,
+    "ctx": 119531,
+    "out": 1025,
+    "reason": 697
+   },
+   {
+    "t": 2569,
+    "ctx": 120117,
+    "out": 246,
+    "reason": 127
+   },
+   {
+    "t": 2573,
+    "ctx": 122974,
+    "out": 1812,
+    "reason": 1717
+   },
+   {
+    "t": 2588,
+    "ctx": 127594,
+    "out": 3738,
+    "reason": 259
+   },
+   {
+    "t": 2610,
+    "ctx": 129240,
+    "out": 789,
+    "reason": 561
+   },
+   {
+    "t": 2616,
+    "ctx": 130849,
+    "out": 865,
+    "reason": 663
+   },
+   {
+    "t": 2624,
+    "ctx": 138971,
+    "out": 7004,
+    "reason": 782
+   },
+   {
+    "t": 2665,
+    "ctx": 139980,
+    "out": 888,
+    "reason": 267
+   },
+   {
+    "t": 2674,
+    "ctx": 140375,
+    "out": 294,
+    "reason": 103
+   },
+   {
+    "t": 2679,
+    "ctx": 142448,
+    "out": 1929,
+    "reason": 1707
+   },
+   {
+    "t": 2694,
+    "ctx": 146830,
+    "out": 1021,
+    "reason": 771
+   },
+   {
+    "t": 2702,
+    "ctx": 148748,
+    "out": 917,
+    "reason": 791
+   },
+   {
+    "t": 2710,
+    "ctx": 173233,
+    "out": 22836,
+    "reason": 1608
+   },
+   {
+    "t": 2839,
+    "ctx": 175601,
+    "out": 1842,
+    "reason": 1388
+   },
+   {
+    "t": 2853,
+    "ctx": 185885,
+    "out": 661,
+    "reason": 491
+   },
+   {
+    "t": 2860,
+    "ctx": 187776,
+    "out": 1134,
+    "reason": 918
+   },
+   {
+    "t": 2869,
+    "ctx": 188112,
+    "out": 277,
+    "reason": 165
+   },
+   {
+    "t": 2873,
+    "ctx": 190659,
+    "out": 2518,
+    "reason": 329
+   },
+   {
+    "t": 2889,
+    "ctx": 193512,
+    "out": 2140,
+    "reason": 656
+   },
+   {
+    "t": 2903,
+    "ctx": 202709,
+    "out": 8710,
+    "reason": 8609
+   },
+   {
+    "t": 2957,
+    "ctx": 206351,
+    "out": 2287,
+    "reason": 2080
+   },
+   {
+    "t": 2975,
+    "ctx": 207188,
+    "out": 597,
+    "reason": 431
+   },
+   {
+    "t": 2981,
+    "ctx": 209097,
+    "out": 1302,
+    "reason": 721
+   },
+   {
+    "t": 2991,
+    "ctx": 217485,
+    "out": 8014,
+    "reason": 187
+   },
+   {
+    "t": 3038,
+    "ctx": 226371,
+    "out": 8856,
+    "reason": 1417
+   },
+   {
+    "t": 3103,
+    "ctx": 232190,
+    "out": 5789,
+    "reason": 433
+   },
+   {
+    "t": 3136,
+    "ctx": 238043,
+    "out": 5823,
+    "reason": 391
+   },
+   {
+    "t": 3170,
+    "ctx": 238655,
+    "out": 582,
+    "reason": 456
+   },
+   {
+    "t": 3177,
+    "ctx": 249638,
+    "out": 10660,
+    "reason": 189
+   },
+   {
+    "t": 3330,
+    "ctx": 71127,
+    "out": 657,
+    "reason": 168
+   },
+   {
+    "t": 3337,
+    "ctx": 72929,
+    "out": 711,
+    "reason": 79
+   },
+   {
+    "t": 3344,
+    "ctx": 73323,
+    "out": 194,
+    "reason": 106
+   },
+   {
+    "t": 3347,
+    "ctx": 74582,
+    "out": 627,
+    "reason": 198
+   },
+   {
+    "t": 3352,
+    "ctx": 75299,
+    "out": 310,
+    "reason": 87
+   },
+   {
+    "t": 3356,
+    "ctx": 75755,
+    "out": 427,
+    "reason": 256
+   },
+   {
+    "t": 3361,
+    "ctx": 76112,
+    "out": 201,
+    "reason": 20
+   },
+   {
+    "t": 3364,
+    "ctx": 77137,
+    "out": 271,
+    "reason": 39
+   },
+   {
+    "t": 3368,
+    "ctx": 82180,
+    "out": 4523,
+    "reason": 70
+   },
+   {
+    "t": 3396,
+    "ctx": 82540,
+    "out": 163,
+    "reason": 30
+   },
+   {
+    "t": 3399,
+    "ctx": 83157,
+    "out": 366,
+    "reason": 71
+   },
+   {
+    "t": 3403,
+    "ctx": 83328,
+    "out": 127,
+    "reason": 52
+   },
+   {
+    "t": 3406,
+    "ctx": 83720,
+    "out": 209,
+    "reason": 67
+   },
+   {
+    "t": 3409,
+    "ctx": 84911,
+    "out": 437,
+    "reason": 118
+   },
+   {
+    "t": 3414,
+    "ctx": 85143,
+    "out": 188,
+    "reason": 90
+   },
+   {
+    "t": 3417,
+    "ctx": 86298,
+    "out": 1082,
+    "reason": 515
+   },
+   {
+    "t": 3427,
+    "ctx": 87638,
+    "out": 1164,
+    "reason": 563
+   },
+   {
+    "t": 3437,
+    "ctx": 89605,
+    "out": 1495,
+    "reason": 1336
+   },
+   {
+    "t": 3448,
+    "ctx": 92169,
+    "out": 1954,
+    "reason": 334
+   },
+   {
+    "t": 3460,
+    "ctx": 92933,
+    "out": 720,
+    "reason": 95
+   },
+   {
+    "t": 3466,
+    "ctx": 93731,
+    "out": 707,
+    "reason": 507
+   },
+   {
+    "t": 3473,
+    "ctx": 94248,
+    "out": 432,
+    "reason": 76
+   },
+   {
+    "t": 3480,
+    "ctx": 95092,
+    "out": 408,
+    "reason": 79
+   },
+   {
+    "t": 3486,
+    "ctx": 95955,
+    "out": 605,
+    "reason": 210
+   },
+   {
+    "t": 3492,
+    "ctx": 97613,
+    "out": 1163,
+    "reason": 1084
+   },
+   {
+    "t": 3501,
+    "ctx": 99663,
+    "out": 288,
+    "reason": 66
+   },
+   {
+    "t": 3506,
+    "ctx": 101838,
+    "out": 502,
+    "reason": 244
+   },
+   {
+    "t": 3511,
+    "ctx": 102779,
+    "out": 348,
+    "reason": 122
+   },
+   {
+    "t": 3515,
+    "ctx": 107909,
+    "out": 1332,
+    "reason": 999
+   },
+   {
+    "t": 3526,
+    "ctx": 112325,
+    "out": 385,
+    "reason": 149
+   },
+   {
+    "t": 3531,
+    "ctx": 113133,
+    "out": 677,
+    "reason": 541
+   },
+   {
+    "t": 3537,
+    "ctx": 115135,
+    "out": 1403,
+    "reason": 219
+   },
+   {
+    "t": 3547,
+    "ctx": 115351,
+    "out": 159,
+    "reason": 43
+   },
+   {
+    "t": 3550,
+    "ctx": 118145,
+    "out": 1556,
+    "reason": 296
+   },
+   {
+    "t": 3560,
+    "ctx": 118460,
+    "out": 238,
+    "reason": 121
+   },
+   {
+    "t": 3563,
+    "ctx": 119194,
+    "out": 558,
+    "reason": 93
+   },
+   {
+    "t": 3569,
+    "ctx": 120195,
+    "out": 499,
+    "reason": 21
+   },
+   {
+    "t": 3579,
+    "ctx": 120843,
+    "out": 551,
+    "reason": 196
+   },
+   {
+    "t": 3586,
+    "ctx": 123891,
+    "out": 1398,
+    "reason": 718
+   },
+   {
+    "t": 3597,
+    "ctx": 124497,
+    "out": 533,
+    "reason": 44
+   },
+   {
+    "t": 3608,
+    "ctx": 125043,
+    "out": 450,
+    "reason": 66
+   },
+   {
+    "t": 3615,
+    "ctx": 129651,
+    "out": 1859,
+    "reason": 1571
+   },
+   {
+    "t": 3633,
+    "ctx": 130294,
+    "out": 474,
+    "reason": 141
+   },
+   {
+    "t": 3642,
+    "ctx": 132827,
+    "out": 1999,
+    "reason": 529
+   },
+   {
+    "t": 3660,
+    "ctx": 133404,
+    "out": 471,
+    "reason": 85
+   },
+   {
+    "t": 3668,
+    "ctx": 135392,
+    "out": 1201,
+    "reason": 525
+   },
+   {
+    "t": 3683,
+    "ctx": 135602,
+    "out": 142,
+    "reason": 14
+   },
+   {
+    "t": 3686,
+    "ctx": 139683,
+    "out": 1878,
+    "reason": 934
+   },
+   {
+    "t": 3701,
+    "ctx": 140217,
+    "out": 333,
+    "reason": 104
+   },
+   {
+    "t": 3707,
+    "ctx": 140544,
+    "out": 158,
+    "reason": 68
+   },
+   {
+    "t": 3710,
+    "ctx": 141361,
+    "out": 391,
+    "reason": 134
+   },
+   {
+    "t": 3716,
+    "ctx": 141717,
+    "out": 125,
+    "reason": 41
+   },
+   {
+    "t": 3720,
+    "ctx": 141854,
+    "out": 101,
+    "reason": 13
+   },
+   {
+    "t": 3724,
+    "ctx": 142709,
+    "out": 380,
+    "reason": 34
+   },
+   {
+    "t": 3729,
+    "ctx": 143766,
+    "out": 947,
+    "reason": 138
+   },
+   {
+    "t": 3743,
+    "ctx": 144565,
+    "out": 183,
+    "reason": 92
+   },
+   {
+    "t": 3747,
+    "ctx": 147221,
+    "out": 1180,
+    "reason": 423
+   },
+   {
+    "t": 3761,
+    "ctx": 148663,
+    "out": 1361,
+    "reason": 214
+   },
+   {
+    "t": 3772,
+    "ctx": 149723,
+    "out": 537,
+    "reason": 145
+   },
+   {
+    "t": 3780,
+    "ctx": 151890,
+    "out": 2114,
+    "reason": 56
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "read": 26,
+    "inspect": 5,
+    "python": 23,
+    "skill:web-research-fallback": 3,
+    "skill:news-rss-core": 3,
+    "skill:interfax-core": 5,
+    "skill:prime-core": 1,
+    "skill:kommersant-core": 1,
+    "skill:rbc-core": 1,
+    "skill:cbr-core": 1,
+    "curl": 4
+   },
+   "1": {
+    "python": 20,
+    "inspect": 3,
+    "curl": 5
+   },
+   "2": {
+    "python": 29,
+    "curl": 4,
+    "skill:moex-iss-core": 2,
+    "read": 1
+   },
+   "3": {
+    "python": 14,
+    "skill:youtube-core": 2,
+    "inspect": 1,
+    "other": 1,
+    "skill:interfax-core": 3,
+    "skill:news-rss-core": 3,
+    "write": 1
+   },
+   "4": {
+    "fileops": 1,
+    "write": 1,
+    "python": 19,
+    "curl": 1
+   },
+   "5": {
+    "python": 12,
+    "curl": 3,
+    "inspect": 1,
+    "skill:interfax-core": 1
+   },
+   "6": {
+    "python": 12
+   },
+   "7": {
+    "python": 14,
+    "inspect": 1
+   },
+   "8": {
+    "python": 20,
+    "skill:kommersant-core": 2,
+    "inspect": 1,
+    "other": 2
+   },
+   "9": {
+    "python": 11,
+    "inspect": 1,
+    "node": 1
+   },
+   "10": {
+    "python": 5
+   },
+   "11": {
+    "edit": 5,
+    "python": 33,
+    "read": 1,
+    "inspect": 2
+   },
+   "12": {
+    "read": 10,
+    "python": 14,
+    "inspect": 1,
+    "edit": 1
+   }
+  },
+  "cache_share": 0.9695,
+  "reason_share_of_out": 0.3994,
+  "out_per_turn": 1600,
+  "tokens_per_min": 23256
+ },
+ {
+  "id": "analyst-sber-draft",
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Прочитай бриф data/research-sber/brief.md целиком и выполни его полностью: финальный HTML-",
+  "usage": {
+   "input": 718667,
+   "output": 304027,
+   "cacheRead": 26335007,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 54296,
+   "turns": 177
+  },
+  "reasoning": 96402,
+  "wall_s": 3483,
+  "turns": 177,
+  "n_msgs": 425,
+  "n_toolcalls": 247,
+  "tools": {
+   "read": 32,
+   "bash": 196,
+   "write": 5,
+   "edit": 14
+  },
+  "skills": {
+   "moex-iss-core": 1,
+   "web-research-fallback": 25,
+   "kommersant-core": 7,
+   "interfax-core": 7,
+   "news-rss-core": 1,
+   "tass-core": 2
+  },
+  "bash_categories": {
+   "read": 32,
+   "inspect": 6,
+   "python": 130,
+   "skill:moex-iss-core": 1,
+   "curl": 23,
+   "skill:web-research-fallback": 17,
+   "skill:kommersant-core": 5,
+   "skill:interfax-core": 6,
+   "skill:news-rss-core": 1,
+   "skill:tass-core": 2,
+   "other": 4,
+   "write": 5,
+   "edit": 14,
+   "fileops": 1
+  },
+  "hosts_top": {
+   "rabota.sber.ru": 37,
+   "hh.ru": 21,
+   "ai-pdlc.com": 14,
+   "agentic-ops.ru": 14,
+   "www.interfax.ru": 13,
+   "career.habr.com": 8,
+   "habr.com": 7,
+   "api.hh.ru": 6,
+   "cdn.jsdelivr.net": 6,
+   "www.sberbank.ru": 5,
+   "aipdlc.ru": 4,
+   "tass.ru": 4
+  },
+  "http_fail_signals": {
+   "401": 22,
+   "403": 20,
+   "timeout/000": 33,
+   "429": 12,
+   "5xx": 2,
+   "py-traceback": 14
+  },
+  "n_tool_errors": 20,
+  "errors_sample": [
+   {
+    "t": 20,
+    "tool": "read",
+    "text": "ENOENT: no such file or directory, access '/tmp/base_part0.txt'"
+   },
+   {
+    "t": 510,
+    "tool": "bash",
+    "text": "employer page 3529 {'title': 'Работа в\\xa0компании СБЕР в Барнауле\\xa0— 2 вакансии на\\xa0barnaul.hh.ru', 'h1': ['СБЕР']}\nemployer page 906557 {'title': 'Работа в\\xa0компании SberTech в Барнауле\\xa0— а"
+   },
+   {
+    "t": 553,
+    "tool": "bash",
+    "text": "DONE 3529 СБЕР (аккаунт работодателя 3529, банк/бренд Сбер): total_all=1829, it_url_total=361, it_crawled=361, all_crawled=1828\nTraceback (most recent call last):\n  File \"/tmp/hh_full_collect2.py\", li"
+   },
+   {
+    "t": 867,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 10, in <module>\n  File \"<stdin>\", line 5, in get\n  File \"/usr/lib64/python3.14/urllib/request.py\", line 187, in urlopen\n    return opener.open"
+   },
+   {
+    "t": 1153,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"/tmp/sber_official_fetch.py\", line 30, in <module>\n    first = fetch({'skip': 0, 'take': 100, 'companies': fname})\n  File \"/tmp/sber_official_fetch.py\", line"
+   },
+   {
+    "t": 1681,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 61, in <module>\n  File \"<stdin>\", line 41, in read_bbox_lines\nValueError: too many values to unpack (expected 4, got 5)\n\n\nCommand exited with "
+   },
+   {
+    "t": 2102,
+    "tool": "read",
+    "text": "ENOENT: no such file or directory, access '/tmp/SEC14.txt'"
+   },
+   {
+    "t": 2102,
+    "tool": "read",
+    "text": "ENOENT: no such file or directory, access '/tmp/SEC4.txt'"
+   }
+  ],
+  "tool_dur_avg_ms": {
+   "read": 22,
+   "bash": 5468,
+   "write": 8,
+   "edit": 20
+  },
+  "ctx_series": [
+   {
+    "t": 1,
+    "ctx": 16868,
+    "out": 104,
+    "reason": 17
+   },
+   {
+    "t": 4,
+    "ctx": 21602,
+    "out": 141,
+    "reason": 25
+   },
+   {
+    "t": 7,
+    "ctx": 22270,
+    "out": 274,
+    "reason": 37
+   },
+   {
+    "t": 10,
+    "ctx": 23648,
+    "out": 185,
+    "reason": 50
+   },
+   {
+    "t": 13,
+    "ctx": 25026,
+    "out": 288,
+    "reason": 35
+   },
+   {
+    "t": 17,
+    "ctx": 26172,
+    "out": 222,
+    "reason": 71
+   },
+   {
+    "t": 20,
+    "ctx": 26332,
+    "out": 97,
+    "reason": 10
+   },
+   {
+    "t": 22,
+    "ctx": 50943,
+    "out": 133,
+    "reason": 13
+   },
+   {
+    "t": 25,
+    "ctx": 75794,
+    "out": 427,
+    "reason": 144
+   },
+   {
+    "t": 30,
+    "ctx": 85398,
+    "out": 361,
+    "reason": 78
+   },
+   {
+    "t": 35,
+    "ctx": 97630,
+    "out": 342,
+    "reason": 107
+   },
+   {
+    "t": 39,
+    "ctx": 109670,
+    "out": 2239,
+    "reason": 2136
+   },
+   {
+    "t": 55,
+    "ctx": 109992,
+    "out": 251,
+    "reason": 16
+   },
+   {
+    "t": 59,
+    "ctx": 112643,
+    "out": 1042,
+    "reason": 232
+   },
+   {
+    "t": 70,
+    "ctx": 116001,
+    "out": 1037,
+    "reason": 252
+   },
+   {
+    "t": 82,
+    "ctx": 117941,
+    "out": 1006,
+    "reason": 235
+   },
+   {
+    "t": 93,
+    "ctx": 119726,
+    "out": 722,
+    "reason": 237
+   },
+   {
+    "t": 101,
+    "ctx": 122768,
+    "out": 550,
+    "reason": 105
+   },
+   {
+    "t": 109,
+    "ctx": 125616,
+    "out": 973,
+    "reason": 391
+   },
+   {
+    "t": 124,
+    "ctx": 127386,
+    "out": 1088,
+    "reason": 312
+   },
+   {
+    "t": 136,
+    "ctx": 129024,
+    "out": 669,
+    "reason": 245
+   },
+   {
+    "t": 144,
+    "ctx": 132164,
+    "out": 707,
+    "reason": 375
+   },
+   {
+    "t": 155,
+    "ctx": 135466,
+    "out": 1234,
+    "reason": 323
+   },
+   {
+    "t": 226,
+    "ctx": 136884,
+    "out": 965,
+    "reason": 283
+   },
+   {
+    "t": 234,
+    "ctx": 140383,
+    "out": 1317,
+    "reason": 570
+   },
+   {
+    "t": 251,
+    "ctx": 141813,
+    "out": 849,
+    "reason": 545
+   },
+   {
+    "t": 259,
+    "ctx": 143835,
+    "out": 1349,
+    "reason": 884
+   },
+   {
+    "t": 270,
+    "ctx": 144916,
+    "out": 387,
+    "reason": 166
+   },
+   {
+    "t": 275,
+    "ctx": 145493,
+    "out": 422,
+    "reason": 34
+   },
+   {
+    "t": 280,
+    "ctx": 145700,
+    "out": 178,
+    "reason": 42
+   },
+   {
+    "t": 283,
+    "ctx": 147255,
+    "out": 1047,
+    "reason": 700
+   },
+   {
+    "t": 292,
+    "ctx": 161147,
+    "out": 465,
+    "reason": 129
+   },
+   {
+    "t": 297,
+    "ctx": 163180,
+    "out": 682,
+    "reason": 437
+   },
+   {
+    "t": 304,
+    "ctx": 164792,
+    "out": 492,
+    "reason": 199
+   },
+   {
+    "t": 309,
+    "ctx": 167971,
+    "out": 1680,
+    "reason": 762
+   },
+   {
+    "t": 369,
+    "ctx": 170889,
+    "out": 1526,
+    "reason": 976
+   },
+   {
+    "t": 387,
+    "ctx": 174487,
+    "out": 3354,
+    "reason": 928
+   },
+   {
+    "t": 510,
+    "ctx": 177927,
+    "out": 2907,
+    "reason": 649
+   },
+   {
+    "t": 553,
+    "ctx": 178322,
+    "out": 190,
+    "reason": 78
+   },
+   {
+    "t": 646,
+    "ctx": 181011,
+    "out": 1921,
+    "reason": 732
+   },
+   {
+    "t": 676,
+    "ctx": 185003,
+    "out": 2371,
+    "reason": 1165
+   },
+   {
+    "t": 718,
+    "ctx": 189016,
+    "out": 1460,
+    "reason": 384
+   },
+   {
+    "t": 729,
+    "ctx": 191055,
+    "out": 1514,
+    "reason": 125
+   },
+   {
+    "t": 805,
+    "ctx": 195828,
+    "out": 1560,
+    "reason": 818
+   },
+   {
+    "t": 818,
+    "ctx": 197044,
+    "out": 1047,
+    "reason": 292
+   },
+   {
+    "t": 835,
+    "ctx": 201079,
+    "out": 888,
+    "reason": 339
+   },
+   {
+    "t": 845,
+    "ctx": 203041,
+    "out": 701,
+    "reason": 325
+   },
+   {
+    "t": 855,
+    "ctx": 204148,
+    "out": 495,
+    "reason": 202
+   },
+   {
+    "t": 861,
+    "ctx": 204814,
+    "out": 619,
+    "reason": 83
+   },
+   {
+    "t": 867,
+    "ctx": 205630,
+    "out": 512,
+    "reason": 125
+   },
+   {
+    "t": 877,
+    "ctx": 206193,
+    "out": 534,
+    "reason": 112
+   },
+   {
+    "t": 887,
+    "ctx": 206981,
+    "out": 756,
+    "reason": 279
+   },
+   {
+    "t": 907,
+    "ctx": 207784,
+    "out": 621,
+    "reason": 99
+   },
+   {
+    "t": 953,
+    "ctx": 208494,
+    "out": 540,
+    "reason": 124
+   },
+   {
+    "t": 960,
+    "ctx": 209637,
+    "out": 245,
+    "reason": 88
+   },
+   {
+    "t": 964,
+    "ctx": 210246,
+    "out": 560,
+    "reason": 105
+   },
+   {
+    "t": 978,
+    "ctx": 210588,
+    "out": 312,
+    "reason": 119
+   },
+   {
+    "t": 993,
+    "ctx": 211277,
+    "out": 318,
+    "reason": 62
+   },
+   {
+    "t": 997,
+    "ctx": 212254,
+    "out": 906,
+    "reason": 189
+   },
+   {
+    "t": 1009,
+    "ctx": 213294,
+    "out": 701,
+    "reason": 271
+   },
+   {
+    "t": 1024,
+    "ctx": 214499,
+    "out": 667,
+    "reason": 125
+   },
+   {
+    "t": 1043,
+    "ctx": 216077,
+    "out": 1002,
+    "reason": 468
+   },
+   {
+    "t": 1082,
+    "ctx": 217470,
+    "out": 1020,
+    "reason": 408
+   },
+   {
+    "t": 1108,
+    "ctx": 218811,
+    "out": 1156,
+    "reason": 442
+   },
+   {
+    "t": 1128,
+    "ctx": 220773,
+    "out": 1162,
+    "reason": 695
+   },
+   {
+    "t": 1139,
+    "ctx": 223116,
+    "out": 2001,
+    "reason": 324
+   },
+   {
+    "t": 1153,
+    "ctx": 223525,
+    "out": 263,
+    "reason": 22
+   },
+   {
+    "t": 1222,
+    "ctx": 227643,
+    "out": 2347,
+    "reason": 1090
+   },
+   {
+    "t": 1245,
+    "ctx": 236082,
+    "out": 975,
+    "reason": 347
+   },
+   {
+    "t": 1255,
+    "ctx": 240624,
+    "out": 1097,
+    "reason": 610
+   },
+   {
+    "t": 1266,
+    "ctx": 242381,
+    "out": 976,
+    "reason": 641
+   },
+   {
+    "t": 1329,
+    "ctx": 243923,
+    "out": 1254,
+    "reason": 543
+   },
+   {
+    "t": 1381,
+    "ctx": 248009,
+    "out": 3878,
+    "reason": 2426
+   },
+   {
+    "t": 1496,
+    "ctx": 54309,
+    "out": 1475,
+    "reason": 802
+   },
+   {
+    "t": 1542,
+    "ctx": 62257,
+    "out": 870,
+    "reason": 474
+   },
+   {
+    "t": 1580,
+    "ctx": 63391,
+    "out": 591,
+    "reason": 275
+   },
+   {
+    "t": 1587,
+    "ctx": 65642,
+    "out": 837,
+    "reason": 252
+   },
+   {
+    "t": 1596,
+    "ctx": 68795,
+    "out": 968,
+    "reason": 431
+   },
+   {
+    "t": 1607,
+    "ctx": 73153,
+    "out": 1232,
+    "reason": 882
+   },
+   {
+    "t": 1616,
+    "ctx": 76043,
+    "out": 1377,
+    "reason": 691
+   },
+   {
+    "t": 1634,
+    "ctx": 80303,
+    "out": 1254,
+    "reason": 865
+   },
+   {
+    "t": 1644,
+    "ctx": 84926,
+    "out": 1173,
+    "reason": 479
+   },
+   {
+    "t": 1652,
+    "ctx": 89169,
+    "out": 1025,
+    "reason": 642
+   },
+   {
+    "t": 1660,
+    "ctx": 95596,
+    "out": 2815,
+    "reason": 749
+   },
+   {
+    "t": 1681,
+    "ctx": 97579,
+    "out": 1899,
+    "reason": 28
+   },
+   {
+    "t": 1694,
+    "ctx": 100870,
+    "out": 2112,
+    "reason": 1075
+   },
+   {
+    "t": 1707,
+    "ctx": 104145,
+    "out": 2091,
+    "reason": 1082
+   },
+   {
+    "t": 1755,
+    "ctx": 106512,
+    "out": 1416,
+    "reason": 1117
+   },
+   {
+    "t": 1765,
+    "ctx": 110551,
+    "out": 418,
+    "reason": 361
+   },
+   {
+    "t": 1771,
+    "ctx": 115326,
+    "out": 1662,
+    "reason": 1175
+   },
+   {
+    "t": 1783,
+    "ctx": 126744,
+    "out": 821,
+    "reason": 373
+   },
+   {
+    "t": 1791,
+    "ctx": 130894,
+    "out": 1228,
+    "reason": 714
+   },
+   {
+    "t": 1801,
+    "ctx": 133518,
+    "out": 612,
+    "reason": 271
+   },
+   {
+    "t": 1807,
+    "ctx": 135246,
+    "out": 729,
+    "reason": 299
+   },
+   {
+    "t": 1813,
+    "ctx": 139886,
+    "out": 1541,
+    "reason": 805
+   },
+   {
+    "t": 1825,
+    "ctx": 141323,
+    "out": 986,
+    "reason": 638
+   },
+   {
+    "t": 1833,
+    "ctx": 143374,
+    "out": 1660,
+    "reason": 658
+   },
+   {
+    "t": 1846,
+    "ctx": 145237,
+    "out": 1255,
+    "reason": 685
+   },
+   {
+    "t": 1856,
+    "ctx": 145796,
+    "out": 376,
+    "reason": 102
+   },
+   {
+    "t": 1860,
+    "ctx": 146958,
+    "out": 1133,
+    "reason": 331
+   },
+   {
+    "t": 1875,
+    "ctx": 147815,
+    "out": 672,
+    "reason": 278
+   },
+   {
+    "t": 1882,
+    "ctx": 151296,
+    "out": 2945,
+    "reason": 2780
+   },
+   {
+    "t": 1903,
+    "ctx": 157973,
+    "out": 1220,
+    "reason": 865
+   },
+   {
+    "t": 1943,
+    "ctx": 159137,
+    "out": 863,
+    "reason": 497
+   },
+   {
+    "t": 1952,
+    "ctx": 159862,
+    "out": 598,
+    "reason": 229
+   },
+   {
+    "t": 1959,
+    "ctx": 164445,
+    "out": 3593,
+    "reason": 585
+   },
+   {
+    "t": 1981,
+    "ctx": 171161,
+    "out": 6544,
+    "reason": 6059
+   },
+   {
+    "t": 2024,
+    "ctx": 175985,
+    "out": 837,
+    "reason": 546
+   },
+   {
+    "t": 2031,
+    "ctx": 177420,
+    "out": 1285,
+    "reason": 707
+   },
+   {
+    "t": 2041,
+    "ctx": 178967,
+    "out": 145,
+    "reason": 44
+   },
+   {
+    "t": 2045,
+    "ctx": 186864,
+    "out": 7555,
+    "reason": 7240
+   },
+   {
+    "t": 2092,
+    "ctx": 189156,
+    "out": 457,
+    "reason": 312
+   },
+   {
+    "t": 2097,
+    "ctx": 190127,
+    "out": 551,
+    "reason": 107
+   },
+   {
+    "t": 2102,
+    "ctx": 190478,
+    "out": 181,
+    "reason": 26
+   },
+   {
+    "t": 2106,
+    "ctx": 206708,
+    "out": 482,
+    "reason": 329
+   },
+   {
+    "t": 2112,
+    "ctx": 208637,
+    "out": 365,
+    "reason": 248
+   },
+   {
+    "t": 2117,
+    "ctx": 209902,
+    "out": 977,
+    "reason": 803
+   },
+   {
+    "t": 2125,
+    "ctx": 230113,
+    "out": 20067,
+    "reason": 133
+   },
+   {
+    "t": 2237,
+    "ctx": 233076,
+    "out": 2872,
+    "reason": 2623
+   },
+   {
+    "t": 2260,
+    "ctx": 233977,
+    "out": 666,
+    "reason": 547
+   },
+   {
+    "t": 2268,
+    "ctx": 255736,
+    "out": 21722,
+    "reason": 1322
+   },
+   {
+    "t": 2493,
+    "ctx": 73581,
+    "out": 726,
+    "reason": 242
+   },
+   {
+    "t": 2503,
+    "ctx": 74641,
+    "out": 362,
+    "reason": 198
+   },
+   {
+    "t": 2508,
+    "ctx": 76277,
+    "out": 325,
+    "reason": 123
+   },
+   {
+    "t": 2512,
+    "ctx": 88664,
+    "out": 614,
+    "reason": 348
+   },
+   {
+    "t": 2518,
+    "ctx": 89471,
+    "out": 561,
+    "reason": 182
+   },
+   {
+    "t": 2524,
+    "ctx": 90374,
+    "out": 324,
+    "reason": 76
+   },
+   {
+    "t": 2528,
+    "ctx": 90814,
+    "out": 340,
+    "reason": 220
+   },
+   {
+    "t": 2532,
+    "ctx": 92521,
+    "out": 1667,
+    "reason": 1184
+   },
+   {
+    "t": 2544,
+    "ctx": 93479,
+    "out": 443,
+    "reason": 168
+   },
+   {
+    "t": 2549,
+    "ctx": 94367,
+    "out": 487,
+    "reason": 240
+   },
+   {
+    "t": 2555,
+    "ctx": 98003,
+    "out": 796,
+    "reason": 613
+   },
+   {
+    "t": 2562,
+    "ctx": 98784,
+    "out": 545,
+    "reason": 168
+   },
+   {
+    "t": 2568,
+    "ctx": 99486,
+    "out": 576,
+    "reason": 290
+   },
+   {
+    "t": 2574,
+    "ctx": 99632,
+    "out": 84,
+    "reason": 18
+   },
+   {
+    "t": 2576,
+    "ctx": 103981,
+    "out": 3137,
+    "reason": 2950
+   },
+   {
+    "t": 2597,
+    "ctx": 106230,
+    "out": 246,
+    "reason": 64
+   },
+   {
+    "t": 2601,
+    "ctx": 108652,
+    "out": 1171,
+    "reason": 893
+   },
+   {
+    "t": 2610,
+    "ctx": 109737,
+    "out": 469,
+    "reason": 166
+   },
+   {
+    "t": 2615,
+    "ctx": 112087,
+    "out": 755,
+    "reason": 525
+   },
+   {
+    "t": 2623,
+    "ctx": 114657,
+    "out": 606,
+    "reason": 418
+   },
+   {
+    "t": 2629,
+    "ctx": 117472,
+    "out": 2604,
+    "reason": 2377
+   },
+   {
+    "t": 2675,
+    "ctx": 171790,
+    "out": 51640,
+    "reason": 237
+   },
+   {
+    "t": 2956,
+    "ctx": 172933,
+    "out": 1105,
+    "reason": 731
+   },
+   {
+    "t": 2972,
+    "ctx": 173773,
+    "out": 540,
+    "reason": 113
+   },
+   {
+    "t": 2979,
+    "ctx": 174845,
+    "out": 887,
+    "reason": 524
+   },
+   {
+    "t": 2987,
+    "ctx": 179609,
+    "out": 4252,
+    "reason": 1062
+   },
+   {
+    "t": 3011,
+    "ctx": 180455,
+    "out": 765,
+    "reason": 651
+   },
+   {
+    "t": 3038,
+    "ctx": 182794,
+    "out": 235,
+    "reason": 98
+   },
+   {
+    "t": 3057,
+    "ctx": 184716,
+    "out": 870,
+    "reason": 793
+   },
+   {
+    "t": 3065,
+    "ctx": 201849,
+    "out": 17086,
+    "reason": 2502
+   },
+   {
+    "t": 3156,
+    "ctx": 202996,
+    "out": 839,
+    "reason": 79
+   },
+   {
+    "t": 3162,
+    "ctx": 203676,
+    "out": 498,
+    "reason": 161
+   },
+   {
+    "t": 3168,
+    "ctx": 205901,
+    "out": 2027,
+    "reason": 136
+   },
+   {
+    "t": 3180,
+    "ctx": 206660,
+    "out": 347,
+    "reason": 246
+   },
+   {
+    "t": 3184,
+    "ctx": 207410,
+    "out": 523,
+    "reason": 175
+   },
+   {
+    "t": 3190,
+    "ctx": 208781,
+    "out": 647,
+    "reason": 109
+   },
+   {
+    "t": 3195,
+    "ctx": 210587,
+    "out": 1696,
+    "reason": 507
+   },
+   {
+    "t": 3210,
+    "ctx": 212630,
+    "out": 1600,
+    "reason": 298
+   },
+   {
+    "t": 3224,
+    "ctx": 213232,
+    "out": 262,
+    "reason": 64
+   },
+   {
+    "t": 3228,
+    "ctx": 218423,
+    "out": 1567,
+    "reason": 1510
+   },
+   {
+    "t": 3243,
+    "ctx": 222522,
+    "out": 986,
+    "reason": 586
+   },
+   {
+    "t": 3255,
+    "ctx": 226940,
+    "out": 4187,
+    "reason": 1427
+   },
+   {
+    "t": 3280,
+    "ctx": 227840,
+    "out": 749,
+    "reason": 175
+   },
+   {
+    "t": 3289,
+    "ctx": 228689,
+    "out": 558,
+    "reason": 61
+   },
+   {
+    "t": 3300,
+    "ctx": 229248,
+    "out": 140,
+    "reason": 18
+   },
+   {
+    "t": 3304,
+    "ctx": 231745,
+    "out": 1230,
+    "reason": 1105
+   },
+   {
+    "t": 3317,
+    "ctx": 233122,
+    "out": 408,
+    "reason": 169
+   },
+   {
+    "t": 3324,
+    "ctx": 233825,
+    "out": 243,
+    "reason": 63
+   },
+   {
+    "t": 3328,
+    "ctx": 234294,
+    "out": 346,
+    "reason": 233
+   },
+   {
+    "t": 3333,
+    "ctx": 235716,
+    "out": 1274,
+    "reason": 66
+   },
+   {
+    "t": 3348,
+    "ctx": 236239,
+    "out": 104,
+    "reason": 15
+   },
+   {
+    "t": 3352,
+    "ctx": 238094,
+    "out": 1001,
+    "reason": 477
+   },
+   {
+    "t": 3367,
+    "ctx": 248224,
+    "out": 9747,
+    "reason": 709
+   },
+   {
+    "t": 3476,
+    "ctx": 52135,
+    "out": 328,
+    "reason": 248
+   },
+   {
+    "t": 3483,
+    "ctx": 54296,
+    "out": 2068,
+    "reason": 48
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "read": 12,
+    "inspect": 3,
+    "python": 24,
+    "skill:moex-iss-core": 1,
+    "curl": 10,
+    "skill:web-research-fallback": 8
+   },
+   "1": {
+    "python": 6
+   },
+   "2": {
+    "python": 11,
+    "curl": 2,
+    "skill:kommersant-core": 2,
+    "skill:web-research-fallback": 4
+   },
+   "3": {
+    "python": 13,
+    "curl": 2
+   },
+   "4": {
+    "skill:interfax-core": 3,
+    "skill:news-rss-core": 1,
+    "skill:web-research-fallback": 5,
+    "python": 3,
+    "skill:kommersant-core": 1
+   },
+   "5": {
+    "skill:kommersant-core": 2,
+    "skill:interfax-core": 3,
+    "skill:tass-core": 2,
+    "python": 12,
+    "other": 2,
+    "read": 1,
+    "curl": 1
+   },
+   "6": {
+    "python": 20,
+    "curl": 1,
+    "read": 4
+   },
+   "7": {
+    "read": 4,
+    "python": 4,
+    "write": 2,
+    "curl": 2
+   },
+   "8": {
+    "curl": 2,
+    "python": 18,
+    "inspect": 1,
+    "write": 1
+   },
+   "9": {
+    "curl": 2,
+    "python": 1,
+    "edit": 2
+   },
+   "10": {
+    "python": 13,
+    "inspect": 1,
+    "write": 1,
+    "edit": 11,
+    "read": 6,
+    "curl": 1,
+    "fileops": 1
+   },
+   "11": {
+    "read": 5,
+    "inspect": 1,
+    "python": 5,
+    "edit": 1,
+    "write": 1,
+    "other": 2
+   }
+  },
+  "cache_share": 0.9734,
+  "reason_share_of_out": 0.3171,
+  "out_per_turn": 1718,
+  "tokens_per_min": 17619
+ },
+ {
+  "id": "critic-rf-review",
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-it-employment-russia.html (ИТ",
+  "usage": {
+   "input": 166785,
+   "output": 52538,
+   "cacheRead": 10531328,
+   "cacheWrite": 0,
+   "cost": 0.3672265900000001,
+   "contextTokens": 163955,
+   "turns": 117
+  },
+  "reasoning": 32305,
+  "wall_s": 729,
+  "turns": 117,
+  "n_msgs": 241,
+  "n_toolcalls": 123,
+  "tools": {
+   "bash": 110,
+   "read": 12,
+   "write": 1
+  },
+  "skills": {},
+  "bash_categories": {
+   "inspect": 5,
+   "read": 12,
+   "python": 75,
+   "other": 27,
+   "node": 1,
+   "curl": 2,
+   "write": 1
+  },
+  "hosts_top": {},
+  "http_fail_signals": {
+   "403": 5,
+   "401": 9,
+   "py-traceback": 4,
+   "timeout/000": 12,
+   "5xx": 2
+  },
+  "n_tool_errors": 6,
+  "errors_sample": [
+   {
+    "t": 16,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 15, in <module>\n  File \"<stdin>\", line 6, in extract\nAttributeError: 'NoneType' object has no attribute 'start'\n\n\nCommand exited with code 1"
+   },
+   {
+    "t": 34,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 17, in <module>\nFileNotFoundError: [Errno 2] No such file or directory: '/home/dp/MyProjects/fin-advisor/data/research-it-rf/critic-checks/sec"
+   },
+   {
+    "t": 147,
+    "tool": "bash",
+    "text": "в» и против коврового роста кодеров; НЕ заявление о сокращении ИТ-компаний.',\\n        'what_happened_after': {'lfs_J_2015_k': 1291, 'lfs_J_2025_k': 1588, 'lfs_growth_pct_calc': round((1588/1291-1)*10"
+   },
+   {
+    "t": 306,
+    "tool": "bash",
+    "text": "[Agile]  до 3,8%. У руководителей заметнее всего выросли требования к управлению людьми (с 29,6% до 40,8%) и переговорам (с 16,7% до 27,6%). Устаревает «бумага». В аналитике BPMN и UML начинают терять"
+   },
+   {
+    "t": 396,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"<stdin>\", line 4, in <module>\n  File \"/usr/lib64/python3.14/zipfile/__init__.py\", line 1488, in __init__\n    self.fp = io.open(file, filemode)\n              "
+   },
+   {
+    "t": 516,
+    "tool": "bash",
+    "text": "/bin/bash: -c: строка 1: неожиданный конец файла во время поиска «'»\n\n\nCommand exited with code 2"
+   }
+  ],
+  "tool_dur_avg_ms": {
+   "bash": 420,
+   "read": 3,
+   "write": 1
+  },
+  "ctx_series": [
+   {
+    "t": 0,
+    "ctx": 13869,
+    "out": 265,
+    "reason": 125
+   },
+   {
+    "t": 4,
+    "ctx": 17331,
+    "out": 258,
+    "reason": 110
+   },
+   {
+    "t": 7,
+    "ctx": 18971,
+    "out": 379,
+    "reason": 115
+   },
+   {
+    "t": 13,
+    "ctx": 20905,
+    "out": 314,
+    "reason": 61
+   },
+   {
+    "t": 16,
+    "ctx": 21019,
+    "out": 57,
+    "reason": 56
+   },
+   {
+    "t": 18,
+    "ctx": 21155,
+    "out": 129,
+    "reason": 128
+   },
+   {
+    "t": 20,
+    "ctx": 21289,
+    "out": 123,
+    "reason": 24
+   },
+   {
+    "t": 27,
+    "ctx": 21930,
+    "out": 378,
+    "reason": 377
+   },
+   {
+    "t": 34,
+    "ctx": 22417,
+    "out": 415,
+    "reason": 414
+   },
+   {
+    "t": 37,
+    "ctx": 22556,
+    "out": 46,
+    "reason": 45
+   },
+   {
+    "t": 39,
+    "ctx": 23989,
+    "out": 107,
+    "reason": 33
+   },
+   {
+    "t": 43,
+    "ctx": 28025,
+    "out": 143,
+    "reason": 53
+   },
+   {
+    "t": 45,
+    "ctx": 30923,
+    "out": 122,
+    "reason": 32
+   },
+   {
+    "t": 48,
+    "ctx": 35981,
+    "out": 90,
+    "reason": 89
+   },
+   {
+    "t": 50,
+    "ctx": 39008,
+    "out": 90,
+    "reason": 89
+   },
+   {
+    "t": 56,
+    "ctx": 46264,
+    "out": 1810,
+    "reason": 1352
+   },
+   {
+    "t": 72,
+    "ctx": 46819,
+    "out": 290,
+    "reason": 142
+   },
+   {
+    "t": 76,
+    "ctx": 47696,
+    "out": 318,
+    "reason": 167
+   },
+   {
+    "t": 82,
+    "ctx": 48222,
+    "out": 354,
+    "reason": 199
+   },
+   {
+    "t": 86,
+    "ctx": 49001,
+    "out": 315,
+    "reason": 255
+   },
+   {
+    "t": 91,
+    "ctx": 52327,
+    "out": 1493,
+    "reason": 1199
+   },
+   {
+    "t": 113,
+    "ctx": 52821,
+    "out": 234,
+    "reason": 123
+   },
+   {
+    "t": 147,
+    "ctx": 53747,
+    "out": 317,
+    "reason": 316
+   },
+   {
+    "t": 151,
+    "ctx": 54101,
+    "out": 347,
+    "reason": 346
+   },
+   {
+    "t": 155,
+    "ctx": 54651,
+    "out": 326,
+    "reason": 73
+   },
+   {
+    "t": 159,
+    "ctx": 56058,
+    "out": 766,
+    "reason": 275
+   },
+   {
+    "t": 168,
+    "ctx": 57062,
+    "out": 215,
+    "reason": 143
+   },
+   {
+    "t": 171,
+    "ctx": 57919,
+    "out": 127,
+    "reason": 61
+   },
+   {
+    "t": 175,
+    "ctx": 58203,
+    "out": 117,
+    "reason": 116
+   },
+   {
+    "t": 179,
+    "ctx": 59121,
+    "out": 570,
+    "reason": 232
+   },
+   {
+    "t": 186,
+    "ctx": 61975,
+    "out": 1467,
+    "reason": 1318
+   },
+   {
+    "t": 202,
+    "ctx": 75504,
+    "out": 536,
+    "reason": 262
+   },
+   {
+    "t": 210,
+    "ctx": 75923,
+    "out": 298,
+    "reason": 297
+   },
+   {
+    "t": 213,
+    "ctx": 77404,
+    "out": 1039,
+    "reason": 811
+   },
+   {
+    "t": 225,
+    "ctx": 77572,
+    "out": 130,
+    "reason": 129
+   },
+   {
+    "t": 228,
+    "ctx": 78754,
+    "out": 168,
+    "reason": 87
+   },
+   {
+    "t": 231,
+    "ctx": 79346,
+    "out": 479,
+    "reason": 343
+   },
+   {
+    "t": 237,
+    "ctx": 80237,
+    "out": 143,
+    "reason": 142
+   },
+   {
+    "t": 240,
+    "ctx": 80708,
+    "out": 464,
+    "reason": 345
+   },
+   {
+    "t": 245,
+    "ctx": 81428,
+    "out": 75,
+    "reason": 74
+   },
+   {
+    "t": 248,
+    "ctx": 82514,
+    "out": 476,
+    "reason": 270
+   },
+   {
+    "t": 253,
+    "ctx": 82712,
+    "out": 154,
+    "reason": 153
+   },
+   {
+    "t": 256,
+    "ctx": 82846,
+    "out": 88,
+    "reason": 87
+   },
+   {
+    "t": 259,
+    "ctx": 83456,
+    "out": 263,
+    "reason": 126
+   },
+   {
+    "t": 262,
+    "ctx": 83916,
+    "out": 319,
+    "reason": 137
+   },
+   {
+    "t": 268,
+    "ctx": 84400,
+    "out": 173,
+    "reason": 172
+   },
+   {
+    "t": 271,
+    "ctx": 85276,
+    "out": 269,
+    "reason": 89
+   },
+   {
+    "t": 275,
+    "ctx": 85802,
+    "out": 283,
+    "reason": 94
+   },
+   {
+    "t": 278,
+    "ctx": 86727,
+    "out": 443,
+    "reason": 269
+   },
+   {
+    "t": 285,
+    "ctx": 86897,
+    "out": 163,
+    "reason": 162
+   },
+   {
+    "t": 292,
+    "ctx": 87517,
+    "out": 271,
+    "reason": 117
+   },
+   {
+    "t": 298,
+    "ctx": 88317,
+    "out": 230,
+    "reason": 52
+   },
+   {
+    "t": 306,
+    "ctx": 89474,
+    "out": 498,
+    "reason": 285
+   },
+   {
+    "t": 315,
+    "ctx": 89795,
+    "out": 226,
+    "reason": 225
+   },
+   {
+    "t": 322,
+    "ctx": 90251,
+    "out": 296,
+    "reason": 169
+   },
+   {
+    "t": 329,
+    "ctx": 91614,
+    "out": 268,
+    "reason": 267
+   },
+   {
+    "t": 336,
+    "ctx": 92283,
+    "out": 314,
+    "reason": 107
+   },
+   {
+    "t": 343,
+    "ctx": 92672,
+    "out": 231,
+    "reason": 50
+   },
+   {
+    "t": 347,
+    "ctx": 93109,
+    "out": 291,
+    "reason": 126
+   },
+   {
+    "t": 351,
+    "ctx": 94455,
+    "out": 601,
+    "reason": 382
+   },
+   {
+    "t": 358,
+    "ctx": 95176,
+    "out": 224,
+    "reason": 106
+   },
+   {
+    "t": 362,
+    "ctx": 100003,
+    "out": 773,
+    "reason": 527
+   },
+   {
+    "t": 369,
+    "ctx": 100584,
+    "out": 309,
+    "reason": 124
+   },
+   {
+    "t": 373,
+    "ctx": 102036,
+    "out": 659,
+    "reason": 492
+   },
+   {
+    "t": 380,
+    "ctx": 103086,
+    "out": 351,
+    "reason": 171
+   },
+   {
+    "t": 385,
+    "ctx": 103715,
+    "out": 371,
+    "reason": 207
+   },
+   {
+    "t": 389,
+    "ctx": 104276,
+    "out": 225,
+    "reason": 126
+   },
+   {
+    "t": 393,
+    "ctx": 104581,
+    "out": 218,
+    "reason": 217
+   },
+   {
+    "t": 396,
+    "ctx": 104754,
+    "out": 55,
+    "reason": 54
+   },
+   {
+    "t": 399,
+    "ctx": 105115,
+    "out": 130,
+    "reason": 129
+   },
+   {
+    "t": 402,
+    "ctx": 105921,
+    "out": 313,
+    "reason": 109
+   },
+   {
+    "t": 407,
+    "ctx": 106694,
+    "out": 549,
+    "reason": 457
+   },
+   {
+    "t": 414,
+    "ctx": 107145,
+    "out": 176,
+    "reason": 175
+   },
+   {
+    "t": 417,
+    "ctx": 107821,
+    "out": 211,
+    "reason": 210
+   },
+   {
+    "t": 421,
+    "ctx": 108041,
+    "out": 211,
+    "reason": 57
+   },
+   {
+    "t": 426,
+    "ctx": 108416,
+    "out": 188,
+    "reason": 187
+   },
+   {
+    "t": 429,
+    "ctx": 110299,
+    "out": 464,
+    "reason": 235
+   },
+   {
+    "t": 435,
+    "ctx": 112015,
+    "out": 444,
+    "reason": 223
+   },
+   {
+    "t": 440,
+    "ctx": 113626,
+    "out": 1104,
+    "reason": 602
+   },
+   {
+    "t": 452,
+    "ctx": 113923,
+    "out": 241,
+    "reason": 57
+   },
+   {
+    "t": 455,
+    "ctx": 114086,
+    "out": 154,
+    "reason": 153
+   },
+   {
+    "t": 458,
+    "ctx": 114505,
+    "out": 235,
+    "reason": 234
+   },
+   {
+    "t": 462,
+    "ctx": 115903,
+    "out": 605,
+    "reason": 391
+   },
+   {
+    "t": 469,
+    "ctx": 116592,
+    "out": 255,
+    "reason": 129
+   },
+   {
+    "t": 473,
+    "ctx": 117384,
+    "out": 181,
+    "reason": 180
+   },
+   {
+    "t": 477,
+    "ctx": 118316,
+    "out": 438,
+    "reason": 261
+   },
+   {
+    "t": 482,
+    "ctx": 118549,
+    "out": 97,
+    "reason": 96
+   },
+   {
+    "t": 484,
+    "ctx": 119418,
+    "out": 456,
+    "reason": 307
+   },
+   {
+    "t": 490,
+    "ctx": 119573,
+    "out": 148,
+    "reason": 147
+   },
+   {
+    "t": 493,
+    "ctx": 120136,
+    "out": 237,
+    "reason": 78
+   },
+   {
+    "t": 497,
+    "ctx": 120877,
+    "out": 257,
+    "reason": 256
+   },
+   {
+    "t": 502,
+    "ctx": 122995,
+    "out": 326,
+    "reason": 175
+   },
+   {
+    "t": 506,
+    "ctx": 124107,
+    "out": 255,
+    "reason": 106
+   },
+   {
+    "t": 510,
+    "ctx": 125041,
+    "out": 584,
+    "reason": 449
+   },
+   {
+    "t": 516,
+    "ctx": 125207,
+    "out": 134,
+    "reason": 133
+   },
+   {
+    "t": 519,
+    "ctx": 125806,
+    "out": 592,
+    "reason": 454
+   },
+   {
+    "t": 526,
+    "ctx": 126508,
+    "out": 421,
+    "reason": 256
+   },
+   {
+    "t": 531,
+    "ctx": 128576,
+    "out": 439,
+    "reason": 254
+   },
+   {
+    "t": 536,
+    "ctx": 128796,
+    "out": 84,
+    "reason": 83
+   },
+   {
+    "t": 539,
+    "ctx": 129607,
+    "out": 468,
+    "reason": 312
+   },
+   {
+    "t": 545,
+    "ctx": 130862,
+    "out": 548,
+    "reason": 372
+   },
+   {
+    "t": 551,
+    "ctx": 131274,
+    "out": 389,
+    "reason": 269
+   },
+   {
+    "t": 557,
+    "ctx": 131955,
+    "out": 546,
+    "reason": 502
+   },
+   {
+    "t": 564,
+    "ctx": 144204,
+    "out": 278,
+    "reason": 122
+   },
+   {
+    "t": 569,
+    "ctx": 146436,
+    "out": 1875,
+    "reason": 1714
+   },
+   {
+    "t": 588,
+    "ctx": 147848,
+    "out": 234,
+    "reason": 74
+   },
+   {
+    "t": 593,
+    "ctx": 148723,
+    "out": 789,
+    "reason": 367
+   },
+   {
+    "t": 602,
+    "ctx": 149229,
+    "out": 481,
+    "reason": 306
+   },
+   {
+    "t": 608,
+    "ctx": 149906,
+    "out": 160,
+    "reason": 159
+   },
+   {
+    "t": 613,
+    "ctx": 150630,
+    "out": 276,
+    "reason": 76
+   },
+   {
+    "t": 617,
+    "ctx": 150860,
+    "out": 162,
+    "reason": 161
+   },
+   {
+    "t": 620,
+    "ctx": 152534,
+    "out": 1117,
+    "reason": 843
+   },
+   {
+    "t": 632,
+    "ctx": 153002,
+    "out": 397,
+    "reason": 125
+   },
+   {
+    "t": 640,
+    "ctx": 155035,
+    "out": 1884,
+    "reason": 1766
+   },
+   {
+    "t": 660,
+    "ctx": 155537,
+    "out": 359,
+    "reason": 238
+   },
+   {
+    "t": 666,
+    "ctx": 163188,
+    "out": 7550,
+    "reason": 2361
+   },
+   {
+    "t": 729,
+    "ctx": 163955,
+    "out": 740,
+    "reason": 34
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "inspect": 4,
+    "read": 12,
+    "python": 23,
+    "other": 17,
+    "node": 1,
+    "curl": 2
+   },
+   "1": {
+    "python": 46,
+    "other": 8,
+    "inspect": 1
+   },
+   "2": {
+    "python": 6,
+    "other": 2,
+    "write": 1
+   }
+  },
+  "cache_share": 0.9844,
+  "reason_share_of_out": 0.6149,
+  "out_per_turn": 449,
+  "tokens_per_min": 18043
+ },
+ {
+  "id": "critic-sber-review",
+  "agent": "critic",
+  "model": "zai/glm-5.3-flash:high",
+  "task": "Проведи ревью черновика финального отчёта reports/2026-12-27-sber-it-employment.html (ИТ-з",
+  "usage": {
+   "input": 113865,
+   "output": 32713,
+   "cacheRead": 4029248,
+   "cacheWrite": 0,
+   "cost": 0.15431369,
+   "contextTokens": 112274,
+   "turns": 58
+  },
+  "reasoning": 18545,
+  "wall_s": 401,
+  "turns": 58,
+  "n_msgs": 118,
+  "n_toolcalls": 59,
+  "tools": {
+   "bash": 56,
+   "read": 2,
+   "write": 1
+  },
+  "skills": {
+   "news-rss-core": 3
+  },
+  "bash_categories": {
+   "inspect": 2,
+   "read": 2,
+   "python": 48,
+   "other": 2,
+   "skill:news-rss-core": 3,
+   "curl": 1,
+   "write": 1
+  },
+  "hosts_top": {
+   "www.interfax.ru": 1,
+   "e-disclosure.ru": 1,
+   "habr.com": 1
+  },
+  "http_fail_signals": {
+   "403": 6,
+   "401": 3,
+   "429": 11,
+   "py-traceback": 1
+  },
+  "n_tool_errors": 1,
+  "errors_sample": [
+   {
+    "t": 84,
+    "tool": "bash",
+    "text": "опыт hh: Counter({'between3And6': 204, 'moreThan6': 81, 'between1And3': 70, 'noExperience': 6})\n>3 лет: 81 22.4 %; без опыта: 6 1.7 %\nМосква: 286 79.2 %\nс зарплатой: 24 6.6 %; от: 21\nмедиана «от»: 151"
+   }
+  ],
+  "tool_dur_avg_ms": {
+   "bash": 159,
+   "read": 11,
+   "write": 2
+  },
+  "ctx_series": [
+   {
+    "t": 0,
+    "ctx": 14036,
+    "out": 399,
+    "reason": 236
+   },
+   {
+    "t": 5,
+    "ctx": 22886,
+    "out": 273,
+    "reason": 48
+   },
+   {
+    "t": 8,
+    "ctx": 30980,
+    "out": 256,
+    "reason": 63
+   },
+   {
+    "t": 12,
+    "ctx": 31649,
+    "out": 251,
+    "reason": 250
+   },
+   {
+    "t": 15,
+    "ctx": 34430,
+    "out": 242,
+    "reason": 43
+   },
+   {
+    "t": 19,
+    "ctx": 37826,
+    "out": 267,
+    "reason": 63
+   },
+   {
+    "t": 23,
+    "ctx": 45792,
+    "out": 3057,
+    "reason": 2803
+   },
+   {
+    "t": 51,
+    "ctx": 49942,
+    "out": 342,
+    "reason": 178
+   },
+   {
+    "t": 59,
+    "ctx": 50606,
+    "out": 578,
+    "reason": 577
+   },
+   {
+    "t": 65,
+    "ctx": 51521,
+    "out": 366,
+    "reason": 184
+   },
+   {
+    "t": 70,
+    "ctx": 52228,
+    "out": 524,
+    "reason": 62
+   },
+   {
+    "t": 75,
+    "ctx": 52531,
+    "out": 218,
+    "reason": 100
+   },
+   {
+    "t": 79,
+    "ctx": 53217,
+    "out": 522,
+    "reason": 521
+   },
+   {
+    "t": 84,
+    "ctx": 54281,
+    "out": 810,
+    "reason": 481
+   },
+   {
+    "t": 92,
+    "ctx": 54820,
+    "out": 422,
+    "reason": 129
+   },
+   {
+    "t": 98,
+    "ctx": 55058,
+    "out": 120,
+    "reason": 119
+   },
+   {
+    "t": 100,
+    "ctx": 55280,
+    "out": 215,
+    "reason": 214
+   },
+   {
+    "t": 104,
+    "ctx": 56225,
+    "out": 264,
+    "reason": 53
+   },
+   {
+    "t": 108,
+    "ctx": 57604,
+    "out": 894,
+    "reason": 601
+   },
+   {
+    "t": 117,
+    "ctx": 59179,
+    "out": 712,
+    "reason": 413
+   },
+   {
+    "t": 126,
+    "ctx": 60355,
+    "out": 331,
+    "reason": 91
+   },
+   {
+    "t": 130,
+    "ctx": 61184,
+    "out": 370,
+    "reason": 155
+   },
+   {
+    "t": 135,
+    "ctx": 62593,
+    "out": 538,
+    "reason": 233
+   },
+   {
+    "t": 140,
+    "ctx": 63021,
+    "out": 135,
+    "reason": 40
+   },
+   {
+    "t": 143,
+    "ctx": 64481,
+    "out": 604,
+    "reason": 210
+   },
+   {
+    "t": 150,
+    "ctx": 66627,
+    "out": 906,
+    "reason": 659
+   },
+   {
+    "t": 158,
+    "ctx": 70941,
+    "out": 495,
+    "reason": 322
+   },
+   {
+    "t": 164,
+    "ctx": 72128,
+    "out": 801,
+    "reason": 403
+   },
+   {
+    "t": 172,
+    "ctx": 72592,
+    "out": 350,
+    "reason": 86
+   },
+   {
+    "t": 177,
+    "ctx": 73056,
+    "out": 306,
+    "reason": 146
+   },
+   {
+    "t": 182,
+    "ctx": 74424,
+    "out": 406,
+    "reason": 113
+   },
+   {
+    "t": 186,
+    "ctx": 74907,
+    "out": 427,
+    "reason": 95
+   },
+   {
+    "t": 192,
+    "ctx": 75751,
+    "out": 786,
+    "reason": 515
+   },
+   {
+    "t": 202,
+    "ctx": 76149,
+    "out": 302,
+    "reason": 301
+   },
+   {
+    "t": 207,
+    "ctx": 76404,
+    "out": 124,
+    "reason": 26
+   },
+   {
+    "t": 210,
+    "ctx": 78627,
+    "out": 208,
+    "reason": 28
+   },
+   {
+    "t": 214,
+    "ctx": 82286,
+    "out": 891,
+    "reason": 677
+   },
+   {
+    "t": 224,
+    "ctx": 82951,
+    "out": 257,
+    "reason": 50
+   },
+   {
+    "t": 227,
+    "ctx": 86068,
+    "out": 280,
+    "reason": 73
+   },
+   {
+    "t": 231,
+    "ctx": 89075,
+    "out": 708,
+    "reason": 499
+   },
+   {
+    "t": 239,
+    "ctx": 89860,
+    "out": 277,
+    "reason": 29
+   },
+   {
+    "t": 243,
+    "ctx": 90256,
+    "out": 263,
+    "reason": 90
+   },
+   {
+    "t": 247,
+    "ctx": 91775,
+    "out": 196,
+    "reason": 118
+   },
+   {
+    "t": 250,
+    "ctx": 93142,
+    "out": 197,
+    "reason": 196
+   },
+   {
+    "t": 258,
+    "ctx": 93578,
+    "out": 347,
+    "reason": 346
+   },
+   {
+    "t": 263,
+    "ctx": 94681,
+    "out": 475,
+    "reason": 228
+   },
+   {
+    "t": 269,
+    "ctx": 97784,
+    "out": 392,
+    "reason": 251
+   },
+   {
+    "t": 274,
+    "ctx": 98375,
+    "out": 352,
+    "reason": 128
+   },
+   {
+    "t": 279,
+    "ctx": 98988,
+    "out": 357,
+    "reason": 126
+   },
+   {
+    "t": 286,
+    "ctx": 99599,
+    "out": 337,
+    "reason": 155
+   },
+   {
+    "t": 293,
+    "ctx": 101311,
+    "out": 399,
+    "reason": 232
+   },
+   {
+    "t": 302,
+    "ctx": 101484,
+    "out": 161,
+    "reason": 160
+   },
+   {
+    "t": 311,
+    "ctx": 102092,
+    "out": 477,
+    "reason": 191
+   },
+   {
+    "t": 322,
+    "ctx": 103531,
+    "out": 474,
+    "reason": 334
+   },
+   {
+    "t": 331,
+    "ctx": 105467,
+    "out": 1796,
+    "reason": 1563
+   },
+   {
+    "t": 353,
+    "ctx": 106293,
+    "out": 349,
+    "reason": 225
+   },
+   {
+    "t": 358,
+    "ctx": 111625,
+    "out": 5285,
+    "reason": 1692
+   },
+   {
+    "t": 401,
+    "ctx": 112274,
+    "out": 622,
+    "reason": 621
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "inspect": 2,
+    "read": 2,
+    "python": 43,
+    "other": 2,
+    "skill:news-rss-core": 3,
+    "curl": 1
+   },
+   "1": {
+    "python": 5,
+    "write": 1
+   }
+  },
+  "cache_share": 0.9725,
+  "reason_share_of_out": 0.5669,
+  "out_per_turn": 564,
+  "tokens_per_min": 21909
+ },
+ {
+  "id": "analyst-rf-revision",
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Финальная доработка отчёта reports/2026-12-27-it-employment-russia.html по проверенным зам",
+  "usage": {
+   "input": 158076,
+   "output": 68562,
+   "cacheRead": 4390337,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 176363,
+   "turns": 39
+  },
+  "reasoning": 25615,
+  "wall_s": 466,
+  "turns": 39,
+  "n_msgs": 98,
+  "n_toolcalls": 58,
+  "tools": {
+   "bash": 31,
+   "read": 11,
+   "edit": 13,
+   "write": 3
+  },
+  "skills": {},
+  "bash_categories": {
+   "inspect": 3,
+   "read": 11,
+   "other": 9,
+   "python": 17,
+   "curl": 1,
+   "edit": 13,
+   "write": 3,
+   "render": 1
+  },
+  "hosts_top": {},
+  "http_fail_signals": {
+   "timeout/000": 14,
+   "403": 5,
+   "401": 7,
+   "429": 1,
+   "py-traceback": 2
+  },
+  "n_tool_errors": 5,
+  "errors_sample": [
+   {
+    "t": 4,
+    "tool": "bash",
+    "text": "-rw-r--r-- 1 dp dp 327199 дек 27 12:54 reports/2026-12-27-it-employment-russia.html\n\ndata/research-anchors/:\nитого 56\ndrwxr-xr-x  2 dp dp   163 дек 27 13:10 .\ndrwxr-xr-x 52 dp dp  4096 дек 27 11:51 .."
+   },
+   {
+    "t": 61,
+    "tool": "bash",
+    "text": "data/research-anchors/:\nитого 56\ndrwxr-xr-x  2 dp dp   163 дек 27 13:10 .\ndrwxr-xr-x 52 dp dp  4096 дек 27 11:51 ..\n-rw-r--r--  1 dp dp   903 дек 27 11:57 ingest-markov.log\n-rw-r--r--  1 dp dp   274 д"
+   },
+   {
+    "t": 251,
+    "tool": "edit",
+    "text": "Could not find edits[2] in data/research-it-rf/build_dataset_final.py. The oldText must match exactly including all whitespace and newlines."
+   },
+   {
+    "t": 336,
+    "tool": "edit",
+    "text": "Could not find edits[2] in data/research-it-rf/build_report.py. The oldText must match exactly including all whitespace and newlines."
+   },
+   {
+    "t": 408,
+    "tool": "bash",
+    "text": "Traceback (most recent call last):\n  File \"/home/dp/MyProjects/fin-advisor/data/research-it-rf/validate_report.py\", line 112, in <module>\n    browser = p.chromium.launch()\n  File \"/home/dp/.local/lib/"
+   }
+  ],
+  "tool_dur_avg_ms": {
+   "bash": 789,
+   "read": 10,
+   "edit": 15,
+   "write": 8
+  },
+  "ctx_series": [
+   {
+    "t": 1,
+    "ctx": 17498,
+    "out": 194,
+    "reason": 9
+   },
+   {
+    "t": 4,
+    "ctx": 27220,
+    "out": 295,
+    "reason": 75
+   },
+   {
+    "t": 8,
+    "ctx": 32067,
+    "out": 576,
+    "reason": 187
+   },
+   {
+    "t": 13,
+    "ctx": 37771,
+    "out": 336,
+    "reason": 74
+   },
+   {
+    "t": 17,
+    "ctx": 50067,
+    "out": 415,
+    "reason": 198
+   },
+   {
+    "t": 22,
+    "ctx": 70402,
+    "out": 1364,
+    "reason": 941
+   },
+   {
+    "t": 32,
+    "ctx": 74109,
+    "out": 569,
+    "reason": 238
+   },
+   {
+    "t": 38,
+    "ctx": 84651,
+    "out": 1378,
+    "reason": 1028
+   },
+   {
+    "t": 61,
+    "ctx": 87689,
+    "out": 411,
+    "reason": 303
+   },
+   {
+    "t": 66,
+    "ctx": 90435,
+    "out": 340,
+    "reason": 100
+   },
+   {
+    "t": 70,
+    "ctx": 94342,
+    "out": 2803,
+    "reason": 2602
+   },
+   {
+    "t": 88,
+    "ctx": 96964,
+    "out": 216,
+    "reason": 117
+   },
+   {
+    "t": 95,
+    "ctx": 100955,
+    "out": 3694,
+    "reason": 3426
+   },
+   {
+    "t": 118,
+    "ctx": 102384,
+    "out": 349,
+    "reason": 259
+   },
+   {
+    "t": 123,
+    "ctx": 110275,
+    "out": 6594,
+    "reason": 6330
+   },
+   {
+    "t": 161,
+    "ctx": 118382,
+    "out": 4646,
+    "reason": 1008
+   },
+   {
+    "t": 186,
+    "ctx": 119209,
+    "out": 781,
+    "reason": 113
+   },
+   {
+    "t": 192,
+    "ctx": 127807,
+    "out": 8552,
+    "reason": 1125
+   },
+   {
+    "t": 235,
+    "ctx": 130459,
+    "out": 2607,
+    "reason": 918
+   },
+   {
+    "t": 251,
+    "ctx": 130672,
+    "out": 156,
+    "reason": 62
+   },
+   {
+    "t": 255,
+    "ctx": 131630,
+    "out": 168,
+    "reason": 79
+   },
+   {
+    "t": 258,
+    "ctx": 133818,
+    "out": 1058,
+    "reason": 182
+   },
+   {
+    "t": 266,
+    "ctx": 136190,
+    "out": 2327,
+    "reason": 295
+   },
+   {
+    "t": 281,
+    "ctx": 137639,
+    "out": 1404,
+    "reason": 1316
+   },
+   {
+    "t": 291,
+    "ctx": 143486,
+    "out": 4992,
+    "reason": 56
+   },
+   {
+    "t": 319,
+    "ctx": 143717,
+    "out": 187,
+    "reason": 105
+   },
+   {
+    "t": 322,
+    "ctx": 148244,
+    "out": 2339,
+    "reason": 231
+   },
+   {
+    "t": 336,
+    "ctx": 150460,
+    "out": 2120,
+    "reason": 122
+   },
+   {
+    "t": 348,
+    "ctx": 150857,
+    "out": 353,
+    "reason": 221
+   },
+   {
+    "t": 353,
+    "ctx": 152052,
+    "out": 556,
+    "reason": 292
+   },
+   {
+    "t": 362,
+    "ctx": 156486,
+    "out": 1513,
+    "reason": 636
+   },
+   {
+    "t": 373,
+    "ctx": 158144,
+    "out": 647,
+    "reason": 491
+   },
+   {
+    "t": 379,
+    "ctx": 160396,
+    "out": 1444,
+    "reason": 630
+   },
+   {
+    "t": 389,
+    "ctx": 163474,
+    "out": 2881,
+    "reason": 379
+   },
+   {
+    "t": 408,
+    "ctx": 164292,
+    "out": 259,
+    "reason": 134
+   },
+   {
+    "t": 412,
+    "ctx": 165296,
+    "out": 502,
+    "reason": 132
+   },
+   {
+    "t": 421,
+    "ctx": 166681,
+    "out": 781,
+    "reason": 402
+   },
+   {
+    "t": 427,
+    "ctx": 174392,
+    "out": 6854,
+    "reason": 636
+   },
+   {
+    "t": 466,
+    "ctx": 176363,
+    "out": 1901,
+    "reason": 163
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "inspect": 3,
+    "read": 11,
+    "other": 8,
+    "python": 9,
+    "curl": 1,
+    "edit": 7
+   },
+   "1": {
+    "other": 1,
+    "edit": 6,
+    "python": 8,
+    "write": 3,
+    "render": 1
+   }
+  },
+  "cache_share": 0.9652,
+  "reason_share_of_out": 0.3736,
+  "out_per_turn": 1758,
+  "tokens_per_min": 29188
+ },
+ {
+  "id": "analyst-sber-revision",
+  "agent": "analyst",
+  "model": "kimi-coding/k3.2-flash:high",
+  "task": "Финальная доработка отчёта reports/2026-12-27-sber-it-employment.html по проверенным замеч",
+  "usage": {
+   "input": 92986,
+   "output": 28477,
+   "cacheRead": 978967,
+   "cacheWrite": 0,
+   "cost": 0,
+   "contextTokens": 111066,
+   "turns": 14
+  },
+  "reasoning": 12813,
+  "wall_s": 169,
+  "turns": 14,
+  "n_msgs": 40,
+  "n_toolcalls": 25,
+  "tools": {
+   "bash": 21,
+   "read": 3,
+   "edit": 1
+  },
+  "skills": {},
+  "bash_categories": {
+   "inspect": 9,
+   "read": 3,
+   "other": 3,
+   "python": 9,
+   "edit": 1
+  },
+  "hosts_top": {
+   "www.youtube.com": 1
+  },
+  "http_fail_signals": {
+   "429": 10,
+   "timeout/000": 1,
+   "403": 6,
+   "401": 1,
+   "5xx": 1
+  },
+  "n_tool_errors": 0,
+  "errors_sample": [],
+  "tool_dur_avg_ms": {
+   "bash": 187,
+   "read": 13,
+   "edit": 60
+  },
+  "ctx_series": [
+   {
+    "t": 1,
+    "ctx": 17425,
+    "out": 162,
+    "reason": 9
+   },
+   {
+    "t": 4,
+    "ctx": 24633,
+    "out": 261,
+    "reason": 34
+   },
+   {
+    "t": 8,
+    "ctx": 45993,
+    "out": 466,
+    "reason": 182
+   },
+   {
+    "t": 12,
+    "ctx": 59365,
+    "out": 727,
+    "reason": 115
+   },
+   {
+    "t": 19,
+    "ctx": 63794,
+    "out": 401,
+    "reason": 98
+   },
+   {
+    "t": 23,
+    "ctx": 77216,
+    "out": 647,
+    "reason": 312
+   },
+   {
+    "t": 29,
+    "ctx": 78956,
+    "out": 970,
+    "reason": 611
+   },
+   {
+    "t": 38,
+    "ctx": 89524,
+    "out": 4206,
+    "reason": 4010
+   },
+   {
+    "t": 62,
+    "ctx": 103187,
+    "out": 13458,
+    "reason": 6568
+   },
+   {
+    "t": 129,
+    "ctx": 103607,
+    "out": 371,
+    "reason": 151
+   },
+   {
+    "t": 133,
+    "ctx": 108038,
+    "out": 4262,
+    "reason": 454
+   },
+   {
+    "t": 156,
+    "ctx": 108309,
+    "out": 211,
+    "reason": 73
+   },
+   {
+    "t": 163,
+    "ctx": 109317,
+    "out": 639,
+    "reason": 148
+   },
+   {
+    "t": 169,
+    "ctx": 111066,
+    "out": 1696,
+    "reason": 48
+   }
+  ],
+  "activity_bins_5min": {
+   "0": {
+    "inspect": 9,
+    "read": 3,
+    "other": 3,
+    "python": 9,
+    "edit": 1
+   }
+  },
+  "cache_share": 0.9133,
+  "reason_share_of_out": 0.4499,
+  "out_per_turn": 2034,
+  "tokens_per_min": 43241
+ }
+]

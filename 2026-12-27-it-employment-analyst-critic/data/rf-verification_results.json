@@ -1,0 +1,1627 @@
+{
+  "meta": {
+    "checked_at": "2026-12-27",
+    "time_source": "MOEX ISS SYSTIME 2026-12-27 (fetched_at 2026-12-27 05:05:15 UTC)",
+    "total_checks": 34,
+    "by_status": {
+      "VERIFIED": 28,
+      "VERIFIED_WITH_CLARIFICATION": 4,
+      "VERIFIED_BASE_CORRECTED": 1,
+      "DATA_GAP_VERIFIED": 1
+    },
+    "numeric_checks_with_source_values_match": 32,
+    "non_numeric_checks": [
+      "V31",
+      "V33"
+    ],
+    "total_base_discrepancies_or_caveats": 7
+  },
+  "results": [
+    {
+      "id": "V01",
+      "topic": "Специалисты ИКТ — 12 групп ОКЗ (табл. 9.1) 2020–2024, тыс. чел.",
+      "source_values_match": true,
+      "base_value": "1991,6 / 2205,9",
+      "verified_value": {
+        "2020": 1764.6,
+        "2021": 1756.4,
+        "2022": 1931.7,
+        "2023": 1991.6,
+        "2024": 2205.9,
+        "pct_of_all_employed_2024": 3.0
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "SHA256 PDF + pdftotext PDF стр. 141 (печ. 140), табл. 9.1",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "SHA256=318b5dcf61e6fdd1565fc50a6e89bdf5006935a090e70df88f064547f86964f5; URL 1192538578.pdf оказался HTTP 404 и не используется. 12 групп ОКЗ: 133, 251, 252, 2152, 2153, 2166, 2356, 2434, 351, 352, 3114, 742 (методичка PDF стр. 294–295).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V01b",
+      "topic": "Структура 12 групп ИКТ-специалистов 2024 по квалификации (табл. 9.1)",
+      "source_values_match": true,
+      "base_value": "не выделялась отдельно",
+      "verified_value": {
+        "руководители_k": 40.6,
+        "высший_уровень_k": 1692.5,
+        "средний_уровень_k": 272.5,
+        "рабочие_k": 200.3,
+        "sum_k": 2205.9
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext табл. 9.1 и пересчёт суммы",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V02",
+      "topic": "ИТ-специалисты — подгруппа 7 групп ОКЗ (рис. 9.7) 2019–2024, тыс. чел.",
+      "source_values_match": true,
+      "base_value": "1638,2 (2024)",
+      "verified_value": {
+        "2019": 1190.4,
+        "2020": 1299.0,
+        "2021": 1322.8,
+        "2022": 1387.2,
+        "2023": 1467.7,
+        "2024": 1638.2
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 148 (печ. 147), рис. 9.7 + методичка PDF стр. 295",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "Точный состав 7 групп (не 212/216/235, как сокращённо путали): 133 (руководители ИКТ), 251 (разработчики и аналитики ПО), 252 (специалисты по БД и сетям), 2166 (графические и мультимедийные дизайнеры), 2356 (преподаватели компьютерной грамотности), 2434 (специалисты по сбыту ИКТ), 351 (техники ИКТ и поддержки пользователей). Расчётная доля 2024 от всех занятых LFS 74 190 тыс. = 2.21%.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V03",
+      "topic": "Разработчики и аналитики ПО (код 251) и специалисты по БД и сетям (код 252), 2019–2023, тыс. чел.",
+      "source_values_match": true,
+      "base_value": "862,6 тыс. разработчиков (2023)",
+      "verified_value": {
+        "251_2019_2023": [
+          674.5,
+          761.5,
+          800.7,
+          761.1,
+          862.6
+        ],
+        "252_2019_2023": [
+          311.8,
+          332.4,
+          330.2,
+          410.2,
+          378.8
+        ],
+        "dev_2024_est_from_rounded_share_k": 951.8,
+        "dba_2024_est_from_rounded_share_k": 406.3
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1026726402.pdf",
+      "publication_date": "2025",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 131 ИЦЭ-2025 (печ. 130), табл. 9.1 (заголовок лет 2019–2023 сверен) + пересчёт 2024",
+      "local_files": [
+        "data/research-it-rf/raw/ice2025.pdf",
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "Значения 2024 (951,8 тыс. разработчиков; 406,3 тыс. БД/сети) — расчёт по округлённым долям рис. 9.8 (58,1% и 24,8%), а не отдельно опубликованные ячейки. Допуск округления доли ±0,05 п.п. даёт 0,0005 × 1 638,2 = ±0,82 тыс. чел. на одну позицию (и ±0,82 тыс. суммарно на долю группы).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V04",
+      "topic": "Структура ИТ-подгруппы 2024 (рис. 9.8, 5 отображаемых категорий на 7 кодов)",
+      "source_values_match": true,
+      "base_value": "2,5 / 58,1 / 24,8 / 6,7 / 7,9%",
+      "verified_value": {
+        "shares_pct_2024": {
+          "133 руководители ИКТ": 2.5,
+          "251 разработчики и аналитики ПО": 58.1,
+          "252 базы данных и сети": 24.8,
+          "2166+2356+2434 другие высококвалифицированные ИКТ": 6.7,
+          "351 техники эксплуатации ИКТ и поддержки": 7.9
+        },
+        "sum_pct": 100.0,
+        "k_2024_est": {
+          "133 руководители ИКТ": 41.0,
+          "251 разработчики и аналитики ПО": 951.8,
+          "252 базы данных и сети": 406.3,
+          "2166+2356+2434 другие высококвалифицированные ИКТ": 109.8,
+          "351 техники эксплуатации ИКТ и поддержки": 129.4
+        },
+        "check_2023_dev_pct_calc": 58.77,
+        "check_2023_dba_pct_calc": 25.81
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 149 (печ. 148), рис. 9.8 + кросс-чек столбца 2023 по точным ячейкам ИЦЭ-2025",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf",
+        "data/research-it-rf/raw/ice2025.pdf"
+      ],
+      "note": "Категория «6,7% других специалистов высшего уровня» объединяет три кода: 2166 (дизайнеры), 2356 (преподаватели компьютерной грамотности), 2434 (специалисты по сбыту ИКТ) — отдельные доли этих трёх в 2024 на рисунке не даны, раздувать не будем. Кросс-чек 2023: 862,6/1467,7=58,77%≈58,8% и 378,8/1467,7=25,81%≈25,8% — полное совпадение с рисунком.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V05",
+      "topic": "Проникновение 12 групп ИКТ-специалистов и прочих интенсивно использующих ИКТ по отраслям 2024 (рис./табл. 9.2)",
+      "source_values_match": true,
+      "base_value": "55,9% J; 82,2% ИТ-отрасль",
+      "verified_value": {
+        "Информация и связь": {
+          "ict_12_pct": 55.9,
+          "other_intensive_pct": 7.2,
+          "sum_pct": 63.1
+        },
+        "Отрасль информационных технологий": {
+          "ict_12_pct": 82.2,
+          "other_intensive_pct": 5.2,
+          "sum_pct": 87.4
+        },
+        "Телекоммуникации": {
+          "ict_12_pct": 46.0,
+          "other_intensive_pct": 8.7,
+          "sum_pct": 54.7
+        },
+        "Финансовый сектор": {
+          "ict_12_pct": 6.7,
+          "other_intensive_pct": 35.2,
+          "sum_pct": 41.9
+        },
+        "Проф., научная и техн. деят.": {
+          "ict_12_pct": 5.3,
+          "other_intensive_pct": 32.8,
+          "sum_pct": 38.1
+        },
+        "Госуправление": {
+          "ict_12_pct": 1.8,
+          "other_intensive_pct": 21.0,
+          "sum_pct": 22.8
+        },
+        "Обеспечение энергией": {
+          "ict_12_pct": 2.6,
+          "other_intensive_pct": 13.0,
+          "sum_pct": 15.6
+        },
+        "Административная деят.": {
+          "ict_12_pct": 1.8,
+          "other_intensive_pct": 12.5,
+          "sum_pct": 14.3
+        },
+        "Оптовая и розничная торговля": {
+          "ict_12_pct": 1.1,
+          "other_intensive_pct": 9.8,
+          "sum_pct": 10.9
+        },
+        "Обрабатывающая промышленность": {
+          "ict_12_pct": 3.1,
+          "other_intensive_pct": 6.9,
+          "sum_pct": 10.0
+        },
+        "Образование": {
+          "ict_12_pct": 0.6,
+          "other_intensive_pct": 8.5,
+          "sum_pct": 9.1
+        },
+        "Транспортировка и хранение": {
+          "ict_12_pct": 1.5,
+          "other_intensive_pct": 5.3,
+          "sum_pct": 6.8
+        }
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 142 (печ. 141), рис. 9.2: пары значений по каждой строке",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "55,9% — все 12 групп ИКТ-специалистов в разделе J; 82,2% — подстрока «Отрасль информационных технологий» внутри J. Прочие интенсивно использующие ИКТ (7,2% в J) — категория из 5,98 млн занятых по всей экономике (9,7% всех занятых по табл. 9.1): менеджеры, инженеры, финансисты и др., которые работают с ИКТ, но не входят в 12 профессиональных групп специалистов ИКТ.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V06",
+      "topic": "LFS (табл. 2.28 «Рабочей силы… 2026»): занятые раздела J «Информация и связь» и экономики в целом, 2015–2025, тыс. чел.",
+      "source_values_match": true,
+      "base_value": {
+        "Информация и связь": 1530,
+        "Финансы и страхование": 1618,
+        "Профессиональная+административная (вместе)": 4776,
+        "Госуправление": 5066,
+        "Обрабатывающие производства": 10500,
+        "Торговля": 11003,
+        "Транспортировка и хранение": 6517,
+        "Образование": 7256,
+        "Здравоохранение": 6027,
+        "Строительство": 5016,
+        "Энергетика": 1783,
+        "Добыча ПИ": 1732,
+        "Недвижимость": 1238,
+        "Культура и спорт": 1556,
+        "Гостиницы и общепит": 2074,
+        "Водоснабжение": 514,
+        "Сельское хозяйство": 3723,
+        "Прочие услуги": 2244
+      },
+      "verified_value": {
+        "years": [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "info_comm_J": [
+          1291.0,
+          1328.0,
+          1296.0,
+          1270.0,
+          1295.0,
+          1371.0,
+          1317.0,
+          1328.0,
+          1430.0,
+          1530.0,
+          1588.0
+        ],
+        "all_economy": [
+          72495.0,
+          72684.0,
+          72678.0,
+          72957.0,
+          72392.0,
+          71116.0,
+          72298.0,
+          72644.0,
+          73636.0,
+          74190.0,
+          74446.0
+        ],
+        "mn_combined": [
+          3709.0,
+          3653.0,
+          3942.0,
+          4084.0,
+          4170.0,
+          4292.0,
+          4380.0,
+          4473.0,
+          4741.0,
+          4776.0,
+          4920.0
+        ],
+        "J_share_2024_pct_calc": 2.06,
+        "J_share_2025_pct_calc": 2.13
+      },
+      "status": "VERIFIED",
+      "source_url": "https://rosstat.gov.ru/storage/mediabank/Raboch_sila_2026.rar",
+      "publication_date": "2026 (переиздание, скачано 27.12.2026)",
+      "verification_date": "2026-12-27",
+      "method": "Скачан официальный RAR с rosstat.gov.ru, распакован; R-2.docx (SHA256 R-2 идентичен ранее проверенному 6bcc987c…); python-docx табл. 2.28",
+      "local_files": [
+        "data/research-it-rf/raw/rabsila_fresh/R-2.docx"
+      ],
+      "note": "Сноска сборника: до 2017 г. учитывается население 15–72 лет, с 2017 г. — 15 лет и старше. Ряд 2015–2025 сопоставим по разделу J ОКВЭД2; механически не соединять с прежним ОКВЭД «Транспорт и связь» (до 2014 г. включительно в старых сборниках — другой агрегированный раздел). Для 2014 г. единый ИТ-периметр отдельной строкой J не публикуется; за 2014 г. есть все занятые 71 539 тыс. (сборник 2015 г.).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V07",
+      "topic": "Пол и дистанционная занятость в J-2025 (табл. 2.29, 2.30, 2.47 LFS)",
+      "source_values_match": true,
+      "base_value": {
+        "women_k": 493,
+        "remote_2023_2025_k": [
+          168,
+          227,
+          198
+        ]
+      },
+      "verified_value": {
+        "women_k": 493.0,
+        "men_k": 1095.0,
+        "women_pct": 31.1,
+        "J_share_economy_pct_official_2_29": [
+          1.8,
+          2.1,
+          2.1
+        ],
+        "remote_J_k_2023_2024_2025": [
+          168.0,
+          227.0,
+          198.0
+        ],
+        "remote_J_share_2025_pct_calc": 12.47,
+        "remote_all_economy_k_2023_2025": [
+          1130.0,
+          1238.0,
+          968.0
+        ]
+      },
+      "status": "VERIFIED",
+      "source_url": "https://rosstat.gov.ru/storage/mediabank/Raboch_sila_2026.rar",
+      "publication_date": "2026",
+      "verification_date": "2026-12-27",
+      "method": "python-docx табл. 2.29, 2.30, 2.47 из свежего R-2.docx",
+      "local_files": [
+        "data/research-it-rf/raw/rabsila_fresh/R-2.docx"
+      ],
+      "note": "В LFS доля дистанционно работающих среди занятых раздела J снизилась с 14,8% (227/1530) в 2024 до 12,5% (198/1588) в 2025; в экономике с 1 238 до 968 тыс. Это не противоречит росту доли удалённых вакансий на hh (36% в 2025): разные периметры (все занятые J vs объявления на hh).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V08",
+      "topic": "Авторская модель распределения 12 групп ОКЗ по 18 сегментам (2024), тыс. чел.",
+      "source_values_match": true,
+      "base_value": 2080.6,
+      "verified_value": {
+        "by_code_k": {
+          "J": 855.3,
+          "M_est": 153.8,
+          "N_est": 33.7,
+          "C": 325.5,
+          "G": 121.0,
+          "K": 108.4,
+          "H": 97.8,
+          "O": 91.2,
+          "P": 43.5,
+          "B": 34.6,
+          "R": 24.9,
+          "I": 12.4,
+          "D": 46.4,
+          "E": 4.1,
+          "F": 50.2,
+          "L": 12.4,
+          "Q": 54.2,
+          "A": 11.2
+        },
+        "sum_18_k_recalc": 2080.6,
+        "coverage_official_total_pct": 94.3,
+        "J_share_of_official_pct": 38.8,
+        "outside_J_share_of_official_pct": 61.2,
+        "outside_J_share_of_18_covered_pct": 58.9,
+        "unallocated_residual_k_vs_official": 125.3
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "Пересчёт 18 сегментов = LFS табл. 2.28 (2024) × ставка серии «Специалисты по ИКТ» табл. 9.2; M и N разделены по пропорции среднесписочной численности организаций 2 170,9 : 1 401,7 (табл. 3.9)",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf",
+        "data/research-it-rf/raw/rabsila_fresh/R-2.docx"
+      ],
+      "note": "Модель (не официальный пирог ВШЭ). Три разных знаменателя не путать: (1) доля от официального итога 2 205,9 тыс. (вне J = 61,2%, нераспределённый остаток 5,7%); (2) доля вне J среди покрытых 18 сегментов (58.9%); (3) доля J внутри раздела J = 55,9%. Остаток 125,3 тыс. — строки видов деятельности S/T и эффекты округления целых тыс. в LFS и десятых долей процента в табл. 9.2.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V09",
+      "topic": "Среднесписочная численность работников организаций раздела J, табл. 3.9 «Труд и занятость в России. 2025»",
+      "source_values_match": true,
+      "base_value": "1 479,5 тыс. (2024)",
+      "verified_value": {
+        "2010": 1027.7,
+        "2020": 1169.0,
+        "2021": 1210.8,
+        "2022": 1285.2,
+        "2023": 1320.9,
+        "2024": 1479.5,
+        "redownload_http": "200 (локальный файл повторной загрузки от 27.12.2026)",
+        "sha256_match_prior": true,
+        "sha256": "bbd300835e42d208d8aa2de8c5771c39cdf4103f504a06c3806e9cfca45929f9"
+      },
+      "status": "VERIFIED",
+      "source_url": "https://rosstat.gov.ru/storage/mediabank/Trud_2025.pdf (официальный 404 на 27.12.2026); Wayback https://web.archive.org/web/20260923124619/https://rosstat.gov.ru/storage/mediabank/Trud_2025.pdf",
+      "publication_date": "2025 (сборник); снапшот 23.09.2026",
+      "verification_date": "2026-12-27",
+      "method": "Повторная загрузка из Wayback 27.12.2026 + pdftotext табл. 3.9 + сравнение SHA256",
+      "local_files": [
+        "data/research-it-rf/raw/trud2025_redownload_verify_27dec.pdf"
+      ],
+      "note": "Это среднесписочная численность работников ОРГАНИЗАЦИЙ (не все занятые LFS): в 2024 г. 1 479,5 тыс. здесь vs 1 530 тыс. в LFS табл. 2.28 — отдельный ряд от LFS и от расчётов нацсчетов (другие периметры не смешиваем).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V10",
+      "topic": "Среднесписочная численность сектора ИКТ и сегмента «ИТ-отрасль и прочие ИТ-услуги», II кв. 2026",
+      "source_values_match": true,
+      "base_value": {
+        "sector_k": 1743.5,
+        "it_k": 1183.3
+      },
+      "verified_value": {
+        "sector_k": 1743.5,
+        "sector_yoy_pct": 4.0,
+        "sector_qoq_pct": 0.1,
+        "sector_share_economy_pct": 3.96,
+        "it_plus_other_IT_services_k": 1183.3,
+        "combined_yoy_pct": 4.9,
+        "combined_yoy_delta_k": 54.8,
+        "combined_qoq_pct": -0.3,
+        "combined_qoq_delta_k": -4.1,
+        "telecom_k": 299.3,
+        "equip_k": 204.1,
+        "wholesale_k": 56.8,
+        "sum_segments_k": 1743.5,
+        "sector_chart_quarters_k": [
+          1636,
+          1676,
+          1690,
+          1707,
+          1741,
+          1743.5
+        ]
+      },
+      "status": "VERIFIED_WITH_CLARIFICATION",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1228629155.pdf",
+      "publication_date": "2026-12-02 (дата страницы post-meta__date: 2 дек 2026; отчётный период — I полугодие / II кв. 2026)",
+      "verification_date": "2026-12-27",
+      "method": "Повторное скачивание PDF со страницы новости, сверка SHA256 (89d93882…), pdftotext стр. 5, 16–18",
+      "local_files": [
+        "data/research-it-rf/raw/hse_ict_1h2026.pdf",
+        "data/research-it-rf/raw/hse_iss_1223155625.html"
+      ],
+      "note": "СВЕЖИЙ ДЕКАБРЬСКИЙ ИСТОЧНИК: дайджест опубликован 02.12.2026, но статистический период — II кв. 2026 (не III кв.). УТОЧНЕНИЕ ПОДПИСИ: 1 183,3 тыс. — объединённый сегмент «ИТ-отрасль И ПРОЧИЕ ИТ-услуги» (сноска * подписи на рис. 16); его снижение −0,3% (−4,1 тыс.) к I кв. 2026 — первое квартальное снижение с III кв. 2022 г. По HSE: в мае 2026 −0,2% м/м, в июне −0,3% м/м.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V11",
+      "topic": "Начисленная заработная плата и продажи в секторе ИКТ (II кв. / I пол. 2026)",
+      "source_values_match": true,
+      "base_value": {
+        "it_salary_q2_k": 211.9,
+        "it_sales_yoy_pct": 33.1
+      },
+      "verified_value": {
+        "wage_sector_q2_k": 190.6,
+        "wage_sector_yoy_pct": 6.4,
+        "wage_sector_qoq_pct": -7.3,
+        "wage_IT_combined_q2_k": 211.9,
+        "wage_IT_combined_yoy_pct": 5.3,
+        "wage_IT_combined_qoq_pct": -9.7,
+        "wage_IT_combined_q1_from_pct_change_k": 234.7,
+        "wage_sector_to_economy_q2_ratio": 1.71,
+        "june_ratio": 1.64,
+        "sales_sector_H1_bn": 4891.0,
+        "sales_sector_yoy_pct": 21.5,
+        "sales_IT_industry_H1_bn": 2660.5,
+        "sales_IT_industry_yoy_pct": 33.1
+      },
+      "status": "VERIFIED_BASE_CORRECTED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1228629155.pdf",
+      "publication_date": "2026-12-02",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext стр. 5, 16 и раздел заработной платы PDF (стр. 25–32)",
+      "local_files": [
+        "data/research-it-rf/raw/hse_ict_1h2026.pdf"
+      ],
+      "note": "Локальное расхождение в тексте базы ed2: в разделе 9.4 встретилась фраза «выручка сегмента ИТ-услуг выросла на +33,1%», тогда как в других местах базы верно указано «ИТ-отрасль +33,1% (2,66 трлн ₽)». По таблице стр. 5 бюллетеня (+33,1% и 2 660,5 млрд ₽ — только ИТ-отрасль; прочие ИТ-услуги отдельно 224,5 млрд ₽ и +19,7%; их сумма 2 885,0 млрд ₽ — расчётная сумма двух строк, отдельного темпа для неё в бюллетене нет. Сумма реализации всех 5 сегментов 2660,5+224,5+1425,3+558,7+22,0 = 4 891,0 млрд ₽ точно сходится с итогом сектора). Все продажи — номинальные, в действующих ценах. Численность 1 183,3 тыс. — по сноске * объединённый сегмент ИТ-отрасли и прочих ИТ-услуг. Зарплаты 190,6 / 211,9 тыс. ₽ — среднемесячная начисленная в организациях (не hh, не ХК); снижение к I кв. объяснено в бюллетене выплатами годовых премий в I кв. и сезонностью.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V12",
+      "topic": "Вакансии сектора ИКТ и доля вакантных рабочих мест, II кв. 2026",
+      "source_values_match": true,
+      "base_value": {
+        "vac_k": 76.3,
+        "vac_rate_sector": 5.9,
+        "vac_rate_other": 7.3
+      },
+      "verified_value": {
+        "vac_sector_k": 76.3,
+        "vac_sector_yoy_pct": -0.7,
+        "vac_sector_qoq_pct": 5.8,
+        "vac_q1_2026_k": 72.1,
+        "vac_IT_combined_k": 50.6,
+        "vac_IT_yoy_pct": -0.7,
+        "vac_IT_qoq_pct": 7.0,
+        "vac_IT_share_sector_pct_calc": 66.3,
+        "vac_telecom_k": 12.5,
+        "vac_equip_k": 11.5,
+        "vac_wholesale_k": 1.7,
+        "vac_segments_sum_k": 76.3,
+        "vac_rate_sector_pct": 5.9,
+        "vac_rate_sector_yoy_pp": -0.2,
+        "vac_rate_economy_pct": 7.3,
+        "sector_share_all_vacancies_economy_pct": 2.89
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1228629155.pdf",
+      "publication_date": "2026-12-02",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 22–23 (печ. 21–22) + проверка суммы вакансий 4 сегментов (50,6+12,5+11,5+1,7=76,3)",
+      "local_files": [
+        "data/research-it-rf/raw/hse_ict_1h2026.pdf"
+      ],
+      "note": "Подтверждено без расхождения: 5,9% — доля вакантных мест в секторе ИКТ, 7,3% — в экономике в целом (база ed2 эти два значения уже указала верно). Перепроверка добавила изменения за год: в ИКТ −0,2 п.п. за год при +0,3 п.п. к I кв. 2026; экономика +0,3 п.п. к I кв. В сегменте ИТ+прочие ИТ-услуги доля вакантных 6,3%.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V13",
+      "topic": "Численность кадров ИТ-отрасли по оценкам Минцифры (2022–2025 и I кв. 2026) и зарплата по данным ведомства/Росстата",
+      "source_values_match": true,
+      "base_value": "761 (2022), 857 (2023), 990 (2024), ~1150 (2025), ~1200 (I кв. 2026)",
+      "verified_value": {
+        "k_2022": 761,
+        "k_2023": 857,
+        "k_2024_end": 990,
+        "k_2025_approx": 1150,
+        "delta_2025_k": 153,
+        "reported_yoy_2025_pct": 15.4,
+        "reconciled_990_plus_153_k": 1143,
+        "k_q1_2026_approx": 1200,
+        "delta_q1_2026_yoy_k": 102,
+        "salary_q1_2026_k_rub_approx": 235,
+        "salary_q1_2026_yoy_pct": 17.7,
+        "salary_2024_k_rub": 176,
+        "salary_q3_2025_k_rub": 196.5,
+        "rosstat_avg_2024_k_rub": 87.9,
+        "shortage_2023_estimate_k": [
+          500,
+          700
+        ],
+        "shortage_gref_k": 1000
+      },
+      "status": "VERIFIED",
+      "source_url": "https://habr.com/ru/articles/981536/",
+      "publication_date": "2025-12-29 (981536) и 2026-07-15 (1059380) — datePublished из HTML",
+      "verification_date": "2026-12-27",
+      "method": "Поиск точных цитат в тексте HTML Habr 981536 и Habr 1059380 (https://habr.com/ru/articles/1059380/, дайджест ИСИЭЗ «Сектор ИКТ I кв. 2026») + арифметическая сверка округлений",
+      "local_files": [
+        "data/research-it-rf/raw/habr_981536.html.txt",
+        "data/research-it-rf/raw/habr_981536.html",
+        "data/research-it-rf/raw/habr_1059380.html.txt",
+        "data/research-it-rf/raw/habr_1059380.html"
+      ],
+      "note": "Периметр Минцифры («работники сферы ИТ» широко) отличается от П-4 сегмента 1 183,3 тыс. и от LFS J 1 588 тыс. Округление 2025: 990+153=1 143 тыс. (≈15,4%). Точка I кв. 2026 проверена дословно по Habr 1059380 (15.07.2026): «увеличилось за год на 102 тыс. и приблизилось к 1,2 млн человек» (это прирост ЗА ГОД, а не к началу года), зарплата почти 235 тыс. ₽ (+17,7% г/г). Карточка источника I кв. 2026 — S39 (ранее ошибочно приписывалась блогу hh 1010834 / S22).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V14",
+      "topic": "hh.индекс: средний 2024, IT сент. 2024 и ряд junior специализации «Программист, разработчик»",
+      "source_values_match": true,
+      "base_value": {
+        "junior_aug2023_sep2024_dec2024": [
+          15.5,
+          8.4,
+          11.5
+        ],
+        "avg2024": 7.7
+      },
+      "verified_value": {
+        "it_index_2021": 4.4,
+        "it_index_2022_2024_range": [
+          7.3,
+          7.7
+        ],
+        "it_avg_2024": 7.7,
+        "market_avg_2024": 3.6,
+        "junior_aug2023": 15.5,
+        "junior_sep2024": 8.4,
+        "junior_dec2024": 11.5,
+        "junior_intermediate_pdf_series_aug2023_jan_mar_jun_sep2024": [
+          15.5,
+          10.8,
+          9.5,
+          9.6,
+          8.4
+        ],
+        "junior_age_18_24_share_2021_2025_pct": [
+          15,
+          24
+        ],
+        "junior_age_25_34_share_2021_2025_pct": [
+          50,
+          37
+        ],
+        "hh_index_scale_2026": {
+          "<=1.9": "острый дефицит",
+          "2.0–3.9": "дефицит",
+          "4.0–7.9": "умеренная/здоровая конкуренция",
+          "8.0–11.9": "высокая конкуренция"
+        }
+      },
+      "status": "VERIFIED",
+      "source_url": "https://habr.com/ru/companies/hh/articles/895994/ (PDF hh 3 кв. 2024 — ноябрь 2024, newsletter.radensa.ru)",
+      "publication_date": "2025-03-31 (Habr 895994); ноябрь 2024 (PDF hh)",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext стр. 6–7 PDF hh + поиск цитат в тексте статьи hh 895994; точный месяц 15,5 = август 2023 подтверждён текстом 895994 («С августа 2023 года по сентябрь 2024… с 15,5 до 8,4»)",
+      "local_files": [
+        "data/research-it-rf/raw/hh_it_3q2024_prior.pdf",
+        "data/research-it-rf/raw/habr_895994.html.txt"
+      ],
+      "note": "Подтверждено без ошибки базы (уточнён источник каждой точки и точное название специализации PDF «Программист, разработчик»). В PDF hh график junior показывает 15,5 (авг 2023), 10,8 (янв 2024), 9,5 (мар 2024), 9,6 (июн 2024), 8,4 (сен 2024); значение 11,5 (дек 2024) — из текста hh 895994, в PDF нет (не смешивать как одну таблицу PDF). Возрастные доли 15%→24% и ~50%→37% — из Habr 1010834 (16.03.2026), проверены отдельно в V15.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V15",
+      "topic": "hh.индекс ИТ в 2026: 14,2 (март, статья от 16.03.2026) и 26,4 (август, статья от 19.09.2026); разделение периметров резюме/вакансий",
+      "source_values_match": true,
+      "base_value": {
+        "mar2026_it_index": 14.2,
+        "aug2026_it_index": 26.4,
+        "it_resumes_yoy_pct": 12.6,
+        "it_vacancies_change_pct": -29.31,
+        "aug_it_vac_pct": -13,
+        "aug_it_res_pct": 22
+      },
+      "verified_value": {
+        "mar2026_it_index": 14.2,
+        "it_active_seekers_change_yoy_pct_text": 12.6,
+        "market_avg_resumes_change_pct_text": 11.83,
+        "market_avg_vacancies_change_pct_text": -29.31,
+        "aug2026_it_index": 26.4,
+        "aug2026_all_market_vacancies_yoy_pct": -13,
+        "aug2026_all_market_resumes_yoy_pct": 22,
+        "aug2026_all_market_index": 8.7,
+        "sep_dec_2026_it_hh_index": null
+      },
+      "status": "VERIFIED_WITH_CLARIFICATION",
+      "source_url": "https://habr.com/ru/companies/hh/articles/1010834/ ; https://habr.com/ru/articles/1084164/",
+      "publication_date": "2026-03-16 и 2026-09-19 (datePublished HTML)",
+      "verification_date": "2026-12-27",
+      "method": "Сверка по datePublished сырых HTML и нормализованным абзацам: какие цифры про ИТ, а какие «в среднем по рынку»",
+      "local_files": [
+        "data/research-it-rf/raw/habr_1010834.html",
+        "data/research-it-rf/raw/habr_1084164.html"
+      ],
+      "note": "Уточнение атрибуции показателей (числа источников подтверждены, в базе ed2 общерыночная оговорка местами присутствовала, местами дана в соседнем предложении): для ИТ в статье от 16.03.2026 названы индекс 14,2 («теперь», не среднее 2025) и рост активных соискателей +12,6%; снижение вакансий −29,31% (и +11,83% резюме) в источнике даны «в среднем» по рынку в целом. Для августа 2026 в статье от 19.09.2026 по ИТ приведён только индекс 26,4; индекс 8,7, −13% вакансий и +22% резюме — по всему рынку труда. Публичных значений hh.индекса ИТ за сентябрь–декабрь 2026 не найдено на 27.12.2026.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V16",
+      "topic": "Зарплатный срез Хабр Карьеры I пол. 2026: медианы и темпы по ролям и городам",
+      "source_values_match": true,
+      "base_value": {
+        "median_k": 191,
+        "sample": 45226
+      },
+      "verified_value": {
+        "sample_salaries": 45226,
+        "median_all_k": 191,
+        "growth_vs_H2_2025_pct_primary_text": 4,
+        "moscow_k": 235,
+        "spb_k": 200,
+        "regions_k": 160,
+        "moscow_growth_pct": 2,
+        "regions_growth_pct": 1,
+        "regions_vs_moscow_gap_pct_calc": 31.9,
+        "role_medians_k_MSK_SPB_regions": {
+          "Разработчики": [
+            270,
+            247,
+            200
+          ],
+          "Менеджеры": [
+            260,
+            200,
+            152
+          ],
+          "Администраторы": [
+            229,
+            200,
+            150
+          ],
+          "Информационная безопасность": [
+            224,
+            151,
+            130
+          ],
+          "Аналитики": [
+            220,
+            180,
+            160
+          ]
+        },
+        "growth_rates_H1_2026_pct": {
+          "support": 10,
+          "marketing": 9,
+          "sales": 8,
+          "QA_testers": 5,
+          "analysts": 5,
+          "designers": 3,
+          "devs": 1,
+          "mgmt_and_admin": 0
+        },
+        "rosstat_avg_salary_H1_2026_k_cited_by_HK": 106.979
+      },
+      "status": "VERIFIED_WITH_CLARIFICATION",
+      "source_url": "https://habr.com/ru/specials/1060148/",
+      "publication_date": "2026-07-21 (datePublished из HTML спецпроекта)",
+      "verification_date": "2026-12-27",
+      "method": "Нормализация пробелов (включая nbsp) текста спецпроекта; проверка медиан ролей тройками городов",
+      "local_files": [
+        "data/research-it-rf/raw/habr_hk_1h2026.html"
+      ],
+      "note": "Две оговорки: (1) +4% в первичном тексте спецпроекта дано «чем во втором полугодии 2025-го» (полгода к полугоду), тогда как вторичная статья Habr 1122912 от 25.12.2026 пересказывает как «чем годом ранее» — в отчёте указываем первичную формулировку (+4% к II пол. 2025). (2) Строка «прогноз инфляции ЦБ 4,5–5,5%» внутри текста ХК — устаревший февральский прогноз, который ХК цитирует с лета; наш текущий ориентир инфляции — 7,87% факт на 21.12.2026 и прогноз ЦБ от 18.12.2026. Значение 400 000 ₽ в тексте спецпроекта — медиана компании-лидера рейтинга (Райффайзен Банк), а не медиана профессии архитектора ПО: по архитекторам ПО в тексте назван только рост +1% (их абсолютная медиана в тексте не напечатана, поэтому медиану архитекторов 400 тыс. мы не используем). Среза ХК за II пол. 2026 на 27.12.2026 не опубликовано — свежая статья 25.12.2026 (1122912) ссылается всё ещё на I пол. 2026.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V17",
+      "topic": "Зарплатный калькулятор ХК (декабрь 2026): ИИ-инженер, MLOps, системный аналитик; сроки входа",
+      "source_values_match": true,
+      "base_value": {
+        "AI_eng_k": 112,
+        "MLOps_k": 380,
+        "SA_k": 222
+      },
+      "verified_value": {
+        "AI_engineer_median_k": 112,
+        "AI_lead_up_to_k": 500,
+        "MLOps_median_k": 380,
+        "MLOps_lead_up_to_k": 600,
+        "SA_median_k": 222,
+        "SA_junior_middle_senior_lead_k": [
+          109,
+          197,
+          306,
+          380
+        ],
+        "SA_H1_2026_median_k": 200,
+        "SA_calc_vs_H1_pct_calc": 11.0,
+        "remote_share_AI_group_pct": 56,
+        "remote_share_MLOps_pct": 65,
+        "time_to_first_job_months": {
+          "AI_from_zero": [
+            9,
+            15
+          ],
+          "MLOps": [
+            12,
+            18
+          ],
+          "Python_dev_or_data_analyst_transition": [
+            4,
+            6
+          ]
+        }
+      },
+      "status": "VERIFIED",
+      "source_url": "https://habr.com/ru/articles/1117920/ ; https://habr.com/ru/articles/1116018/",
+      "publication_date": "2026-12-09 и 2026-12-04 (datePublished HTML)",
+      "verification_date": "2026-12-27",
+      "method": "Поиск точных фраз в тексте статей калькулятора и профессии SA; сверка datePublished",
+      "local_files": [
+        "data/research-it-rf/raw/habr_1117920.html",
+        "data/research-it-rf/raw/habr_1116018.html"
+      ],
+      "note": "Калькулятор ХК — самоотчёты пользователей (другая выборка, чем панель 45 226 зарплат спецпроекта); например, медиана ИИ-инженера 112 тыс. ниже общей медианы ИТ 191 тыс. — разные выборки, не складывать в одну шкалу без оговорки. Связка 222 тыс. vs 200 тыс. H1 (+11%) — расчёт отношения между калькулятором декабря и оценкой H1 в тексте статьи про SA, а не официальный годовой темп.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V18",
+      "topic": "Вакансии и конкурс начального уровня в ИИ (ХК в итогах года, 21.12.2026)",
+      "source_values_match": true,
+      "base_value": "13 кандидатов, 132 вакансии, 4 джуна",
+      "verified_value": {
+        "candidates_per_AI_vacancy_approx": 13,
+        "AI_vacancies_year_sample": 132,
+        "junior_AI_vacancies_in_sample": 4,
+        "responses_per_junior_AI_vacancy_approx": 305,
+        "time_from_zero_months_AI": [
+          9,
+          15
+        ],
+        "time_months_Python_data": [
+          4,
+          6
+        ]
+      },
+      "status": "VERIFIED_WITH_CLARIFICATION",
+      "source_url": "https://habr.com/ru/articles/1122408/",
+      "publication_date": "2026-12-21 (datePublished HTML)",
+      "verification_date": "2026-12-27",
+      "method": "Поиск точной фразы в тексте HTML Habr 1122408 (ранее база ошибочно приписывала эти числа статье 1117920/спецпроекту)",
+      "local_files": [
+        "data/research-it-rf/raw/habr_1122408.html"
+      ],
+      "note": "УТОЧНЕНИЕ ПРОВЕНАНСА (значения верны): выборка 132 / 4 / 13 / 305 откликов на junior-вакансию ИИ подтверждена в статье от 21.12.2026 (Habr 1122408) со ссылкой на ХК; в датасете ed2 эти поля лежат внутри блока с ключом `habr_career_1h2026`, поэтому в финальном датасете даём точную дату и URL статьи 21.12.2026. Выборка из 132 вакансий за год — точечная выборка конкретного исследования ХК, а не всего рынка ИИ-вакансий страны; «305 откликов» — отклики, а «13 кандидатов» — уникальные соискатели (разные единицы, не противоречат).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V19",
+      "topic": "Образование в сфере ИТ: студенты, приём и выпуск СПО и вузов (ИЦЭ-2026 табл. 8.2.1–8.2.6 и ИЦЭ-2025 за 2023 г.)",
+      "source_values_match": true,
+      "base_value": {
+        "base_spo_students_k": 436.7,
+        "base_spo_graduates_k": 78.5,
+        "base_univ_core_grad_2024_k": 50.9
+      },
+      "verified_value": {
+        "spo_students_mid_k_2024_25": 401.0,
+        "spo_students_workers_k_2024_25": 35.7,
+        "spo_students_total_k": 436.7,
+        "spo_admission_mid_k_2024": 124.3,
+        "spo_admission_workers_k_2024": 16.2,
+        "spo_admission_total_official_k": 140.5,
+        "spo_grad_mid_k_2024": 67.2,
+        "spo_grad_workers_k_2024": 11.3,
+        "spo_grad_total_official_k": 78.5,
+        "spo_grad_rows_sum_k_vs_official": 78.6,
+        "univ_IVТ_IB_grad_2023_k": 43.3,
+        "univ_IVТ_IB_grad_2024_k": 50.9,
+        "univ_IVТ_IB_growth_pct_calc": 17.55,
+        "IVT_grad_2023_2024_k": [
+          37.3,
+          43.9
+        ],
+        "IB_grad_2023_2024_k": [
+          6.0,
+          7.0
+        ],
+        "IVT_admission_2023_2024_k": [
+          91.7,
+          92.1
+        ],
+        "wide_20_UGS_grad_2023_2024_k": [
+          129.2,
+          140.0
+        ],
+        "wide_20_UGS_adm_2023_2024_k": [
+          261.6,
+          265.0
+        ],
+        "wide_nonIT_energy_mech_grad_2024_k": [
+          21.5,
+          20.0
+        ]
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf ; https://issek.hse.ru/mirror/pubs/share/1026726402.pdf",
+      "publication_date": "2026-01-27 и 2025 (ИЦЭ-2025)",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 127, 128, 131, 133 ИЦЭ-2026 + точные строки таблиц 2023 г. в ИЦЭ-2025; проверка официальных итогов против суммы строк",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf",
+        "data/research-it-rf/raw/ice2025.pdf"
+      ],
+      "note": "Подтверждены ОБА показателя СПО базы ed2 — они измеряют разное: контингент студентов на начало 2024/25 = 35,7 + 401,0 = 436,7 тыс. (табл. 8.2.1), а годовой выпуск 2024 = 11,3 рабочих + 67,2 среднего звена = 78,5 тыс. (официальный итог табл. 8.2.3, PDF стр. 128; сумма 5 округлённых строк даёт 11,4+67,2=78,6 тыс. — разница 0,1 тыс. от округления). Приём СПО 2024 = 16,2 + 124,3 = 140,5 тыс. В вузах: узкое ядро ИВТ+ИБ = 50,9 тыс. выпуска (43,9+7,0), широкий перечень 20 УГС = 140,0 тыс. (включая энергетику 21,5 и машиностроение 20,0 тыс.). Статус VERIFIED — исправлена ранняя рабочая пометка самого аудита, где контингент студентов ошибочно сравнивался с годовым выпуском.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V20",
+      "topic": "Профиль «Искусственный интеллект» в вузах, табл. 8.3.1 ИЦЭ-2026 (2024/25 уч. год и 2024)",
+      "source_values_match": true,
+      "base_value": {
+        "source": "ИЦЭ-2026, табл. 8.3.1 (печ. стр. 136, PDF-лист 137) — сплошное специализированное обследование вузов по обучению технологиям ИИ, проведённое ИСИЭЗ НИУ ВШЭ в 2024 г.",
+        "students_k": {
+          "total": 53.4,
+          "share_pct": 1.2,
+          "bachelor": 36.3,
+          "specialist": 0.3,
+          "master": 16.8,
+          "master_share_of_all_masters_pct": 2.9
+        },
+        "admission_k": {
+          "total": 24.0,
+          "share_pct": 1.8,
+          "bachelor": 14.6,
+          "specialist": 0.2,
+          "master": 9.2,
+          "master_share_of_master_admission_pct": 3.6
+        },
+        "graduates_k": {
+          "total": 7.0,
+          "share_pct": 0.8,
+          "bachelor": 2.9,
+          "bachelor_share_pct": 0.5,
+          "specialist": 0.0,
+          "master": 4.1,
+          "master_share_pct": 2.2
+        }
+      },
+      "verified_value": {
+        "students_k_total": 53.4,
+        "students_bachelor_k": 36.3,
+        "students_specialist_k": 0.3,
+        "students_master_k": 16.8,
+        "master_share_all_univ_masters_pct": 2.9,
+        "admission_k_total": 24.0,
+        "admission_master_k": 9.2,
+        "graduates_k_total": 7.0,
+        "graduates_bachelor_k": 2.9,
+        "graduates_master_k": 4.1,
+        "admission_to_grad_ratio_calc": 3.43
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 137 (печ. 136), табл. 8.3.1 + проверка сумм по уровням",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "Охват спецобследования — 1218 вузов и филиалов (95,8% генеральной совокупности, методичка PDF стр. 294). Выпуск по профилю ИИ — 7,0 тыс./год (4,1 тыс. магистров), приём 24,0 тыс. — приём в 3,43 раза больше текущего выпуска (контингент ещё растёт). Сравнение с 50,9 тыс. выпуска ИВТ+ИБ: профиль ИИ узкий и магистерски-смещённый.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V21",
+      "topic": "Ключевая ставка Банка России: решение от 18.12.2026 и длинный ряд ставки",
+      "source_values_match": true,
+      "base_value": "14% с 18.12.2026",
+      "verified_value": {
+        "rate_since_19_12_2026_pct": 14.0,
+        "decision_date": "2026-12-18",
+        "next_meeting_date": "2027-02-12",
+        "rate_summary_release_date": "2026-12-30",
+        "daily_series_rows": 3255
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.cbr.ru/press/pr/?file=18122026_133000key.htm ; https://www.cbr.ru/hd_base/KeyRate/?UniDbQuery.Posted=True&UniDbQuery.From=01.01.2014&UniDbQuery.To=27.12.2026",
+      "publication_date": "2026-12-18",
+      "verification_date": "2026-12-27",
+      "method": "Чтение скачанного пресс-релиза ЦБ (HTTP 200, заголовки сохранены в .headers) и таблицы KeyRate (3 255 дневных строк)",
+      "local_files": [
+        "data/research-it-rf/raw/cbr_key_2026_12_18.html",
+        "data/research-it-rf/raw/cbr_keyrate_hist.html"
+      ],
+      "note": "Сохранена ставка 14,00% (в конце 2025 г. ставка была 16%, в ходе 2026 г. снижена до 14%, в сентябре/октябре/декабре паузы — точную дату снижения до 14% см. дневной ряд). Сигналы пресс-релиза: устойчивый рост цен по оценке ЦБ 5–7% в годовом пересчёте, годовая инфляция на 14.12 оценена в 7,8%; ускорение текущего ценового давления (окт–ноя 9,2% в пересчёте на год после 8,0% в III кв.), базовая инфляция 8,8% после 6,3%, допускается повышение ставки на ближайших заседаниях, возврат инфляции к 4% в 2027 г. Будущий относительно среза 27.12.2026 релиз — дайджест дискуссий 30.12.2026 и заседание 12.02.2027 (13:30 МСК).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V22",
+      "topic": "Инфляция в РФ на 21.12.2026 и недельный прирост цен 15–21 декабря 2026",
+      "source_values_match": true,
+      "base_value": "устаревший прогноз 4,5–5,5% снят",
+      "verified_value": {
+        "yoy_21dec_weekly_method_pct": 7.87,
+        "yoy_14dec_weekly_method_pct": 7.78,
+        "end_nov_yoy_pct": 7.29,
+        "yoy_21dec_avg_daily_method_pct": 7.94,
+        "weekly_cpi_15_21_dec_pct": 0.26,
+        "dec_mtd_1_21_pct": 0.82,
+        "ytd_1jan_21dec_pct": 7.82,
+        "cbr_forecast_2026_range_pct": [
+          7.1,
+          7.6
+        ],
+        "minek_forecast_2026_pct": 6.8,
+        "next_weekly_cpi_publication": "уже за начало января 2027 (по анонсам Росстата; в декабре после 23.12 новых недельных данных на 27.12 нет)"
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.interfax.ru/business/1138552",
+      "publication_date": "2026-12-23 (article.php Интерфакса, ok=True)",
+      "verification_date": "2026-12-27",
+      "method": "Чтение сохранённого JSON article.php навыка interfax-core; проверка точных процентов в text",
+      "local_files": [
+        "data/research-it-rf/raw/ifx-1138552.json"
+      ],
+      "note": "Свежесть на 27.12.2026: последний опубликованный недельный выпуск — данные за 15–21 декабря (публикация Росстата 23.12.2026); следующий выпуск по анонсам Росстата — за начало января. Значения 4,5–5,5% в новостях декабря — напоминание о старом ФЕВРАЛЬСКОМ прогнозе ЦБ (Заботкин 25.12: инфляция ближе к 7,5–8%).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V23",
+      "topic": "Комментарии ЦБ 25.12.2026: заседание 12.02.2027 и вклад топлива в инфляцию",
+      "source_values_match": true,
+      "base_value": "ставка 14%, февральский риск повышения",
+      "verified_value": {
+        "next_meeting": "12.02.2027",
+        "three_pauses_in_easing_cycle": [
+          "сентябрь 2026",
+          "октябрь 2026",
+          "18.12.2026"
+        ],
+        "last_cut_before_pauses": {
+          "date_effective": "27.07.2026",
+          "rate": 14.0
+        },
+        "prior_step_down": {
+          "22.06.2026": 14.25
+        },
+        "zabotkin_balance_of_risks": "сместился в сторону проинфляционного сценария",
+        "fuel_direct_inflation_pp": 0.8,
+        "fuel_indirect_est_pp": 0.8
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.interfax.ru/business/1138975 ; https://www.interfax.ru/business/1138978",
+      "publication_date": "2026-12-25 (article.php, ok=True)",
+      "verification_date": "2026-12-27",
+      "method": "Проверка полного текста статей Интерфакса и сопоставление с дневным рядом KeyRate ЦБ",
+      "local_files": [
+        "data/research-it-rf/raw/ifx-1138975.json",
+        "data/research-it-rf/raw/ifx-1138978.json",
+        "data/research-it-rf/raw/cbr_keyrate_hist.json"
+      ],
+      "note": "Дневной ряд KeyRate подтверждает снижения 2026 г.: 16,00% (с 22.12.2025) → 15,50% (с 16.02.2026) → 15,00% (с 23.03.2026) → 14,50% (с 27.04.2026) → 14,25% (с 22.06.2026) → 14,00% (с 27.07.2026), далее три паузы: сентябрь, октябрь, декабрь. Заботкин 25.12 прямо говорит: в декабре предметно обсуждалась альтернатива повышения и в феврале её снова будут оценивать.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V24",
+      "topic": "Страховые взносы для аккредитованных ИТ-компаний в 2025–2026 и предложение Минфина по базе 2027 (не закон)",
+      "source_values_match": true,
+      "base_value": {
+        "base_2026_rub": 2979000,
+        "proposed_base_2027_rub": 3311000
+      },
+      "verified_value": {
+        "rate_2025_pct": 7.6,
+        "rate_2026_within_base_pct": 15.0,
+        "rate_2026_above_base_pct": 7.6,
+        "base_2026_rub": 2979000,
+        "proposed_base_2027_rub_not_law": 3311000,
+        "base_2026_monthly_equivalent_rub": 248250.0,
+        "calc_example_gross_month_k": 196000,
+        "calc_2025_annual_contrib_rub": 178752,
+        "calc_2026_annual_contrib_rub": 352800,
+        "calc_extra_annual_contrib_rub": 174048
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%90%D0%BA%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%98%D0%A2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8",
+      "publication_date": "живая страница TAdviser, скачана повторно 27.12.2026 (HTTP 200)",
+      "verification_date": "2026-12-27",
+      "method": "Повторная загрузка живой страницы + поиск ставок и баз; арифметический расчёт взносов за год при окладе 196 тыс. ₽/мес (ниже базы 2,979 млн ₽/год, т.е. 248,25 тыс. ₽/мес)",
+      "local_files": [
+        "data/research-it-rf/raw/tadviser_accreditation_2026_12_27.html",
+        "data/research-it-rf/raw/tadviser_accreditation_2026_12_27.txt"
+      ],
+      "note": "База 3 311 000 ₽ на 2027 г. — именно ПРЕДЛОЖЕНИЕ Минфина (TAdviser ссылается на собеседника), а не принятый норматив. Пример расчёта автора: при зарплате 196 тыс. ₽/мес (2,352 млн ₽/год, целиком в пределах базы 2026) взносы по указанным ставкам вырастают с 178 752 ₽ до 352 800 ₽ в год (+174 048 ₽ или +97,4% к взносам). Не учитывает возможные вычеты/отдельные льготы по прибыли — это только иллюстрация ставки взносов.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V25",
+      "topic": "Требования к ИТ-аккредитации: постановление № 1949 и отчисление ≥3% на образование",
+      "source_values_match": true,
+      "base_value": "аккредитация и налоговые льготы ужесточаются",
+      "verified_value": {
+        "PP_1949_date": "2025-11-29",
+        "PP_1949_pravo_http": 200,
+        "edu_contrib_rule_min_pct_of_saved_benefit": 3,
+        "edu_contrib_agreement_with_univ_rule": true,
+        "source_date_edu_rule": "2025-12-02",
+        "Q4_2026_salary_and_2026_revenue_share_freeze_date": "2026-12-31"
+      },
+      "status": "VERIFIED",
+      "source_url": "http://publication.pravo.gov.ru/document/0001202511290031 ; https://www.interfax.ru/russia/1060942",
+      "publication_date": "ПП от 29.11.2025; Интерфакс 02.12.2025 (не декабрь 2026!); статья 25.11.2026",
+      "verification_date": "2026-12-27",
+      "method": "Проверка HTTP 200 портала правовой информации, текста Интерфакса 1060942 (дата 02.12.2025) и текста Habr 1112372 от 25.11.2026",
+      "local_files": [
+        "data/research-it-rf/raw/pravo_pp1949_20251129.html",
+        "data/research-it-rf/raw/ifx-1060942.json",
+        "data/research-it-rf/raw/habr_1112372.html"
+      ],
+      "note": "УТОЧНЕНИЕ ДАТЫ: норма про ≥3% сэкономленных льготами средств на образование и договор с вузом подписана в декабре 2025 г. (Интерфакс 02.12.2025, договор до 1 июня 2026 — срок на 27.12.2026 уже прошёл, это действующая проверка при подтверждении аккредитации). Свежий триггер ближайших недель: 31.12.2026 фиксируются среднемесячные выплаты Q4 2026 и доля ИТ-выручки за 2026 г. (по разбору правила аккредитации; подавать заявление компании смогут в июне 2027, проверка Минцифры до 1 июля — при этом устаревшие разделы TAdviser про 2025 год в отчёте не смешиваем с правилами 2026–2027).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V26",
+      "topic": "Минцифры 25.12.2026: предложения налоговой поддержки ИИ в 2027 г. (планы, не вступившие в силу)",
+      "source_values_match": true,
+      "base_value": "налоговые меры поддержки ИИ — отличать план от принятого закона",
+      "verified_value": {
+        "proposed_zero_VAT_remote_AI_platform_access": true,
+        "proposed_profit_tax_expense_coeff_software_with_AI": 3,
+        "proposed_coeff_finetuning_sovereign_models": 2,
+        "general_VAT_rate_context_pct": 22,
+        "status": "планы/предложения Минцифры на 2027 г., озвученные 25.12.2026; повышающие коэффициенты в бюджетный пакет этого года НЕ вошли"
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.interfax.ru/business/1138907",
+      "publication_date": "2026-12-25 (article.php Интерфакса)",
+      "verification_date": "2026-12-27",
+      "method": "Чтение текста article.php Интерфакса 1138907 (ok=True)",
+      "local_files": [
+        "data/research-it-rf/raw/ifx-1138907.json",
+        "data/research-it-rf/raw/ifx-1139003.json"
+      ],
+      "note": "В тот же день (25.12.2026) обсуждались приоритетные сферы отечественного ИИ (образование, здравоохранение, госуправление, КИИ — по сообщениям Интерфакса/Коммерсанта 25.12), ответ Яндекса о сохранении выбора моделей (Коммерсант 25.12, doc 9224497) и субсидия 6,17 млрд ₽ на «Гособлако». Это спросовый драйвер для корпоративного ИИ, но НЕ гарантия удержания найма: «ИИ — помощник человека, а не замена» — декларативный принцип в проекте, а не норма, запрещающая сокращение штата. Файл ifx-1139003 локально есть.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V27",
+      "topic": "Макропрогноз Минэкономразвития (сентябрь 2026) по ВВП/инвестициям на 2027–2028 и факт инвестиций 9M 2026",
+      "source_values_match": true,
+      "base_value": "см. базовый сценарий",
+      "verified_value": {
+        "GDP_growth_forecast_pct": {
+          "2026": 0.6,
+          "2027": 1.4,
+          "2028": 1.9
+        },
+        "fixed_capital_investment_forecast_pct": {
+          "2026": -5.4,
+          "2027": 0.2,
+          "2028": 2.5,
+          "2029": 3.0
+        },
+        "fact_9m_2026_investment_yoy_pct": -8.5,
+        "fact_quarterly_investment_yoy_pct": {
+          "Q1_2026": -14.3,
+          "Q2_2026": -6.6,
+          "Q3_2026": -6.2
+        }
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.interfax.ru/business/1118276 ; https://www.interfax.ru/business/1128908",
+      "publication_date": "2026-09-24 и 2026-11-13 (article.php Интерфакса, ok=True)",
+      "verification_date": "2026-12-27",
+      "method": "Проверка сохранённых JSON article.php по точным цитатам Минэка и Росстата",
+      "local_files": [
+        "data/research-it-rf/raw/ifx-1118276.json",
+        "data/research-it-rf/raw/ifx-1118247.json",
+        "data/research-it-rf/raw/ifx-1128908.json"
+      ],
+      "note": "В пресс-релизе ЦБ 18.12.2026 также отмечается восстановление инвестиционной активности от уровней начала года в 2П2026 — при сохранении общего отрицательного темпа за 9 мес. (−8,5%). Для ИТ капзатраты/инвестиции в сфере ИКТ в I пол. 2026 были +0,7% по бюллетеню ИСИЭЗ.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V28",
+      "topic": "Численность студентов по широкому перечню УГС сферы ИТ в вузах (табл. 8.2.4 ИЦЭ-2026)",
+      "source_values_match": true,
+      "base_value": 846.2,
+      "verified_value": {
+        "students_2024_k": 846.2
+      },
+      "status": "VERIFIED",
+      "source_url": "https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+      "publication_date": "2026-01-27",
+      "verification_date": "2026-12-27",
+      "method": "pdftotext PDF стр. 129–130 (печ. 128–129), табл. 8.2.4",
+      "local_files": [
+        "data/research-it-rf/raw/ice2026.pdf"
+      ],
+      "note": "",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V29",
+      "topic": "Опорная точка 2014: занятые в разделе J «Информация и связь» и в экономике, ОРС (возраст 15–72)",
+      "source_values_match": true,
+      "base_value": "отсутствовала сопоставимая точка 2014 в одном ряде",
+      "verified_value": {
+        "2014_J_info_comm_k_age15_72": 1316,
+        "2014_all_employed_k_age15_72": 71539,
+        "J_share_2014_pct_calc": 1.84,
+        "J_series_2006_2017_from_table_2_22_k": [
+          1240,
+          1303,
+          1256,
+          1246,
+          1238,
+          1310,
+          1312,
+          1278,
+          1316,
+          1293,
+          1329,
+          1293
+        ],
+        "J_2015_in_2018_edition_k": 1293,
+        "J_2015_in_2026_edition_k": 1291
+      },
+      "status": "VERIFIED",
+      "source_url": "https://rosstat.gov.ru/storage/mediabank/rab_sila18.pdf (каталог https://rosstat.gov.ru/folder/210/document/13211)",
+      "publication_date": "2018 (сборник «Рабочая сила, занятость и безработица в России»)",
+      "verification_date": "2026-12-27",
+      "method": "Повторная проверка pdftotext строки табл. 2.22 по годам 2006–2017 и шапки лет",
+      "local_files": [
+        "data/research-it-rf/raw/rab_sila18.pdf",
+        "data/research-it-rf/raw/rab_sila18.txt"
+      ],
+      "note": "2014 точка даётся в исходном периметре публикации: возраст 15–72 лет. При переходе к современному ряду 2015–2025 (табл. 2.28 издания 2026 г., где 2015 = 1 291 тыс. из-за уточнения винтажа/возраста) разрыв 2014→2015 на стыке изданий равен 1 291 − 1 316 = −25 тыс. при реальной структурной волатильности порядка нескольких десятков тыс.; стык изданий явно показан на графике и не сглаживается. Группы занятий ОКЗ-2012 в методике ИСИЭЗ публикуются с 2019 г. — для 2014 г. ИТ-специалистов в группах ОКЗ в такой разбивке не приводим.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V30",
+      "topic": "Якорь Германа Грефа: дата и точные цитаты (РБК, октябрь 2017)",
+      "source_values_match": true,
+      "base_value": "октябрь 2017",
+      "verified_value": {
+        "date_from_rbc_hex_id_UTC": "2017-10-20 11:01:49 UTC",
+        "date_MSK": "20.10.2017 (14:01:49 МСК по hex-метке первичного ID РБК)",
+        "exact_quotes_verified_in_json": [
+          "век айтишников"
+        ]
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.rbc.ru/rbcfreenews/59e9d79d9a794785e8d46d82",
+      "publication_date": "2017-10-20 (timestamp первичного hex-ID страницы РБК + сохранённый JSON текста)",
+      "verification_date": "2026-12-27",
+      "method": "Пересчёт hex-метки ID статьи РБК в UTC и поиск точных цитат в сохранённом JSON",
+      "local_files": [
+        "data/research-anchors/rbc-gref-2017.json"
+      ],
+      "note": "Греф в октябре 2017 говорил о завершении «века айтишников» в смысле перехода от кодирования как массовой профессии к постановке задач, тестированию и computer science; это прогноз 2017 г., который сравниваем с фактом найма 2022–2026 (штат в организациях и LFS рос, а не сокращался на порядок).",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V31",
+      "topic": "Якорь Сергея Маркова (Сбербанк): цитата 33:23–33:27 «Программистов будет больше…» и контекст парадокса Джеванса — сверка по Whisper-транскрипту",
+      "source_values_match": null,
+      "base_value": "цитата владельца: «Во-первых, не парьтесь… Программистов будет больше, и программистам придётся больше работать» (33:23–33:27, видео U1DBKNAMVY8)",
+      "verified_value": {
+        "speaker": "Сергей Марков, директор по развитию технологий ИИ Сбербанка (по описанию видео)",
+        "url": "https://www.youtube.com/watch?v=U1DBKNAMVY8",
+        "podcast": "КодАвтоматизации (CodeAutomation)",
+        "segment": "32:47 «Заменит ли искусственный интеллект программистов?»",
+        "quote_whisper": "Во-первых, не парьтесь. Что будет с программистами? Программистов будет больше, и программистам придется больше работать. Я всегда так говорю.",
+        "context_status": "проверено 27.12.2026 по транскрипту",
+        "core_quotes_found_in_chunks_37_62": true,
+        "metadata_found_in_markov_verified_md": true,
+        "url_and_source_match_ingest_log": true
+      },
+      "status": "VERIFIED",
+      "source_url": "https://www.youtube.com/watch?v=U1DBKNAMVY8",
+      "publication_date": "дата публикации видео не выгружена локально; проверка транскрипта и метаданных --info — 27.12.2026",
+      "verification_date": "2026-12-27",
+      "method": "Сверка Whisper-транскрипта knowledge-extraction (проект it-employment-anchors, source 01a2b5d2-9027-74be-85d8-2fb122cc45f2, чанки #37–62), выполненная главным агентом 27.12.2026 (data/research-anchors/markov-verified.md), с локальной выгрузкой чанков markov-search-1.json и логом ingest (URL и source ID)",
+      "local_files": [
+        "data/research-anchors/markov-verified.md",
+        "data/research-anchors/markov-search-1.json",
+        "data/research-anchors/ingest-markov.log"
+      ],
+      "note": "Бейдж «проверено 27.12.2026 по транскрипту». Цитата владельца подтверждена по существу и ключевой фразе дословно (Whisper пишет «придется» без «ё» и без «вообще, ну, типа» — разговорные вставки в расшифровке опущены/сокращены, смысл и цифры не затронуты; таймкод 33:23–33:27 по разметке владельца внутри сегмента 32:47). Ядро аргумента — парадокс Джеванса и расширение определения «если со всеми вайб-кодерами считать»; уровень утверждения — спрос на труд на долгом горизонте. Ограничения: Whisper-транскрипт без диаризации (атрибуция — обращение ведущего «Сергей» в чанке #37, название и описание видео); прямой доступ curl к YouTube — HTTP 000. Проверка текстовая (нечисловая), поэтому source_values_match = null, а результат фиксируется в ok_against_sources.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V32",
+      "topic": "Сценарный блок: белая книга Сбера (петля агентов/роли) и целостность вероятностей базовых сценариев ed2",
+      "source_values_match": true,
+      "base_value": {
+        "status": "Оценка автора; редакция 2 от 26.12.2026 пересмотрела макровходы после решения ЦБ 18.12.2026, фактической инфляции на 21.12.2026 и данных по инвестициям за 9М 2026. Численные диапазоны численности и окладов сохранены неизменными для сопоставимости с графиками (линии графиков — середины диапазонов).",
+        "macro_inputs": {
+          "gdp_growth_pct": {
+            "2026": 0.6,
+            "2027": 1.4,
+            "2028": 1.9,
+            "2029": 2.4,
+            "source": "Минэкономразвития, базовый сценарий 24.09.2026 (Решетников, Интерфакс https://www.interfax.ru/business/1118276 — проверено дословно)"
+          },
+          "inflation_pct": {
+            "2026_fact_on_21_12": {
+              "weekly_cbr_method": 7.87,
+              "daily_avg_minek_method": 7.94,
+              "since_jan_1_pct": 7.82
+            },
+            "2026_oct_cbr_forecast": "7.1–7.6 (фактически перепрыгнут к 21.12.2026)",
+            "2027_target_cbr_year_end": 4.0,
+            "2027_avg_author_estimate_range": [
+              4.5,
+              5.5
+            ],
+            "2028_target_cbr": 4.0,
+            "note": "Цель 4% — к КОНЦУ 2027 г., а не средняя за 2027 год (Ганган, 23.12.2026). Реальные оклады сценария считаются от средней за год инфляции.",
+            "source": "Интерфакс 1138479 (23.12.2026) https://www.interfax.ru/business/1138479 и 1138552 https://www.interfax.ru/business/1138552"
+          },
+          "key_rate_pct": {
+            "decision_2026_12_18": 14.0,
+            "decision_note": "Сохранена 14% в третий раз подряд; впервые предметно обсуждалось повышение; ЦБ «будет оценивать целесообразность повышения ключевой ставки на ближайших заседаниях»",
+            "oct2026_cbr_forecast_avg_2027": "12.5–13.5 (октябрьский прогноз 23.10.2026 — до решения и сигналов 18.12, под угрозой пересмотра вверх; в декабрьских комментариях упоминался риск февраля 2027)",
+            "sources": [
+              "https://www.interfax.ru/business/1137612",
+              "https://www.interfax.ru/business/1124569"
+            ]
+          },
+          "investment_in_fixed_capital_ru_pct": {
+            "2022": 6.7,
+            "2023": 9.8,
+            "2024": 8.4,
+            "2025": -2.3,
+            "1h2026_actual": -9.9,
+            "q1_2026_yoy": -14.3,
+            "q2_2026_yoy": -6.6,
+            "9m2026_actual": -8.5,
+            "q3_2026_yoy": -6.2,
+            "9m2026_nominal_trln_rub": 26.9267,
+            "minek_forecast_nominal": {
+              "2026": -5.4,
+              "2027": 0.2,
+              "2028": 2.5,
+              "2029": 3.0
+            },
+            "interpretation": "+0,2% номинально в 2027 при инфляции 4–5% — реальное сокращение инвестиций, а не восстановление; восстановление +2,5% отодвинуто на 2028",
+            "sources": [
+              "https://www.interfax.ru/business/1112797",
+              "https://www.interfax.ru/business/1128908",
+              "https://www.interfax.ru/business/1118247"
+            ]
+          },
+          "ict_sector_investment_yoy_pct": {
+            "2024": 38.9,
+            "2025": -0.8,
+            "2025_level_trln_rub": 1.6,
+            "1h2026": 0.7
+          }
+        },
+        "official_targets": {
+          "mincifry_700k_by_2030": {
+            "source": "Шадаев, совещание у президента, дек.2024 (Habr 865968)",
+            "plan": "+700 тыс разработчиков до 2030, фокус ИИ и робототехника",
+            "implied_annual_k": 117,
+            "actual_2026_annualized_k": 55,
+            "assessment": "план требует ~+10%/год; факт 2026 +4.9% — цель под риском срыва или будет достигнута за счёт смежных специальностей и переподготовки"
+          },
+          "shortage_estimates_2024": "740 тыс – 1 млн (государство/вузы/бизнес); >2 млн подготовить к 2030",
+          "salary_dec2024_k": 185
+        },
+        "scenarios": {
+          "probabilities_subjective": {
+            "base": 0.6,
+            "optimistic": 0.2,
+            "pessimistic": 0.2
+          },
+          "it_plus_other_employment_k": {
+            "2026_base_fact": 1183.3,
+            "base": {
+              "2027": [
+                1220,
+                1245
+              ],
+              "2028": [
+                1260,
+                1305
+              ],
+              "growth_pct": "порядка +3–5% к базовой точке II кв. 2026 (2027) и +3–5% к 2027 (2028) — оценка темпов для интервала",
+              "logic": "импортозамещение зреет (фаза интеграции), ИИ-производительность замещает найм, высокая ставка давит на инвестиции, льготы дорожают для малых компаний",
+              "author_subjective_center_in_ed2": "Внутри сохранённого интервала базы наиболее вероятна нижняя-центральная часть (оценка автора около 1 215–1 240 тыс. к концу 2027 по качественному сдвигу рисков)"
+            },
+            "optimistic": {
+              "2027": [
+                1255,
+                1280
+              ],
+              "2028": [
+                1345,
+                1395
+              ],
+              "growth_pct": "+6–8% в 2027 к базовой точке II кв. 2026 (и продолжение повышенного темпа к 2028)",
+              "triggers": "новая волна импортозамещения (промышленное ПО, ERP 2.0, ИИ-инфраструктура), быстрое снижение ставки, госпрограммы ИИ, восстановление экспорта"
+            },
+            "pessimistic": {
+              "2027": [
+                1185,
+                1210
+              ],
+              "2028": [
+                1175,
+                1215
+              ],
+              "growth_pct": "~0–2% в 2027 (нижняя граница около нуля, +0,1…+2,3% к II кв. 2026); к 2028 боковой тренд со стагнацией/спадом (нижняя граница 1 175 ниже базы II кв. 2026)",
+              "triggers": "Реализация сигнала ЦБ 18.12 о повышении ставки (риск февраля 2027) и удержание жёстких условий весь 2027; инфляция выше прогнозов; инвестиции остаются отрицательными и в 2027; дальнейшее ужесточение льгот; макрошок"
+            }
+          },
+          "ict_sector_employment_k": {
+            "2026_base_fact": 1743.5,
+            "base": {
+              "2027": [
+                1790,
+                1820
+              ],
+              "2028": [
+                1845,
+                1895
+              ]
+            },
+            "optimistic": {
+              "2027": [
+                1830,
+                1850
+              ],
+              "2028": [
+                1930,
+                1970
+              ]
+            },
+            "pessimistic": {
+              "2027": [
+                1745,
+                1765
+              ],
+              "2028": [
+                1740,
+                1770
+              ]
+            },
+            "structure": "производство оборудования растёт быстрее (+6–8%/год, доля с 11.7% до ~12.5–13%); телеком стагнирует"
+          },
+          "salary_habr_median_k_rub": {
+            "1h2026_fact": 191,
+            "base": {
+              "2027": [
+                200,
+                210
+              ],
+              "2028": [
+                212,
+                228
+              ],
+              "nominal_growth_pct": "+4.7…+9.9% в 2027 и +5.7…+8.8% в 2028 к уровню I пол. 2026 (191 тыс.); к средней медиане 2026 ориентировочно +3…+7% в 2027",
+              "real_growth_pct": "Ориентировочно от −1% до +3% в 2027 (при средней инфляции 2027 оценочно 4.5–5.5%, а не цели 4% к декабрю 2027); восстановление реального роста вероятнее ближе к 2028"
+            },
+            "optimistic": {
+              "2027": [
+                210,
+                218
+              ],
+              "2028": [
+                232,
+                245
+              ],
+              "nominal_growth_pct": "10–14%"
+            },
+            "pessimistic": {
+              "2027": [
+                195,
+                199
+              ],
+              "2028": [
+                200,
+                207
+              ],
+              "nominal_growth_pct": "2–4%, реальное снижение"
+            }
+          },
+          "salary_hse_it_avg_k_rub": {
+            "2026Q2_fact": 211.9,
+            "base": {
+              "2027": [
+                225,
+                235
+              ],
+              "2028": [
+                240,
+                255
+              ]
+            }
+          },
+          "hh_index_it": {
+            "2026_aug_fact": 26.4,
+            "base": {
+              "2027": [
+                20,
+                30
+              ],
+              "2028": [
+                18,
+                28
+              ]
+            },
+            "optimistic": {
+              "2027": [
+                15,
+                20
+              ]
+            },
+            "pessimistic": {
+              "2027": [
+                30,
+                40
+              ]
+            },
+            "junior": "15–30+ резюме/вакансию",
+            "senior": "1–2.5, дефицит сохраняется (демография + ИИ поднимает планку)",
+            "note": "Синхронизировано с таблицей §9.3 редакции 2; базовая точка 26,4 — месячный срез августа 2026"
+          },
+          "vacancies_ict_k": {
+            "2026Q2_fact": 76.3,
+            "base": {
+              "2027": [
+                68,
+                80
+              ],
+              "2028": [
+                70,
+                82
+              ]
+            },
+            "note": "уровень плоский, структура смещается к опытным"
+          }
+        },
+        "structural_shifts": [
+          {
+            "shift": "От экстенсивного найма к выручке на сотрудника",
+            "evidence": "Выручка ИТ-услуг +33,1% при занятости +4,9% г/г и −0,3% к/к (I пол. 2026). Часть роста выручки на человека — инфляционные цены контрактов, а не только физическая производительность",
+            "consequence": "Выручка растёт быстрее штата; найм идёт точечно в прибыльные продукты"
+          },
+          {
+            "shift": "Импортозамещение 2.0: интеграция и сопровождение",
+            "evidence": "СКБ Контур / Рексофт (Habr 1122912): разрозненность решений и дублирование функций после миграций",
+            "consequence": "Спрос на системных аналитиков (222 тыс. в дек. ХК), интеграционных и платформенных инженеров (DevOps/SRE), архитекторов и ИБ"
+          },
+          {
+            "shift": "ИИ-экономика и токенная экономика вместо магии названий",
+            "evidence": "ИИ встраивается в корпоративные продукты; 16 новых профессий (Cloud.ru + ВШЭ), но junior-вакансий ИИ в срезе ХК — 4 из 132 за год, а роль «ИИ-инженер» в декабрьском калькуляторе — 112 тыс. ₽ против MLOps 380 тыс.",
+            "consequence": "Высокий барьер входа (9–15 мес. с нуля в ИИ, 12–18 мес. в MLOps; 4–6 мес. переход уже работающих Python-разработчиков и аналитиков данных); риск кадрового разрыва мидлов к 2029+"
+          },
+          {
+            "shift": "Фискальная консолидация и норма ≥3% в образование",
+            "evidence": "Взносы 15% в пределах базы 2,979 млн ₽ (вместо 7,6%), норма ≥3% сэкономленных льготами средств по постановлению № 1949 и соглашения с вузами, локализация; свежий размер реестра после июля 2024 не верифицирован",
+            "consequence": "Давление на малых и средних игроков; численный прогноз размера реестра к 2028 снят как неподтверждённый; возможны M&A и рост доли крупных вендоров"
+          },
+          {
+            "shift": "Образовательный перекос с реальными периметрами",
+            "evidence": "Вузы строго по ИВТ+ИБ выпускают 50,9 тыс. (не 129 тыс. программистов — 129–140 тыс. включают энергетику и машиностроение); СПО по 3 ИТ-группам выпускает 78,5 тыс. (67,2 среднее звено); выпуск магистратуры широкого ИТ-круга +22,3% до 48,2 тыс.; приём на профиль ИИ уже 24,0 тыс. при выпуске 7,0 тыс.",
+            "consequence": "Предложение кандидатов на входе остаётся большим весь 2027–2028 (пик выхода волны магистров ИИ придётся на 2026–2028); конкуренция сдвигается на смежные роли разработки и аналитики"
+          },
+          {
+            "shift": "География: разрыв регионов к рынку растёт",
+            "evidence": "Регионы на 16% ниже среднего по рынку против 14% полгода назад (ХК, 21.12.2026); Москва 235, СПб 200, регионы 160 тыс. ₽; высокая доля удалённых вакансий ИТ (36% в 2025)",
+            "consequence": "Разнонаправленная судьба городов с вузами/R&D-центрами и малых регионов; удалёнка смягчает, но не устраняет разрыв"
+          }
+        ],
+        "watch_indicators": [
+          "Ближайшие решения ЦБ по ключевой ставке (в т.ч. февраль 2027 — реализация сигнала 18.12.2026 о возможном повышении)",
+          "Полугодовой зарплатный обзор Хабр Карьеры за II пол. 2026 — анонсирован на февраль 2027 (сравнение с панелью 191 тыс. ₽ I пол. 2026)",
+          "Дайджесты ИСИЭЗ «Российский сектор ИКТ» на issek.hse.ru/sectorICT (ближайший — за III кв. 2026, на срез ещё не вышел; годовой за 2026 — весна 2027)",
+          "hh.индекс в ИТ ежемесячно (последний публично подтверждённый — 26,4 в августе 2026)",
+          "Инвестиции в основной капитал РФ и в сектор ИКТ: переход к реальному росту вместо номинальных +0,2% в 2027",
+          "Итоги подтверждения ИТ-аккредитации и публикация официального размера реестра Минцифры"
+        ],
+        "sources_added": [
+          "ИСИЭЗ НИУ ВШЭ, «Индикаторы цифровой экономики: 2026», 27.01.2026, https://issek.hse.ru/mirror/pubs/share/1122445658.pdf",
+          "ИСИЭЗ — годовые дайджесты сектора ИКТ 2024 и 2025: https://issek.hse.ru/news/1037622972.html и https://issek.hse.ru/news/1155827045.html",
+          "Хабр Карьера декабрь 2026: MLOps и ИИ-инженеры https://habr.com/ru/articles/1117920/ (09.12.2026), системные аналитики https://habr.com/ru/articles/1116018/ (04.12.2026), итоги года и анонс февраля 2027 https://habr.com/ru/articles/1124298/ (23.12.2026)",
+          "ЦБ 18.12.2026 и инфляция 21.12.2026: https://www.interfax.ru/business/1137612, https://www.interfax.ru/business/1138479, https://www.interfax.ru/business/1138552",
+          "Инвестиции РФ 9М 2026 и прогноз Минэка: https://www.interfax.ru/business/1128908 (13.11.2026), https://www.interfax.ru/business/1118247 и 1118276 (24.09.2026)",
+          "Правила аккредитации и НПА: Постановление № 1949 от 29.11.2025 http://publication.pravo.gov.ru/document/0001202511290031, Интерфакс https://www.interfax.ru/russia/1060942 и https://www.interfax.ru/russia/1095362, TAdviser https://www.tadviser.ru/index.php/%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D1%8F:%D0%90%D0%BA%D0%BA%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%98%D0%A2-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B9_%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8"
+        ]
+      },
+      "verified_value": {
+        "pdlc_whitepaper_present_in_dataset": true,
+        "base_probabilities_sum": 1.0,
+        "probabilities_base_optimistic_pessimistic": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "subjective_weights_27_12_2026": "оставлены 60/20/20; новости 25.12 действуют разнонаправленно (налоговые предложения по ИИ ↔ проинфляционный риск ставки 12.02.2027)"
+      },
+      "status": "VERIFIED",
+      "source_url": "Локальный датасет проекта data/sber-it/dataset.json (пересказ whitepaper ЦИПР 19.05.2026 / Habr 1038588) + data/it-employment/dataset.json",
+      "publication_date": "2026-05-19 (ЦИПР/пересказ); срез сценариев обновлён 2026-12-27",
+      "verification_date": "2026-12-27",
+      "method": "Проверка наличия блока PDLC в датасете и суммы вероятностей сценариев",
+      "local_files": [
+        "data/sber-it/dataset.json"
+      ],
+      "note": "Параметры диапазонов сценариев периметров (сектор ИКТ и сегмент ИТ+прочие ИТ-услуги) сохранены из проверенной базы ed2 с исправлением подписи базы 1 183,3 тыс. (объединённый сегмент, а не только узкая ИТ-отрасль). Прогноз — оценка автора, не факт и не официальный прогноз государства.",
+      "ok_against_sources": true
+    },
+    {
+      "id": "V33",
+      "topic": "Доступность официального hh.индекса ИТ за сен–дек 2026 и квартальной численности сектора ИКТ за III кв. 2026 на 27.12.2026",
+      "source_values_match": null,
+      "base_value": "в базе не было публичных данных сен–дек hh.индекса и III кв. П-4",
+      "verified_value": {
+        "hh_index_IT_sep_dec_2026_publicly_verified": null,
+        "hse_sector_headcount_Q3_2026_publicly_verified": null,
+        "latest_verified_hh_IT_index_point": "август 2026: 26,4 (статья 1084164 от 19.09.2026)",
+        "latest_verified_sector_headcount_point": "II кв. 2026: 1 743,5 тыс. (сектор ИКТ) и 1 183,3 тыс. (сегмент ИТ+прочие ИТ-услуги), дайджест опубликован 02.12.2026",
+        "rss_fetch_27dec_ok": true
+      },
+      "status": "DATA_GAP_VERIFIED",
+      "source_url": "Поисковые выгрузки RSS шести лент 27.12.2026, interfax-core, prime-core, kommersant-core, rbc-core, поиск HSE",
+      "publication_date": "2026-12-27 (дата поискового среза)",
+      "verification_date": "2026-12-27",
+      "method": "Проверка отсутствия новых публикаций (отрицательный результат поиска — не доказательство отсутствия в закрытых платных базах, но доказательство отсутствия в проверенных открытых)",
+      "local_files": [
+        "data/research-it-rf/raw/rss_fetch_27dec.json"
+      ],
+      "note": "Пробел закрывать выдуманными интерполяциями нельзя: в графике и таблицах после последнего факта сразу идёт прогноз с разрывом/пунктиром.",
+      "ok_against_sources": true
+    }
+  ]
+}

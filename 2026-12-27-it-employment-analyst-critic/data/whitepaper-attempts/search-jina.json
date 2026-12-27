@@ -1,0 +1,18 @@
+{
+    "query": "AI-Disrupt PDLC руководство скачать",
+    "engine": null,
+    "method": null,
+    "status": 0,
+    "note": "no jina_api_key in config",
+    "results": [],
+    "attempts": [
+        {
+            "engine": "jina",
+            "method": "jina",
+            "status": 0,
+            "note": "no jina_api_key in config"
+        }
+    ],
+    "config": "/home/dp/MyProjects/fin-advisor/.web-research-fallback.config.json",
+    "error": null
+}

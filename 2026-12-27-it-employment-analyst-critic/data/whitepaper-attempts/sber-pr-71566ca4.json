@@ -1,0 +1,19 @@
+{
+ "url": "https://www.sberbank.ru/ru/sberpress/tekhnologii/article?newsID=71566ca4-3516-40b1-b857-d550b77a0452&blockID=69b149cd-6db4-45aa-ade1-b6920d771b11&regionID=77&lang=ru&type=NEWS",
+ "title": "sberbank.ru",
+ "text": "Возникла проблема при открытии сайта Сбербанка в этом браузере.\n\nВозможно у Вас не установлены сертификаты Национального УЦ Минцифры России.\n\nОзнакомиться с инструкциями по установке можно на https://www.gosuslugi.ru/crt\n\nЛибо попробуйте войти на сайт в другом браузере по ссылке https://www.sberbank.com/ru/certificates\n\nЕсли ошибка повторится позвоните нам по номеру 900 или + 7495 500-55-50, если Вы за границей, и сообщите ваш Support ID\n\nSupport ID: <8935934649129903040>\n[Назад]\n\n",
+ "links": [
+  {
+   "href": "https://www.gosuslugi.ru/crt",
+   "text": "https://www.gosuslugi.ru/crt"
+  },
+  {
+   "href": "https://www.sberbank.com/ru/certificates",
+   "text": "https://www.sberbank.com/ru/certificates"
+  },
+  {
+   "href": "javascript:history.back();",
+   "text": "[Назад]\n\n"
+  }
+ ]
+}

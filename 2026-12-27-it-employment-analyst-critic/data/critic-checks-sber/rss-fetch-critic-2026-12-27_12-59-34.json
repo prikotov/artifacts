@@ -1,0 +1,93 @@
+{
+    "ok": true,
+    "source": "news-rss",
+    "operation": "fetch",
+    "fetched_at": "2026-12-27 05:59:38 UTC",
+    "requested": [
+        "interfax",
+        "tass",
+        "ria",
+        "prime",
+        "rbc",
+        "kommersant"
+    ],
+    "fetched": 576,
+    "inserted": 26,
+    "results": [
+        {
+            "source": "interfax",
+            "url": "https://www.interfax.ru/rss.asp",
+            "fetched": 25,
+            "inserted": 5,
+            "skipped": 20,
+            "fetched_at": "2026-12-27 05:59:34 UTC"
+        },
+        {
+            "source": "tass",
+            "url": "https://tass.ru/rss/v2.xml",
+            "fetched": 100,
+            "inserted": 9,
+            "skipped": 91,
+            "fetched_at": "2026-12-27 05:59:35 UTC"
+        },
+        {
+            "source": "ria",
+            "url": "https://ria.ru/export/rss2/archive/index.xml",
+            "fetched": 95,
+            "inserted": 8,
+            "skipped": 87,
+            "fetched_at": "2026-12-27 05:59:36 UTC"
+        },
+        {
+            "source": "prime",
+            "url": "https://1prime.ru/export/rss2/archive/index.xml",
+            "fetched": 25,
+            "inserted": 0,
+            "skipped": 25,
+            "fetched_at": "2026-12-27 05:59:36 UTC"
+        },
+        {
+            "source": "rbc",
+            "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+            "fetched": 30,
+            "inserted": 3,
+            "skipped": 27,
+            "fetched_at": "2026-12-27 05:59:37 UTC"
+        },
+        {
+            "source": "kommersant",
+            "url": "https://www.kommersant.ru/RSS/news.xml",
+            "fetched": 301,
+            "inserted": 1,
+            "skipped": 300,
+            "fetched_at": "2026-12-27 05:59:37 UTC"
+        }
+    ],
+    "errors": [],
+    "cache": {
+        "interfax": {
+            "items": 3101,
+            "last_fetched_at": "2026-12-27 05:59:34 UTC"
+        },
+        "tass": {
+            "items": 16274,
+            "last_fetched_at": "2026-12-27 05:59:35 UTC"
+        },
+        "ria": {
+            "items": 11215,
+            "last_fetched_at": "2026-12-27 05:59:36 UTC"
+        },
+        "prime": {
+            "items": 3296,
+            "last_fetched_at": "2026-12-27 05:59:36 UTC"
+        },
+        "rbc": {
+            "items": 3255,
+            "last_fetched_at": "2026-12-27 05:59:37 UTC"
+        },
+        "kommersant": {
+            "items": 4658,
+            "last_fetched_at": "2026-12-27 05:59:37 UTC"
+        }
+    }
+}

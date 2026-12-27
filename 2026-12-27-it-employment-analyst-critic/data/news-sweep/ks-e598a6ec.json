@@ -1,0 +1,109 @@
+{
+    "ok": true,
+    "source": "kommersant-core",
+    "operation": "search",
+    "url": "https://www.kommersant.ru/Search/Results?search_query=%D0%A1%D0%B1%D0%B5%D1%80%D0%B1%D0%B0%D0%BD%D0%BA",
+    "fetched_at": "2026-12-27 05:17:59 UTC",
+    "query": "Сбербанк",
+    "total": null,
+    "count": 12,
+    "items": [
+        {
+            "title": "Игорь Шувалов награжден орденом «За заслуги перед Отечеством» I степени",
+            "url": "https://www.kommersant.ru/doc/9224041",
+            "label": "ВЭБ.РФ",
+            "id": "9224041",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "STONE Realty за год реализовало 15 тыс. кв. м помещений",
+            "url": "https://www.kommersant.ru/doc/9208846",
+            "label": "STONE",
+            "id": "9208846",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "ИИ-агенты GigaCowork способны качественно выполнять 75% офисных задач",
+            "url": "https://www.kommersant.ru/doc/9208389",
+            "label": "ПАО «Сбербанк»",
+            "id": "9208389",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "«Туту» и «Банки.ру» выяснили, как изменение курса валют влияет на стоимость отпуска",
+            "url": "https://www.kommersant.ru/doc/9208292",
+            "label": "«Сервис путешествий Туту»",
+            "id": "9208292",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "Ликвидность в режиме каникул: куда разместить свободные деньги компании",
+            "url": "https://www.kommersant.ru/doc/9205804",
+            "label": "ПАО «Сбербанк России»",
+            "id": "9205804",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "Фармасинтез отмечен дипломом ТПП России за вклад в развитие экономики Иркутской области",
+            "url": "https://www.kommersant.ru/doc/9208095",
+            "label": "ГК «Фармасинтез»",
+            "id": "9208095",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "В 2027 году персонализированный фишинг станет массовым из-за развития ИИ",
+            "url": "https://www.kommersant.ru/doc/9207323",
+            "label": "АО «СОЛАР СЕКЬЮРИТИ»",
+            "id": "9207323",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "«Почта России» и «М.Видео» начали сотрудничество по доставке заказов в почтовые отделения",
+            "url": "https://www.kommersant.ru/doc/9208063",
+            "label": "АО «Почта России»",
+            "id": "9208063",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "ДОМ.РФ отмечен премией за реализацию наиболее значимых для развития России инвестпроектов",
+            "url": "https://www.kommersant.ru/doc/9207177",
+            "label": "ПАО ДОМ.РФ",
+            "id": "9207177",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "Альфа-Банк разработал ИИ-модель для более точного понимания финансовых потребностей клиентов",
+            "url": "https://www.kommersant.ru/doc/9207051",
+            "label": "АО «Альфа-Банк»",
+            "id": "9207051",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "Отправить новогодний подарок по Москве, не выходя из дома: «Почта России» запускает доставку день в день",
+            "url": "https://www.kommersant.ru/doc/9207021",
+            "label": "АО «Почта России»",
+            "id": "9207021",
+            "datetime": null,
+            "date": null
+        },
+        {
+            "title": "РУДН высоко оценил безопасность ИИ-платформы Альфа-Банка AlfaGen",
+            "url": "https://www.kommersant.ru/doc/9206892",
+            "label": "АО «Альфа-Банк»",
+            "id": "9206892",
+            "datetime": null,
+            "date": null
+        }
+    ],
+    "noise_hint": "В выдаче — материалы рубрик «Жизнь», «Дом» и т.п.; фильтруй по заголовку и читайте статью."
+}

@@ -1,0 +1,28 @@
+{
+ "rates": {
+  "kimi-coding/k3.2-flash:high": [
+   0.3,
+   1.2,
+   0.006,
+   0
+  ],
+  "zai/glm-5.3-flash:high": [
+   0.15,
+   0.5,
+   0.03,
+   0
+  ]
+ },
+ "source": "dashboards/models/index.html (срез 26.12.2026); kimi AA 23.12.2026",
+ "costs": [
+  1.011549,
+  0.738443,
+  0.367227,
+  0.154314,
+  0.156039,
+  0.067942
+ ],
+ "rf_total": 1.534815,
+ "sber_total": 0.960699,
+ "grand_total": 2.495514
+}

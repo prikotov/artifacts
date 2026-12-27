@@ -1,0 +1,77 @@
+{
+    "ok": true,
+    "source": "news-rss",
+    "operation": "search",
+    "fetched_at": "2026-12-27 05:12:27 UTC",
+    "query": "Меньшов",
+    "filters": {
+        "sources": [
+            "interfax",
+            "tass",
+            "ria",
+            "prime",
+            "rbc",
+            "kommersant"
+        ],
+        "from": "2026-12-01",
+        "till": null
+    },
+    "refreshed": null,
+    "cache": {
+        "latest_fetched_at": "2026-12-27 05:12:25 UTC",
+        "stale": false,
+        "stale_after_min": 60,
+        "sources": {
+            "interfax": {
+                "items": 3093,
+                "last_fetched_at": "2026-12-27 05:12:22 UTC"
+            },
+            "tass": {
+                "items": 16259,
+                "last_fetched_at": "2026-12-27 05:12:22 UTC"
+            },
+            "ria": {
+                "items": 11198,
+                "last_fetched_at": "2026-12-27 05:12:23 UTC"
+            },
+            "prime": {
+                "items": 3296,
+                "last_fetched_at": "2026-12-27 05:12:23 UTC"
+            },
+            "rbc": {
+                "items": 3250,
+                "last_fetched_at": "2026-12-27 05:12:24 UTC"
+            },
+            "kommersant": {
+                "items": 4655,
+                "last_fetched_at": "2026-12-27 05:12:25 UTC"
+            }
+        }
+    },
+    "total": 2,
+    "count": 2,
+    "results": [
+        {
+            "source": "ria",
+            "link": "https://ria.ru/20261220/trusova-2139900768.html",
+            "title": "Меньшов назвал победу Трусовой на чемпионате России закономерной",
+            "description": null,
+            "category": "Лента новостей",
+            "published_at": "2026-12-20 15:42:53Z",
+            "date": "2026-12-20",
+            "source_name": "РИА Новости",
+            "relevance": 2
+        },
+        {
+            "source": "ria",
+            "link": "https://ria.ru/20261220/lazarev-2139899479.html",
+            "title": "Меньшов: победа Лазарева на чемпионате России не стала неожиданностью",
+            "description": null,
+            "category": "Лента новостей",
+            "published_at": "2026-12-20 15:24:20Z",
+            "date": "2026-12-20",
+            "source_name": "РИА Новости",
+            "relevance": 2
+        }
+    ]
+}

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://agentic-ops.ru/ru/ai-devtools</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/ai-devtools" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/ai-devtools" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/ai-devtools" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/ai-devtools</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/ai-devtools" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/ai-devtools" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/ai-devtools" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/certification</loc>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/contacts</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/contacts" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/contacts" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/contacts" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/contacts</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/contacts" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/contacts" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/contacts" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/council</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/council" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/council" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/council" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/council</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/council" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/council" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/council" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/download</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/download" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/download" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/download" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/download" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/download</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/download" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/download" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/download" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/download" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/cn/download</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/download" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/download" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/download" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/download" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/education</loc>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/cn</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru" />
+<priority>1</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/maturity-model</loc>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/pdlc</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/pdlc" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/pdlc" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/pdlc" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/pdlc" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/pdlc</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/pdlc" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/pdlc" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/pdlc" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/pdlc" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/cn/pdlc</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/pdlc" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/pdlc" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://agentic-ops.ru/cn/pdlc" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/pdlc" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/pslc</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/pslc" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/pslc" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/pslc" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/pslc</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/pslc" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/pslc" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/pslc" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/ru/vibeppm</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/vibeppm" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/vibeppm" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/vibeppm" />
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://agentic-ops.ru/en/vibeppm</loc>
+<xhtml:link rel="alternate" hreflang="ru" href="https://agentic-ops.ru/ru/vibeppm" />
+<xhtml:link rel="alternate" hreflang="en" href="https://agentic-ops.ru/en/vibeppm" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://agentic-ops.ru/ru/vibeppm" />
+<priority>0.7</priority>
+</url>
+</urlset>
